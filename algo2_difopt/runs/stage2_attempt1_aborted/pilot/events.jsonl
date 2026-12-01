@@ -1,0 +1,12 @@
+{"ev":"device_pilot","t":0.06895166700269328,"wall":1796069156.409525,"device":"cpu","batch":1,"step_s":0.0011555375000170897,"candidate_steps_per_s":865.3981372177109,"ok":true}
+{"ev":"device_pilot","t":0.1658920420013601,"wall":1796069156.5064662,"device":"cpu","batch":4,"step_s":0.0030789750000015676,"candidate_steps_per_s":1299.1336402529944,"ok":true}
+{"ev":"device_pilot","t":0.2857342499992228,"wall":1796069156.6263092,"device":"cpu","batch":8,"step_s":0.00379749026663679,"candidate_steps_per_s":2106.654510818568,"ok":true}
+{"ev":"device_pilot","t":0.47037720899970736,"wall":1796069156.810953,"device":"cpu","batch":16,"step_s":0.005831898599960065,"candidate_steps_per_s":2743.531926311195,"ok":true}
+{"ev":"device_pilot","t":0.8160063749965047,"wall":1796069157.156584,"device":"cpu","batch":32,"step_s":0.010873262500050865,"candidate_steps_per_s":2942.998938897162,"ok":true}
+{"ev":"device_pilot","t":1.5917749169966555,"wall":1796069157.932357,"device":"cpu","batch":64,"step_s":0.02447724029989331,"candidate_steps_per_s":2614.6738445950937,"ok":true}
+{"ev":"device_pilot","t":1.9005288339976687,"wall":1796069158.241112,"device":"mps","batch":1,"step_s":0.0020395791667397133,"candidate_steps_per_s":490.2972222443856,"ok":true}
+{"ev":"device_pilot","t":2.0009972089974326,"wall":1796069158.341581,"device":"mps","batch":4,"step_s":0.0026295111000460263,"candidate_steps_per_s":1521.195327880527,"ok":true}
+{"ev":"device_pilot","t":2.137828792001528,"wall":1796069158.478413,"device":"mps","batch":8,"step_s":0.0037504888665959393,"candidate_steps_per_s":2133.0552588097803,"ok":true}
+{"ev":"device_pilot","t":2.3596421249967534,"wall":1796069158.7002282,"device":"mps","batch":16,"step_s":0.006162395833234769,"candidate_steps_per_s":2596.392772062691,"ok":true}
+{"ev":"device_pilot","t":2.755935875000432,"wall":1796069159.096524,"device":"mps","batch":32,"step_s":0.011028569433256053,"candidate_steps_per_s":2901.554929101297,"ok":true}
+{"ev":"device_pilot","t":3.5393775420016027,"wall":1796069159.87997,"device":"mps","batch":64,"step_s":0.021877387499989707,"candidate_steps_per_s":2925.394999747118,"ok":true}
