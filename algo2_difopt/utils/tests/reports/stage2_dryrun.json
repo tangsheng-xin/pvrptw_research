@@ -3,8 +3,8 @@
  "trials": 8,
  "status": {
   "stage": 2,
-  "stage_start_wall": 1796292031.2652009,
-  "elapsed_s": 8.160390138626099,
+  "stage_start_wall": 1796292510.3251572,
+  "elapsed_s": 8.16286587715149,
   "deadline_s": 360.0,
   "final": true,
   "within_limit": true

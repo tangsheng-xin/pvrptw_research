@@ -313,3 +313,13 @@ def test_recover_downloads_and_powers_off():
             assert m.endpoints().count("power_off") == n
     finally:
         m.close()
+
+
+def test_stage3_instances_equal_algorithm1_main_experiment():
+    """Stage 3 must use exactly the instances of Algorithm 1's main experiment (same instances and references)."""
+    a1 = io.read_json(os.path.join(paths.PROJECT_ROOT, "algo1_gats", "configs", "a1_exp_main.json"))["instances"]
+    a2 = config.load("a2_stage3")["instances"]
+    assert a2 == a1, (a2, a1)
+    refs = io.read_json(paths.REFERENCES_FILE)["instances"]
+    assert all(refs[k]["directly_comparable"] for k in a2)
+    assert all(os.path.exists(paths.instance_file(k)) for k in a2)

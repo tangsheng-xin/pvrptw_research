@@ -59,7 +59,7 @@ Experiment keys (used by `experiments/stage3.py` on the GPU machine):
 | `frozen_config_from` | a2_stage2 | Stage-2 experiment whose `__tuning.json` → `selected.config` is used unchanged (plus `solver_overrides`) |
 | `device` | cuda | the stage fails early if PyTorch sees no GPU |
 | `stage_deadline_h` | 4.5 | limit of the experiment itself (further capped by the rental cap) |
-| `instances` | pr03, pr13, pr08, pr04 | run in this order (≥ 100 customers); later ones are skipped if the deadline is reached |
+| `instances` | pr02, pr04, pr10, pr14, pr16 | the instances of Algorithm 1's main experiment (`algo1_gats/configs/a1_exp_main.json`, 96–288 customers; equality checked by a test); run in this order, later ones are skipped if the deadline is reached |
 | `seeds`, `init_families` | 1–3; the four families | one trial per (instance, family, seed) |
 | `max_seconds_per_trial` | 1800 | cap per trial |
 | `reserve_s`, `hard_deadline_margin_s` | 180, 120 | admission stops at deadline − margin − reserve; watchdog hard stop at the deadline |
