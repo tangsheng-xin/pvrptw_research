@@ -1,6 +1,6 @@
 # Algorithm 2 — experimental data
 
-Empty in the current round (only Stage-1 validation was run; tests never write here). When Stage 2 / 3 are run:
+Empty until Stage 2 / 3 are run (Stage-1 validation and all tests never write here). Layout:
 
 ```
 data/<experiment_id>/<experiment_id>__<content>.<ext>     <experiment_id> = stem of configs/<experiment_id>.json
@@ -32,5 +32,22 @@ data/<experiment_id>/<experiment_id>__<content>.<ext>     <experiment_id> = stem
 
 ## `a2_stage3/`
 
-`__plan.json` (dry-run plan: GPU, image, price ceiling, shutdown and storage policy, blockers) and
-`__dry_run_calls.jsonl` (API calls that would be sent, tokens redacted; nothing is sent).
+Written on the GPU machine by `experiments/stage3.py` and downloaded by `experiments/stage3_remote.py`:
+
+| level | file | content |
+|---|---|---|
+| L1 brief | `__summary.csv` | per (instance, init family): n, success rate, mean/sd/min/max cost, mean and min gap, mean latency, mean steps |
+| L2 per trial | `__runs.csv`, `__trajectory.csv` | same columns as Stage 2 (`stage` = 3, `phase` = final) |
+| L3 detail | `__best_solutions.jsonl` | best solution of every trial (schema `pvrptw-solution/1`) |
+| L4 raw | `__events.jsonl`, `__checkpoints/` | event log of the stage on the GPU machine; variables of trials stopped at the deadline |
+| meta | `__design.json`, `__device_pilot.json`, `__status.json` | resolved configuration, frozen solver parameters, environment (GPU, CUDA), device pilot, progress / final flag |
+| input | `__frozen_config.json` | configuration selected in Stage 2 (copied from `a2_stage2__tuning.json`, with its SHA-256) |
+
+Written on the local computer by `experiments/stage3_remote.py`:
+
+| file | content |
+|---|---|
+| `__remote_state.json` | instance id and name, creation time, rental cap, phase, GPU/region, raw price fields, downloaded / powered_off flags (used by `--recover`) |
+| `__remote_events.jsonl` | every step and API call of the local workflow (token and passwords never written; sensitive fields redacted) |
+| `__remote_results.tar.gz` | the downloaded archive (its SHA-256 is in the state file) |
+| `__remote_logs/` | logs from the GPU machine: `setup.log` (environment + CUDA check), `stage3.log` (experiment output), `watchdog.log`, `*.exit` / `*.pid` |

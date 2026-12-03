@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Stage 1 of Algorithm 2 = algorithm validation: run every correctness test with pytest (verification only).
 
-  ../.venv/bin/python utils/tests/run_tests.py                  # Stage-1 tests + CPU smoke test
-  ../.venv/bin/python utils/tests/run_tests.py --stage2-dryrun  # also the Stage-2 workflow dry run (~5 min)
+  python utils/tests/run_tests.py                  # Stage-1 tests, CPU smoke test, Stage-3 workflow test (mock platform)
+  python utils/tests/run_tests.py --stage2-dryrun  # also the Stage-2 workflow dry run (~5 min)
+(python = ../.venv/bin/python on macOS/Linux, ..\\.venv\\Scripts\\python.exe on Windows)
 Reports: utils/tests/reports/ (stage1_report.json, junit.xml, test_report.json). Nothing is written to data/.
 """
 import os
@@ -17,7 +18,7 @@ from utils import env, io, paths  # noqa: E402
 
 def main():
     os.makedirs(paths.TEST_REPORT_DIR, exist_ok=True)
-    files = ["utils/tests/test_stage1.py", "utils/tests/test_smoke.py"]
+    files = ["utils/tests/test_stage1.py", "utils/tests/test_smoke.py", "utils/tests/test_stage3_workflow.py"]
     if "--stage2-dryrun" in sys.argv:
         files.append("utils/tests/test_stage2_dryrun.py")
     t0 = time.monotonic()

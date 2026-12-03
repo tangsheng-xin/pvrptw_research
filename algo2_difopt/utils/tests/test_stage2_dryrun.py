@@ -24,14 +24,15 @@ def test_stage2_dryrun():
     cfg.update(TINY)
     cfg["_solver"] = dict(cfg["_solver"], steps=60, decode_every=30)
     real = paths.DATA_DIR
-    with tempfile.TemporaryDirectory(prefix="a2_stage2_dry_") as tmp:
+    with tempfile.TemporaryDirectory(prefix="a2_stage2_dry_", ignore_cleanup_errors=True) as tmp:
         paths.DATA_DIR = tmp
         try:
             st = stage2.run(cfg, fresh=True)
             missing = [f"{c}.{e}" for c, e in FILES if not os.path.exists(paths.data_file("a2_stage2", c, e))]
             assert not missing, missing
             assert st["final"] and st["within_limit"]
-            rows = list(open(paths.data_file("a2_stage2", "runs", "csv")))
+            with open(paths.data_file("a2_stage2", "runs", "csv"), encoding="utf-8") as fh:
+                rows = list(fh)
             assert len(rows) > 1
             io.atomic_json(os.path.join(paths.TEST_REPORT_DIR, "stage2_dryrun.json"), dict(ok=True, trials=len(rows) - 1, status=st))
         finally:
