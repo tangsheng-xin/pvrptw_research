@@ -1,0 +1,28 @@
+{
+ "experiment_id": "a1_analysis_worker_selection",
+ "kind": "analysis",
+ "title": "Selection of the number of workers for the main experiment",
+ "question": "Which W in {10, 15, 20} should the main experiment use, given the worker-scaling and fixed-budget results?",
+ "_comment": "Rule: within every (source, instance, method) cell rank W by mean metric (1 = best, ties share the mean rank); preferred W of an instance = lowest mean rank over its cells (ties -> tie_break). If instances disagree, the preferred W of the largest instance wins (size compared lexicographically on instance_size_keys, larger = larger); instances tied in size are pooled.",
+ "instance_table": "shared/a1_instances.json",
+ "sources": [
+  "a1_exp_worker_scaling",
+  "a1_exp_fixed_budget"
+ ],
+ "methods": [
+  "A",
+  "D"
+ ],
+ "workers": [
+  10,
+  15,
+  20
+ ],
+ "metric": "gap_pct",
+ "instance_size_keys": [
+  "n",
+  "total_visits",
+  "t"
+ ],
+ "tie_break": "fewer_workers"
+}

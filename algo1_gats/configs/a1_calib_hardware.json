@@ -1,0 +1,70 @@
+{
+ "experiment_id": "a1_calib_hardware",
+ "kind": "calibration",
+ "title": "Calibration: hardware scaling of aggregate tabu-search throughput",
+ "question": "How does the aggregate TS iteration rate grow with the number of worker processes on this machine (method A)?",
+ "_comment": "Measures throughput only (no selection). Reported: aggregate TS iterations/s, per-worker rate, CPU cores busy.",
+ "solver_base": "shared/a1_solver_base.json",
+ "instance_table": "shared/a1_instances.json",
+ "instances": [
+  "pr09"
+ ],
+ "methods": [
+  "A"
+ ],
+ "workers": [
+  1,
+  2,
+  4,
+  8,
+  10
+ ],
+ "time_limit_s": 20,
+ "worker_seconds_budget": null,
+ "replicates": [
+  1
+ ],
+ "bank_seed": "replicate",
+ "variants": [
+  {
+   "label": "default",
+   "default": true,
+   "methods": null,
+   "solver_overrides": {}
+  }
+ ],
+ "solver_overrides": {
+  "snapshot_interval": 10
+ },
+ "run_order_seed": 20261201,
+ "budget_s": 1800,
+ "reserve_s": 60,
+ "watchdog_margin_s": 30,
+ "est_overhead_s": 5,
+ "est_bank_s": 5,
+ "trajectory_checkpoints_s": [
+  1,
+  2,
+  5,
+  10,
+  15,
+  20,
+  30,
+  45,
+  60,
+  90,
+  120,
+  180,
+  240
+ ],
+ "analysis": {
+  "metric": "best_cost",
+  "group_by": [
+   "instance",
+   "method",
+   "workers"
+  ],
+  "paired": [],
+  "variant_selection": null
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "schema_version": "a1-pipeline-test/1",
+ "ok": true,
+ "checks": [
+  {
+   "check": "t_exp_scaling: files",
+   "ok": true,
+   "missing": []
+  },
+  {
+   "check": "t_exp_scaling: all runs done and validated feasible",
+   "ok": true,
+   "runs": 8,
+   "bad": []
+  },
+  {
+   "check": "t_exp_scaling: trajectory ends at (or below) the validated best cost",
+   "ok": true,
+   "mismatches": []
+  },
+  {
+   "check": "t_exp_budget: files",
+   "ok": true,
+   "missing": []
+  },
+  {
+   "check": "t_exp_budget: all runs done and validated feasible",
+   "ok": true,
+   "runs": 8,
+   "bad": []
+  },
+  {
+   "check": "t_exp_budget: trajectory ends at (or below) the validated best cost",
+   "ok": true,
+   "mismatches": []
+  },
+  {
+   "check": "fixed budget: workers x time_limit = budget",
+   "ok": true,
+   "bad": []
+  },
+  {
+   "check": "t_analysis_sel: decision written",
+   "ok": true,
+   "selected": 3
+  },
+  {
+   "check": "t_exp_main: files",
+   "ok": true,
+   "missing": []
+  },
+  {
+   "check": "t_exp_main: all runs done and validated feasible",
+   "ok": true,
+   "runs": 4,
+   "bad": []
+  },
+  {
+   "check": "t_exp_main: trajectory ends at (or below) the validated best cost",
+   "ok": true,
+   "mismatches": []
+  },
+  {
+   "check": "selected W propagated to the main design",
+   "ok": true,
+   "workers": [
+    3
+   ]
+  },
+  {
+   "check": "resume of a completed experiment re-runs nothing",
+   "ok": true,
+   "reran": []
+  }
+ ]
+}

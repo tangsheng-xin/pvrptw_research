@@ -1,0 +1,737 @@
+{
+ "schema_version": "a1-ledger/2",
+ "experiment_id": "a1_exp_worker_scaling",
+ "design_sha256": "4468e14692014cf2a82491e9a2a751be292e8abe6b56e7e727d8b948e8cf06b6",
+ "start_wall": 1796218534.3651998,
+ "budget_s": 9000,
+ "deadline_wall": 1796227534.3651998,
+ "interruption_policy": "interruption wall time counts against the budget; runs found 'running' on resume are marked 'interrupted' and not retried",
+ "stop_policy": "blocks in design order; a block starts only if its estimate fits before deadline - reserve_s; otherwise the remaining blocks are skipped",
+ "sessions": [
+  {
+   "start_wall": 1796218534.3651998,
+   "end_wall": 1796222862.536874,
+   "environment_load": [
+    20.0771484375,
+    19.0283203125,
+    12.4365234375
+   ]
+  }
+ ],
+ "banks": {
+  "pr04_b1": {
+   "status": "done",
+   "path": "data/a1_exp_worker_scaling/a1_exp_worker_scaling__banks/a1_exp_worker_scaling__bank_pr04_b1.bank",
+   "start_wall": 1796218534.395514,
+   "elapsed_s": 0.8466490829887334,
+   "generation_time_s": 0.831492,
+   "stderr": ""
+  },
+  "pr04_b2": {
+   "status": "done",
+   "path": "data/a1_exp_worker_scaling/a1_exp_worker_scaling__banks/a1_exp_worker_scaling__bank_pr04_b2.bank",
+   "start_wall": 1796218535.242483,
+   "elapsed_s": 0.8465748750022613,
+   "generation_time_s": 0.831117,
+   "stderr": ""
+  },
+  "pr04_b3": {
+   "status": "done",
+   "path": "data/a1_exp_worker_scaling/a1_exp_worker_scaling__banks/a1_exp_worker_scaling__bank_pr04_b3.bank",
+   "start_wall": 1796218536.08939,
+   "elapsed_s": 0.8592894999892451,
+   "generation_time_s": 0.843603,
+   "stderr": ""
+  },
+  "pr14_b1": {
+   "status": "done",
+   "path": "data/a1_exp_worker_scaling/a1_exp_worker_scaling__banks/a1_exp_worker_scaling__bank_pr14_b1.bank",
+   "start_wall": 1796218536.949037,
+   "elapsed_s": 0.8646635839977534,
+   "generation_time_s": 0.847698,
+   "stderr": ""
+  },
+  "pr14_b2": {
+   "status": "done",
+   "path": "data/a1_exp_worker_scaling/a1_exp_worker_scaling__banks/a1_exp_worker_scaling__bank_pr14_b2.bank",
+   "start_wall": 1796218537.81405,
+   "elapsed_s": 0.8628382089955267,
+   "generation_time_s": 0.846085,
+   "stderr": ""
+  },
+  "pr14_b3": {
+   "status": "done",
+   "path": "data/a1_exp_worker_scaling/a1_exp_worker_scaling__banks/a1_exp_worker_scaling__bank_pr14_b3.bank",
+   "start_wall": 1796218538.677212,
+   "elapsed_s": 0.857978792002541,
+   "generation_time_s": 0.841221,
+   "stderr": ""
+  }
+ },
+ "runs": {
+  "pr04_r1_D_W10_T120": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796218539.5359218,
+   "end_wall": 1796218659.622446,
+   "elapsed_s": 120.08659775000706,
+   "load_avg_start": [
+    18.86962890625,
+    18.79541015625,
+    12.392578125
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr04.txt --config configs/shared/a1_solver_base.json --set method=D --set workers=10 --set seed=1 --set bank_seed=1 --set time_limit=120 --set out_dir=data/a1_exp_worker_scaling/a1_exp_worker_scaling__raw/pr04_r1_D_W10_T120 --set run_id=pr04_r1_D_W10_T120 --set campaign_id=a1_exp_worker_scaling --set deadline_unix=1796227534.365 --set bank_file=data/a1_exp_worker_scaling/a1_exp_worker_scaling__banks/a1_exp_worker_scaling__bank_pr04_b1.bank --set reference_value=7755.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 7904.770440315198,
+   "block_id": "pr04_r1"
+  },
+  "pr04_r1_A_W20_T120": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796218659.625242,
+   "end_wall": 1796218779.6994839,
+   "elapsed_s": 120.07431512500625,
+   "load_avg_start": [
+    14.98828125,
+    17.4521484375,
+    12.70556640625
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr04.txt --config configs/shared/a1_solver_base.json --set method=A --set workers=20 --set seed=1 --set bank_seed=1 --set time_limit=120 --set out_dir=data/a1_exp_worker_scaling/a1_exp_worker_scaling__raw/pr04_r1_A_W20_T120 --set run_id=pr04_r1_A_W20_T120 --set campaign_id=a1_exp_worker_scaling --set deadline_unix=1796227534.365 --set bank_file=data/a1_exp_worker_scaling/a1_exp_worker_scaling__banks/a1_exp_worker_scaling__bank_pr04_b1.bank --set reference_value=7755.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 8206.250707444935,
+   "block_id": "pr04_r1"
+  },
+  "pr04_r1_A_W10_T120": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796218779.7020109,
+   "end_wall": 1796218899.773943,
+   "elapsed_s": 120.06578016700223,
+   "load_avg_start": [
+    30.63427734375,
+    22.27294921875,
+    15.22802734375
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr04.txt --config configs/shared/a1_solver_base.json --set method=A --set workers=10 --set seed=1 --set bank_seed=1 --set time_limit=120 --set out_dir=data/a1_exp_worker_scaling/a1_exp_worker_scaling__raw/pr04_r1_A_W10_T120 --set run_id=pr04_r1_A_W10_T120 --set campaign_id=a1_exp_worker_scaling --set deadline_unix=1796227534.365 --set bank_file=data/a1_exp_worker_scaling/a1_exp_worker_scaling__banks/a1_exp_worker_scaling__bank_pr04_b1.bank --set reference_value=7755.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 8192.45244554298,
+   "block_id": "pr04_r1"
+  },
+  "pr04_r1_D_W15_T120": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796218899.776507,
+   "end_wall": 1796219019.809064,
+   "elapsed_s": 120.03254975000164,
+   "load_avg_start": [
+    19.80517578125,
+    21.1279296875,
+    15.71826171875
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr04.txt --config configs/shared/a1_solver_base.json --set method=D --set workers=15 --set seed=1 --set bank_seed=1 --set time_limit=120 --set out_dir=data/a1_exp_worker_scaling/a1_exp_worker_scaling__raw/pr04_r1_D_W15_T120 --set run_id=pr04_r1_D_W15_T120 --set campaign_id=a1_exp_worker_scaling --set deadline_unix=1796227534.365 --set bank_file=data/a1_exp_worker_scaling/a1_exp_worker_scaling__banks/a1_exp_worker_scaling__bank_pr04_b1.bank --set reference_value=7755.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 7838.9936936253525,
+   "block_id": "pr04_r1"
+  },
+  "pr04_r1_D_W20_T120": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796219019.811255,
+   "end_wall": 1796219139.885958,
+   "elapsed_s": 120.07470320799621,
+   "load_avg_start": [
+    27.77197265625,
+    24.330078125,
+    17.7373046875
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr04.txt --config configs/shared/a1_solver_base.json --set method=D --set workers=20 --set seed=1 --set bank_seed=1 --set time_limit=120 --set out_dir=data/a1_exp_worker_scaling/a1_exp_worker_scaling__raw/pr04_r1_D_W20_T120 --set run_id=pr04_r1_D_W20_T120 --set campaign_id=a1_exp_worker_scaling --set deadline_unix=1796227534.365 --set bank_file=data/a1_exp_worker_scaling/a1_exp_worker_scaling__banks/a1_exp_worker_scaling__bank_pr04_b1.bank --set reference_value=7755.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 7955.787457134543,
+   "block_id": "pr04_r1"
+  },
+  "pr04_r1_A_W15_T120": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796219139.8887491,
+   "end_wall": 1796219259.984159,
+   "elapsed_s": 120.09541100000206,
+   "load_avg_start": [
+    35.4150390625,
+    27.869140625,
+    19.97265625
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr04.txt --config configs/shared/a1_solver_base.json --set method=A --set workers=15 --set seed=1 --set bank_seed=1 --set time_limit=120 --set out_dir=data/a1_exp_worker_scaling/a1_exp_worker_scaling__raw/pr04_r1_A_W15_T120 --set run_id=pr04_r1_A_W15_T120 --set campaign_id=a1_exp_worker_scaling --set deadline_unix=1796227534.365 --set bank_file=data/a1_exp_worker_scaling/a1_exp_worker_scaling__banks/a1_exp_worker_scaling__bank_pr04_b1.bank --set reference_value=7755.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 8206.250707444935,
+   "block_id": "pr04_r1"
+  },
+  "pr14_r1_D_W20_T120": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796219259.987045,
+   "end_wall": 1796219380.10528,
+   "elapsed_s": 120.11823512498813,
+   "load_avg_start": [
+    26.5380859375,
+    27.212890625,
+    20.76611328125
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr14.txt --config configs/shared/a1_solver_base.json --set method=D --set workers=20 --set seed=1 --set bank_seed=1 --set time_limit=120 --set out_dir=data/a1_exp_worker_scaling/a1_exp_worker_scaling__raw/pr14_r1_D_W20_T120 --set run_id=pr14_r1_D_W20_T120 --set campaign_id=a1_exp_worker_scaling --set deadline_unix=1796227534.365 --set bank_file=data/a1_exp_worker_scaling/a1_exp_worker_scaling__banks/a1_exp_worker_scaling__bank_pr14_b1.bank --set reference_value=6347.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 6436.746253074414,
+   "block_id": "pr14_r1"
+  },
+  "pr14_r1_A_W20_T120": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796219380.107883,
+   "end_wall": 1796219500.186518,
+   "elapsed_s": 120.07863558399549,
+   "load_avg_start": [
+    40.357421875,
+    31.16748046875,
+    23.11572265625
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr14.txt --config configs/shared/a1_solver_base.json --set method=A --set workers=20 --set seed=1 --set bank_seed=1 --set time_limit=120 --set out_dir=data/a1_exp_worker_scaling/a1_exp_worker_scaling__raw/pr14_r1_A_W20_T120 --set run_id=pr14_r1_A_W20_T120 --set campaign_id=a1_exp_worker_scaling --set deadline_unix=1796227534.365 --set bank_file=data/a1_exp_worker_scaling/a1_exp_worker_scaling__banks/a1_exp_worker_scaling__bank_pr14_b1.bank --set reference_value=6347.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 6694.123814142955,
+   "block_id": "pr14_r1"
+  },
+  "pr14_r1_D_W10_T120": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796219500.1892,
+   "end_wall": 1796219620.30453,
+   "elapsed_s": 120.11533145800058,
+   "load_avg_start": [
+    38.72216796875,
+    33.4609375,
+    25.07568359375
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr14.txt --config configs/shared/a1_solver_base.json --set method=D --set workers=10 --set seed=1 --set bank_seed=1 --set time_limit=120 --set out_dir=data/a1_exp_worker_scaling/a1_exp_worker_scaling__raw/pr14_r1_D_W10_T120 --set run_id=pr14_r1_D_W10_T120 --set campaign_id=a1_exp_worker_scaling --set deadline_unix=1796227534.365 --set bank_file=data/a1_exp_worker_scaling/a1_exp_worker_scaling__banks/a1_exp_worker_scaling__bank_pr14_b1.bank --set reference_value=6347.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 6399.133631623381,
+   "block_id": "pr14_r1"
+  },
+  "pr14_r1_D_W15_T120": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796219620.3079739,
+   "end_wall": 1796219740.364944,
+   "elapsed_s": 120.05697149998741,
+   "load_avg_start": [
+    18.2314453125,
+    27.75634765625,
+    23.939453125
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr14.txt --config configs/shared/a1_solver_base.json --set method=D --set workers=15 --set seed=1 --set bank_seed=1 --set time_limit=120 --set out_dir=data/a1_exp_worker_scaling/a1_exp_worker_scaling__raw/pr14_r1_D_W15_T120 --set run_id=pr14_r1_D_W15_T120 --set campaign_id=a1_exp_worker_scaling --set deadline_unix=1796227534.365 --set bank_file=data/a1_exp_worker_scaling/a1_exp_worker_scaling__banks/a1_exp_worker_scaling__bank_pr14_b1.bank --set reference_value=6347.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 6486.780440194106,
+   "block_id": "pr14_r1"
+  },
+  "pr14_r1_A_W10_T120": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796219740.367379,
+   "end_wall": 1796219860.447218,
+   "elapsed_s": 120.08062875000178,
+   "load_avg_start": [
+    29.06494140625,
+    28.88916015625,
+    24.890625
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr14.txt --config configs/shared/a1_solver_base.json --set method=A --set workers=10 --set seed=1 --set bank_seed=1 --set time_limit=120 --set out_dir=data/a1_exp_worker_scaling/a1_exp_worker_scaling__raw/pr14_r1_A_W10_T120 --set run_id=pr14_r1_A_W10_T120 --set campaign_id=a1_exp_worker_scaling --set deadline_unix=1796227534.365 --set bank_file=data/a1_exp_worker_scaling/a1_exp_worker_scaling__banks/a1_exp_worker_scaling__bank_pr14_b1.bank --set reference_value=6347.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 6687.4253810803,
+   "block_id": "pr14_r1"
+  },
+  "pr14_r1_A_W15_T120": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796219860.4507399,
+   "end_wall": 1796219980.485573,
+   "elapsed_s": 120.03484366700286,
+   "load_avg_start": [
+    25.4189453125,
+    26.861328125,
+    24.56884765625
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr14.txt --config configs/shared/a1_solver_base.json --set method=A --set workers=15 --set seed=1 --set bank_seed=1 --set time_limit=120 --set out_dir=data/a1_exp_worker_scaling/a1_exp_worker_scaling__raw/pr14_r1_A_W15_T120 --set run_id=pr14_r1_A_W15_T120 --set campaign_id=a1_exp_worker_scaling --set deadline_unix=1796227534.365 --set bank_file=data/a1_exp_worker_scaling/a1_exp_worker_scaling__banks/a1_exp_worker_scaling__bank_pr14_b1.bank --set reference_value=6347.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 6694.123814142955,
+   "block_id": "pr14_r1"
+  },
+  "pr04_r2_A_W15_T120": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796219980.488144,
+   "end_wall": 1796220100.568404,
+   "elapsed_s": 120.08027120899351,
+   "load_avg_start": [
+    25.48291015625,
+    26.73876953125,
+    24.84326171875
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr04.txt --config configs/shared/a1_solver_base.json --set method=A --set workers=15 --set seed=2 --set bank_seed=2 --set time_limit=120 --set out_dir=data/a1_exp_worker_scaling/a1_exp_worker_scaling__raw/pr04_r2_A_W15_T120 --set run_id=pr04_r2_A_W15_T120 --set campaign_id=a1_exp_worker_scaling --set deadline_unix=1796227534.365 --set bank_file=data/a1_exp_worker_scaling/a1_exp_worker_scaling__banks/a1_exp_worker_scaling__bank_pr04_b2.bank --set reference_value=7755.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 8244.78662723239,
+   "block_id": "pr04_r2"
+  },
+  "pr04_r2_D_W20_T120": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796220100.571728,
+   "end_wall": 1796220220.693398,
+   "elapsed_s": 120.12168066599406,
+   "load_avg_start": [
+    25.67578125,
+    26.33837890625,
+    24.9296875
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr04.txt --config configs/shared/a1_solver_base.json --set method=D --set workers=20 --set seed=2 --set bank_seed=2 --set time_limit=120 --set out_dir=data/a1_exp_worker_scaling/a1_exp_worker_scaling__raw/pr04_r2_D_W20_T120 --set run_id=pr04_r2_D_W20_T120 --set campaign_id=a1_exp_worker_scaling --set deadline_unix=1796227534.365 --set bank_file=data/a1_exp_worker_scaling/a1_exp_worker_scaling__banks/a1_exp_worker_scaling__bank_pr04_b2.bank --set reference_value=7755.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 7911.020298540381,
+   "block_id": "pr04_r2"
+  },
+  "pr04_r2_D_W15_T120": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796220220.6966772,
+   "end_wall": 1796220340.803082,
+   "elapsed_s": 120.1064174589992,
+   "load_avg_start": [
+    32.03564453125,
+    29.11669921875,
+    26.255859375
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr04.txt --config configs/shared/a1_solver_base.json --set method=D --set workers=15 --set seed=2 --set bank_seed=2 --set time_limit=120 --set out_dir=data/a1_exp_worker_scaling/a1_exp_worker_scaling__raw/pr04_r2_D_W15_T120 --set run_id=pr04_r2_D_W15_T120 --set campaign_id=a1_exp_worker_scaling --set deadline_unix=1796227534.365 --set bank_file=data/a1_exp_worker_scaling/a1_exp_worker_scaling__banks/a1_exp_worker_scaling__bank_pr04_b2.bank --set reference_value=7755.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 7873.5106824690465,
+   "block_id": "pr04_r2"
+  },
+  "pr04_r2_D_W10_T120": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796220340.806366,
+   "end_wall": 1796220460.888913,
+   "elapsed_s": 120.08255362500495,
+   "load_avg_start": [
+    28.82568359375,
+    28.84765625,
+    26.51611328125
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr04.txt --config configs/shared/a1_solver_base.json --set method=D --set workers=10 --set seed=2 --set bank_seed=2 --set time_limit=120 --set out_dir=data/a1_exp_worker_scaling/a1_exp_worker_scaling__raw/pr04_r2_D_W10_T120 --set run_id=pr04_r2_D_W10_T120 --set campaign_id=a1_exp_worker_scaling --set deadline_unix=1796227534.365 --set bank_file=data/a1_exp_worker_scaling/a1_exp_worker_scaling__banks/a1_exp_worker_scaling__bank_pr04_b2.bank --set reference_value=7755.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 7841.473501700694,
+   "block_id": "pr04_r2"
+  },
+  "pr04_r2_A_W10_T120": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796220460.8914719,
+   "end_wall": 1796220580.912008,
+   "elapsed_s": 120.02054608300386,
+   "load_avg_start": [
+    16.23046875,
+    24.2509765625,
+    25.01123046875
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr04.txt --config configs/shared/a1_solver_base.json --set method=A --set workers=10 --set seed=2 --set bank_seed=2 --set time_limit=120 --set out_dir=data/a1_exp_worker_scaling/a1_exp_worker_scaling__raw/pr04_r2_A_W10_T120 --set run_id=pr04_r2_A_W10_T120 --set campaign_id=a1_exp_worker_scaling --set deadline_unix=1796227534.365 --set bank_file=data/a1_exp_worker_scaling/a1_exp_worker_scaling__banks/a1_exp_worker_scaling__bank_pr04_b2.bank --set reference_value=7755.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 8256.623178151041,
+   "block_id": "pr04_r2"
+  },
+  "pr04_r2_A_W20_T120": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796220580.9147022,
+   "end_wall": 1796220701.0006258,
+   "elapsed_s": 120.09123108298809,
+   "load_avg_start": [
+    18.49658203125,
+    22.02734375,
+    24.01220703125
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr04.txt --config configs/shared/a1_solver_base.json --set method=A --set workers=20 --set seed=2 --set bank_seed=2 --set time_limit=120 --set out_dir=data/a1_exp_worker_scaling/a1_exp_worker_scaling__raw/pr04_r2_A_W20_T120 --set run_id=pr04_r2_A_W20_T120 --set campaign_id=a1_exp_worker_scaling --set deadline_unix=1796227534.365 --set bank_file=data/a1_exp_worker_scaling/a1_exp_worker_scaling__banks/a1_exp_worker_scaling__bank_pr04_b2.bank --set reference_value=7755.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 8244.78662723239,
+   "block_id": "pr04_r2"
+  },
+  "pr14_r2_A_W10_T120": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796220701.0037792,
+   "end_wall": 1796220821.0954502,
+   "elapsed_s": 120.09216333299992,
+   "load_avg_start": [
+    31.375,
+    25.72265625,
+    25.20654296875
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr14.txt --config configs/shared/a1_solver_base.json --set method=A --set workers=10 --set seed=2 --set bank_seed=2 --set time_limit=120 --set out_dir=data/a1_exp_worker_scaling/a1_exp_worker_scaling__raw/pr14_r2_A_W10_T120 --set run_id=pr14_r2_A_W10_T120 --set campaign_id=a1_exp_worker_scaling --set deadline_unix=1796227534.365 --set bank_file=data/a1_exp_worker_scaling/a1_exp_worker_scaling__banks/a1_exp_worker_scaling__bank_pr14_b2.bank --set reference_value=6347.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 6650.186074770118,
+   "block_id": "pr14_r2"
+  },
+  "pr14_r2_D_W15_T120": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796220821.099287,
+   "end_wall": 1796220941.162315,
+   "elapsed_s": 120.06310883299739,
+   "load_avg_start": [
+    34.1689453125,
+    29.56884765625,
+    26.87158203125
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr14.txt --config configs/shared/a1_solver_base.json --set method=D --set workers=15 --set seed=2 --set bank_seed=2 --set time_limit=120 --set out_dir=data/a1_exp_worker_scaling/a1_exp_worker_scaling__raw/pr14_r2_D_W15_T120 --set run_id=pr14_r2_D_W15_T120 --set campaign_id=a1_exp_worker_scaling --set deadline_unix=1796227534.365 --set bank_file=data/a1_exp_worker_scaling/a1_exp_worker_scaling__banks/a1_exp_worker_scaling__bank_pr14_b2.bank --set reference_value=6347.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 6402.948091100533,
+   "block_id": "pr14_r2"
+  },
+  "pr14_r2_D_W10_T120": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796220941.1648471,
+   "end_wall": 1796221061.1981308,
+   "elapsed_s": 120.03336399998807,
+   "load_avg_start": [
+    78.93603515625,
+    45.27734375,
+    33.25439453125
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr14.txt --config configs/shared/a1_solver_base.json --set method=D --set workers=10 --set seed=2 --set bank_seed=2 --set time_limit=120 --set out_dir=data/a1_exp_worker_scaling/a1_exp_worker_scaling__raw/pr14_r2_D_W10_T120 --set run_id=pr14_r2_D_W10_T120 --set campaign_id=a1_exp_worker_scaling --set deadline_unix=1796227534.365 --set bank_file=data/a1_exp_worker_scaling/a1_exp_worker_scaling__banks/a1_exp_worker_scaling__bank_pr14_b2.bank --set reference_value=6347.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 6422.071909170529,
+   "block_id": "pr14_r2"
+  },
+  "pr14_r2_D_W20_T120": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796221061.200607,
+   "end_wall": 1796221181.2923899,
+   "elapsed_s": 120.09186387500085,
+   "load_avg_start": [
+    25.35205078125,
+    36.48876953125,
+    31.3359375
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr14.txt --config configs/shared/a1_solver_base.json --set method=D --set workers=20 --set seed=2 --set bank_seed=2 --set time_limit=120 --set out_dir=data/a1_exp_worker_scaling/a1_exp_worker_scaling__raw/pr14_r2_D_W20_T120 --set run_id=pr14_r2_D_W20_T120 --set campaign_id=a1_exp_worker_scaling --set deadline_unix=1796227534.365 --set bank_file=data/a1_exp_worker_scaling/a1_exp_worker_scaling__banks/a1_exp_worker_scaling__bank_pr14_b2.bank --set reference_value=6347.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 6467.466781770001,
+   "block_id": "pr14_r2"
+  },
+  "pr14_r2_A_W15_T120": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796221181.2953339,
+   "end_wall": 1796221301.384201,
+   "elapsed_s": 120.08894775000226,
+   "load_avg_start": [
+    35.255859375,
+    35.97021484375,
+    31.76708984375
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr14.txt --config configs/shared/a1_solver_base.json --set method=A --set workers=15 --set seed=2 --set bank_seed=2 --set time_limit=120 --set out_dir=data/a1_exp_worker_scaling/a1_exp_worker_scaling__raw/pr14_r2_A_W15_T120 --set run_id=pr14_r2_A_W15_T120 --set campaign_id=a1_exp_worker_scaling --set deadline_unix=1796227534.365 --set bank_file=data/a1_exp_worker_scaling/a1_exp_worker_scaling__banks/a1_exp_worker_scaling__bank_pr14_b2.bank --set reference_value=6347.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 6650.705637984973,
+   "block_id": "pr14_r2"
+  },
+  "pr14_r2_A_W20_T120": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796221301.387629,
+   "end_wall": 1796221421.433405,
+   "elapsed_s": 120.04585591699288,
+   "load_avg_start": [
+    33.91455078125,
+    35.18701171875,
+    32.0078125
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr14.txt --config configs/shared/a1_solver_base.json --set method=A --set workers=20 --set seed=2 --set bank_seed=2 --set time_limit=120 --set out_dir=data/a1_exp_worker_scaling/a1_exp_worker_scaling__raw/pr14_r2_A_W20_T120 --set run_id=pr14_r2_A_W20_T120 --set campaign_id=a1_exp_worker_scaling --set deadline_unix=1796227534.365 --set bank_file=data/a1_exp_worker_scaling/a1_exp_worker_scaling__banks/a1_exp_worker_scaling__bank_pr14_b2.bank --set reference_value=6347.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 6650.705637984973,
+   "block_id": "pr14_r2"
+  },
+  "pr04_r3_D_W15_T120": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796221421.4358149,
+   "end_wall": 1796221541.481998,
+   "elapsed_s": 120.04626341701078,
+   "load_avg_start": [
+    43.3134765625,
+    38.02734375,
+    33.52978515625
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr04.txt --config configs/shared/a1_solver_base.json --set method=D --set workers=15 --set seed=3 --set bank_seed=3 --set time_limit=120 --set out_dir=data/a1_exp_worker_scaling/a1_exp_worker_scaling__raw/pr04_r3_D_W15_T120 --set run_id=pr04_r3_D_W15_T120 --set campaign_id=a1_exp_worker_scaling --set deadline_unix=1796227534.365 --set bank_file=data/a1_exp_worker_scaling/a1_exp_worker_scaling__banks/a1_exp_worker_scaling__bank_pr04_b3.bank --set reference_value=7755.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 7926.389088735222,
+   "block_id": "pr04_r3"
+  },
+  "pr04_r3_A_W15_T120": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796221541.485208,
+   "end_wall": 1796221661.578275,
+   "elapsed_s": 120.08875112500391,
+   "load_avg_start": [
+    57.8193359375,
+    45.12060546875,
+    36.90185546875
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr04.txt --config configs/shared/a1_solver_base.json --set method=A --set workers=15 --set seed=3 --set bank_seed=3 --set time_limit=120 --set out_dir=data/a1_exp_worker_scaling/a1_exp_worker_scaling__raw/pr04_r3_A_W15_T120 --set run_id=pr04_r3_A_W15_T120 --set campaign_id=a1_exp_worker_scaling --set deadline_unix=1796227534.365 --set bank_file=data/a1_exp_worker_scaling/a1_exp_worker_scaling__banks/a1_exp_worker_scaling__bank_pr04_b3.bank --set reference_value=7755.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 8219.936922691368,
+   "block_id": "pr04_r3"
+  },
+  "pr04_r3_A_W20_T120": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796221661.582178,
+   "end_wall": 1796221781.693258,
+   "elapsed_s": 120.11060333299974,
+   "load_avg_start": [
+    58.37451171875,
+    49.07373046875,
+    39.5322265625
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr04.txt --config configs/shared/a1_solver_base.json --set method=A --set workers=20 --set seed=3 --set bank_seed=3 --set time_limit=120 --set out_dir=data/a1_exp_worker_scaling/a1_exp_worker_scaling__raw/pr04_r3_A_W20_T120 --set run_id=pr04_r3_A_W20_T120 --set campaign_id=a1_exp_worker_scaling --set deadline_unix=1796227534.365 --set bank_file=data/a1_exp_worker_scaling/a1_exp_worker_scaling__banks/a1_exp_worker_scaling__bank_pr04_b3.bank --set reference_value=7755.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 8219.936922691368,
+   "block_id": "pr04_r3"
+  },
+  "pr04_r3_A_W10_T120": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796221781.697234,
+   "end_wall": 1796221901.77873,
+   "elapsed_s": 120.08151704199554,
+   "load_avg_start": [
+    80.603515625,
+    59.7294921875,
+    44.96923828125
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr04.txt --config configs/shared/a1_solver_base.json --set method=A --set workers=10 --set seed=3 --set bank_seed=3 --set time_limit=120 --set out_dir=data/a1_exp_worker_scaling/a1_exp_worker_scaling__raw/pr04_r3_A_W10_T120 --set run_id=pr04_r3_A_W10_T120 --set campaign_id=a1_exp_worker_scaling --set deadline_unix=1796227534.365 --set bank_file=data/a1_exp_worker_scaling/a1_exp_worker_scaling__banks/a1_exp_worker_scaling__bank_pr04_b3.bank --set reference_value=7755.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 8219.936922691368,
+   "block_id": "pr04_r3"
+  },
+  "pr04_r3_D_W20_T120": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796221901.782211,
+   "end_wall": 1796222021.8520389,
+   "elapsed_s": 120.06984908299637,
+   "load_avg_start": [
+    127.30810546875,
+    82.5361328125,
+    55.81591796875
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr04.txt --config configs/shared/a1_solver_base.json --set method=D --set workers=20 --set seed=3 --set bank_seed=3 --set time_limit=120 --set out_dir=data/a1_exp_worker_scaling/a1_exp_worker_scaling__raw/pr04_r3_D_W20_T120 --set run_id=pr04_r3_D_W20_T120 --set campaign_id=a1_exp_worker_scaling --set deadline_unix=1796227534.365 --set bank_file=data/a1_exp_worker_scaling/a1_exp_worker_scaling__banks/a1_exp_worker_scaling__bank_pr04_b3.bank --set reference_value=7755.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 7816.013431786879,
+   "block_id": "pr04_r3"
+  },
+  "pr04_r3_D_W10_T120": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796222021.854867,
+   "end_wall": 1796222141.92834,
+   "elapsed_s": 120.07349420800165,
+   "load_avg_start": [
+    99.23681640625,
+    86.22705078125,
+    60.76123046875
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr04.txt --config configs/shared/a1_solver_base.json --set method=D --set workers=10 --set seed=3 --set bank_seed=3 --set time_limit=120 --set out_dir=data/a1_exp_worker_scaling/a1_exp_worker_scaling__raw/pr04_r3_D_W10_T120 --set run_id=pr04_r3_D_W10_T120 --set campaign_id=a1_exp_worker_scaling --set deadline_unix=1796227534.365 --set bank_file=data/a1_exp_worker_scaling/a1_exp_worker_scaling__banks/a1_exp_worker_scaling__bank_pr04_b3.bank --set reference_value=7755.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 7898.241878771994,
+   "block_id": "pr04_r3"
+  },
+  "pr14_r3_D_W20_T120": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796222141.931345,
+   "end_wall": 1796222262.051765,
+   "elapsed_s": 120.12044212500041,
+   "load_avg_start": [
+    109.46240234375,
+    92.60400390625,
+    66.5166015625
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr14.txt --config configs/shared/a1_solver_base.json --set method=D --set workers=20 --set seed=3 --set bank_seed=3 --set time_limit=120 --set out_dir=data/a1_exp_worker_scaling/a1_exp_worker_scaling__raw/pr14_r3_D_W20_T120 --set run_id=pr14_r3_D_W20_T120 --set campaign_id=a1_exp_worker_scaling --set deadline_unix=1796227534.365 --set bank_file=data/a1_exp_worker_scaling/a1_exp_worker_scaling__banks/a1_exp_worker_scaling__bank_pr14_b3.bank --set reference_value=6347.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 6364.580145775876,
+   "block_id": "pr14_r3"
+  },
+  "pr14_r3_A_W15_T120": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796222262.055773,
+   "end_wall": 1796222382.1241379,
+   "elapsed_s": 120.06838591600535,
+   "load_avg_start": [
+    62.6064453125,
+    81.15576171875,
+    65.46142578125
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr14.txt --config configs/shared/a1_solver_base.json --set method=A --set workers=15 --set seed=3 --set bank_seed=3 --set time_limit=120 --set out_dir=data/a1_exp_worker_scaling/a1_exp_worker_scaling__raw/pr14_r3_A_W15_T120 --set run_id=pr14_r3_A_W15_T120 --set campaign_id=a1_exp_worker_scaling --set deadline_unix=1796227534.365 --set bank_file=data/a1_exp_worker_scaling/a1_exp_worker_scaling__banks/a1_exp_worker_scaling__bank_pr14_b3.bank --set reference_value=6347.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 6716.720305236472,
+   "block_id": "pr14_r3"
+  },
+  "pr14_r3_A_W20_T120": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796222382.127211,
+   "end_wall": 1796222502.2277398,
+   "elapsed_s": 120.10055066600034,
+   "load_avg_start": [
+    34.4326171875,
+    64.2529296875,
+    60.80615234375
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr14.txt --config configs/shared/a1_solver_base.json --set method=A --set workers=20 --set seed=3 --set bank_seed=3 --set time_limit=120 --set out_dir=data/a1_exp_worker_scaling/a1_exp_worker_scaling__raw/pr14_r3_A_W20_T120 --set run_id=pr14_r3_A_W20_T120 --set campaign_id=a1_exp_worker_scaling --set deadline_unix=1796227534.365 --set bank_file=data/a1_exp_worker_scaling/a1_exp_worker_scaling__banks/a1_exp_worker_scaling__bank_pr14_b3.bank --set reference_value=6347.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 6734.991339039549,
+   "block_id": "pr14_r3"
+  },
+  "pr14_r3_A_W10_T120": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796222502.231719,
+   "end_wall": 1796222622.3432992,
+   "elapsed_s": 120.11100883399195,
+   "load_avg_start": [
+    44.7431640625,
+    57.39892578125,
+    58.4755859375
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr14.txt --config configs/shared/a1_solver_base.json --set method=A --set workers=10 --set seed=3 --set bank_seed=3 --set time_limit=120 --set out_dir=data/a1_exp_worker_scaling/a1_exp_worker_scaling__raw/pr14_r3_A_W10_T120 --set run_id=pr14_r3_A_W10_T120 --set campaign_id=a1_exp_worker_scaling --set deadline_unix=1796227534.365 --set bank_file=data/a1_exp_worker_scaling/a1_exp_worker_scaling__banks/a1_exp_worker_scaling__bank_pr14_b3.bank --set reference_value=6347.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 6656.938207155799,
+   "block_id": "pr14_r3"
+  },
+  "pr14_r3_D_W10_T120": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796222622.347497,
+   "end_wall": 1796222742.4526012,
+   "elapsed_s": 120.1050758749916,
+   "load_avg_start": [
+    110.49658203125,
+    77.8330078125,
+    66.39892578125
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr14.txt --config configs/shared/a1_solver_base.json --set method=D --set workers=10 --set seed=3 --set bank_seed=3 --set time_limit=120 --set out_dir=data/a1_exp_worker_scaling/a1_exp_worker_scaling__raw/pr14_r3_D_W10_T120 --set run_id=pr14_r3_D_W10_T120 --set campaign_id=a1_exp_worker_scaling --set deadline_unix=1796227534.365 --set bank_file=data/a1_exp_worker_scaling/a1_exp_worker_scaling__banks/a1_exp_worker_scaling__bank_pr14_b3.bank --set reference_value=6347.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 6404.2822525125775,
+   "block_id": "pr14_r3"
+  },
+  "pr14_r3_D_W15_T120": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796222742.456486,
+   "end_wall": 1796222862.5343082,
+   "elapsed_s": 120.07783566600119,
+   "load_avg_start": [
+    96.78759765625,
+    83.06298828125,
+    69.9541015625
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr14.txt --config configs/shared/a1_solver_base.json --set method=D --set workers=15 --set seed=3 --set bank_seed=3 --set time_limit=120 --set out_dir=data/a1_exp_worker_scaling/a1_exp_worker_scaling__raw/pr14_r3_D_W15_T120 --set run_id=pr14_r3_D_W15_T120 --set campaign_id=a1_exp_worker_scaling --set deadline_unix=1796227534.365 --set bank_file=data/a1_exp_worker_scaling/a1_exp_worker_scaling__banks/a1_exp_worker_scaling__bank_pr14_b3.bank --set reference_value=6347.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 6454.515268601228,
+   "block_id": "pr14_r3"
+  }
+ },
+ "environment": {
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "python": "3.15.2",
+  "cpu_brand": "Apple M5",
+  "physical_cpu": "10",
+  "logical_cpu": "10",
+  "perf_cores": "4",
+  "eff_cores": "6",
+  "memsize_bytes": "25769803776",
+  "os_version": "27.2.1",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+  "solver_env": "{\"compiler\":\"Apple LLVM 21.0.0 (clang-2100.4.1.1)\",\"cplusplus\":\"201703\",\"build_flags\":\"-std=c++17 -O3 -DNDEBUG\",\"source_revision\":\"src-sha256:2adc92496c88a69f\",\"online_cpus\":10,\"host\":\"MacBook-Pro.local\"}"
+ },
+ "elapsed_s": 4328.171675205231,
+ "end_wall": 1796222862.536875
+}

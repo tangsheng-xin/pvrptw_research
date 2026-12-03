@@ -1,0 +1,93 @@
+{
+ "experiment_id": "a1_calib_tenure",
+ "kind": "calibration",
+ "title": "Calibration of the shared tabu-search engine: tabu tenure factor",
+ "question": "Which tabu tenure factor (7.5 = predeclared default, 15 = candidate) gives better single-worker TS results on the tuning instances?",
+ "_comment": "Tuning instances only (never the final instances). Selection rule: lowest mean rank of mean best cost over instances; ties -> the variant marked default.",
+ "solver_base": "shared/a1_solver_base.json",
+ "instance_table": "shared/a1_instances.json",
+ "instances": [
+  "pr03",
+  "pr13",
+  "pr09"
+ ],
+ "methods": [
+  "A"
+ ],
+ "workers": [
+  1
+ ],
+ "time_limit_s": 10,
+ "worker_seconds_budget": null,
+ "replicates": [
+  1,
+  2
+ ],
+ "bank_seed": 1,
+ "variants": [
+  {
+   "label": "ten7.5",
+   "default": true,
+   "methods": null,
+   "solver_overrides": {
+    "ts": {
+     "tenure_factor": 7.5
+    }
+   }
+  },
+  {
+   "label": "ten15",
+   "default": false,
+   "methods": null,
+   "solver_overrides": {
+    "ts": {
+     "tenure_factor": 15
+    }
+   }
+  }
+ ],
+ "solver_overrides": {
+  "snapshot_interval": 10
+ },
+ "run_order_seed": 20261201,
+ "budget_s": 1800,
+ "reserve_s": 60,
+ "watchdog_margin_s": 30,
+ "est_overhead_s": 5,
+ "est_bank_s": 5,
+ "trajectory_checkpoints_s": [
+  1,
+  2,
+  5,
+  10,
+  15,
+  20,
+  30,
+  45,
+  60,
+  90,
+  120,
+  180,
+  240
+ ],
+ "analysis": {
+  "metric": "best_cost",
+  "group_by": [
+   "instance",
+   "method",
+   "variant"
+  ],
+  "paired": [],
+  "variant_selection": {
+   "per": [
+    "method"
+   ],
+   "rank_within": [
+    "instance"
+   ],
+   "metric": "best_cost",
+   "rule": "lowest_mean_rank",
+   "tie_break": "default_variant"
+  }
+ }
+}

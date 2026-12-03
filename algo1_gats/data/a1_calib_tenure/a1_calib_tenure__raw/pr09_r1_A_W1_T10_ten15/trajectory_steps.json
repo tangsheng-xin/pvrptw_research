@@ -1,0 +1,300 @@
+{
+ "schema_version": "a1-trajectory-steps/1",
+ "source": "events.jsonl improvement+incumbent events",
+ "steps": [
+  {
+   "discovery_t": 0.186422333,
+   "cost": 14733.385838,
+   "receipt_t": 0.186464166,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.186647541,
+   "cost": 14733.0424209,
+   "receipt_t": 0.186656791,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.186833208,
+   "cost": 14731.7234609,
+   "receipt_t": 0.1868420001,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.187020583,
+   "cost": 14731.6748406,
+   "receipt_t": 0.1870319161,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.232485541,
+   "cost": 14725.6709605,
+   "receipt_t": 0.2325006661,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.232675708,
+   "cost": 14725.2360137,
+   "receipt_t": 0.232683958,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.235359791,
+   "cost": 14725.185744,
+   "receipt_t": 0.2353680001,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.235538125,
+   "cost": 14724.7391617,
+   "receipt_t": 0.23554675,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.235718541,
+   "cost": 14724.6177163,
+   "receipt_t": 0.235726125,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.235907041,
+   "cost": 14724.4187108,
+   "receipt_t": 0.235914291,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.246737083,
+   "cost": 14723.1420565,
+   "receipt_t": 0.246746041,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.267821166,
+   "cost": 14723.0747135,
+   "receipt_t": 0.267834458,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.268016916,
+   "cost": 14722.5228303,
+   "receipt_t": 0.268024958,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.268219125,
+   "cost": 14722.0796581,
+   "receipt_t": 0.268226833,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.268418083,
+   "cost": 14720.184305,
+   "receipt_t": 0.268426625,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.269492375,
+   "cost": 14719.8408878,
+   "receipt_t": 0.26950025,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.269841791,
+   "cost": 14719.4948822,
+   "receipt_t": 0.269849708,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.270019041,
+   "cost": 14719.0482998,
+   "receipt_t": 0.27002625,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.270207916,
+   "cost": 14718.7373194,
+   "receipt_t": 0.270215375,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.4936770831,
+   "cost": 14713.9740117,
+   "receipt_t": 0.493700333,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.493882,
+   "cost": 14713.4559167,
+   "receipt_t": 0.493891375,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.742616333,
+   "cost": 14713.2438782,
+   "receipt_t": 0.7426345,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 1.780254916,
+   "cost": 14707.5304799,
+   "receipt_t": 1.780282916,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.964563791,
+   "cost": 14699.6156767,
+   "receipt_t": 2.964588666,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.964765291,
+   "cost": 14698.2161005,
+   "receipt_t": 2.964776916,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.9649535,
+   "cost": 14697.7811536,
+   "receipt_t": 2.96496125,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.965139041,
+   "cost": 14696.9833769,
+   "receipt_t": 2.965146583,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.965331916,
+   "cost": 14695.4969875,
+   "receipt_t": 2.965339375,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.965522833,
+   "cost": 14695.1535703,
+   "receipt_t": 2.965530125,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.965711625,
+   "cost": 14694.9545647,
+   "receipt_t": 2.965718875,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.96589075,
+   "cost": 14693.7905011,
+   "receipt_t": 2.965898041,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 4.459299791,
+   "cost": 14692.389886,
+   "receipt_t": 4.459320375,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 4.459497,
+   "cost": 14691.5921093,
+   "receipt_t": 4.459505625,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 4.459682291,
+   "cost": 14691.0102885,
+   "receipt_t": 4.459690333,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 4.459872791,
+   "cost": 14690.5637062,
+   "receipt_t": 4.45988125,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 4.570540833,
+   "cost": 14690.2527258,
+   "receipt_t": 4.570552958,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 4.571258208,
+   "cost": 14690.1883126,
+   "receipt_t": 4.571267625,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 4.571471166,
+   "cost": 14690.1287446,
+   "receipt_t": 4.571480041,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.749194166,
+   "cost": 14674.6549516,
+   "receipt_t": 7.749224166,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.749402708,
+   "cost": 14674.2729279,
+   "receipt_t": 7.74941425,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.749593375,
+   "cost": 14673.9619475,
+   "receipt_t": 7.749606166,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.750135375,
+   "cost": 14673.5153652,
+   "receipt_t": 7.7501435,
+   "worker": 0,
+   "event": "improvement"
+  }
+ ]
+}

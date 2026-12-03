@@ -1,0 +1,65 @@
+{
+ "deadline": {
+  "elapsed": 5.077769416995579,
+  "limit": 5,
+  "shutdown_s": 0.0672344,
+  "status": "completed",
+  "ok": true
+ },
+ "worker_crash": {
+  "elapsed": 6.015821124994545,
+  "status": "completed_with_worker_failures",
+  "failures": [
+   {
+    "worker": 1,
+    "reason": "pipe closed (worker exited or crashed)",
+    "t": 2.000249042
+   }
+  ],
+  "best": 10003.761875,
+  "ok": true
+ },
+ "ignore_cancel": {
+  "elapsed": 7.08516016700014,
+  "killed": 2,
+  "shutdown_s": 3.07839,
+  "ok": true
+ },
+ "sigterm": {
+  "elapsed": 3.1124327080033254,
+  "status": "interrupted",
+  "termination": "signal",
+  "best": 10115.9315201,
+  "ok": true
+ },
+ "unequal_tasks": {
+  "tasks_per_worker": {
+   "1": 206,
+   "2": 198,
+   "3": 198,
+   "0": 19
+  },
+  "max_refill_gap_s": 5.433399999965616e-05,
+  "mean_refill_gap_s": 1.8360351685594607e-05,
+  "ok": true
+ },
+ "coord_sigkill_recovery": {
+  "recovery": {
+   "schema_version": "pvrptw-recovery/1",
+   "run_dir": "/var/folders/nj/_21hk22s5ql1q1q6sms3165w0000gn/T/a1_robustness_zkb9u4ev/coord_sigkill",
+   "events_parsed": 506,
+   "lines_unparseable": 1,
+   "reached_run_end": false,
+   "summary_exists": false,
+   "best_incumbent_cost": 10074.8172881,
+   "best_incumbent_discovery_t": 3.001854875,
+   "best_reported_cost": 10074.8172881,
+   "last_event_t": 3.812726834,
+   "tasks_dispatched": 77,
+   "task_results": 73
+  },
+  "orphan_workers_found_after_0_5s": false,
+  "ok": true
+ },
+ "all_ok": true
+}

@@ -1,0 +1,5676 @@
+{
+ "schema_version": "a1-trajectory-steps/1",
+ "source": "events.jsonl improvement+incumbent events",
+ "steps": [
+  {
+   "discovery_t": 0.389296,
+   "cost": 19272.4680877,
+   "receipt_t": 0.389362875,
+   "worker": 1,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.3907315,
+   "cost": 19271.230164,
+   "receipt_t": 0.390740666,
+   "worker": 1,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.39327625,
+   "cost": 19271.2084463,
+   "receipt_t": 0.39328975,
+   "worker": 1,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.393634458,
+   "cost": 19271.1723569,
+   "receipt_t": 0.393643916,
+   "worker": 1,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.411674,
+   "cost": 19210.5128743,
+   "receipt_t": 0.41172125,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.412380208,
+   "cost": 19210.0666695,
+   "receipt_t": 0.412388666,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.413048833,
+   "cost": 19209.8069078,
+   "receipt_t": 0.413060541,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.4137185,
+   "cost": 19209.4043202,
+   "receipt_t": 0.413726541,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.414402375,
+   "cost": 19209.0462517,
+   "receipt_t": 0.414409666,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.415077833,
+   "cost": 19208.8449958,
+   "receipt_t": 0.415085291,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.415765333,
+   "cost": 19208.6808685,
+   "receipt_t": 0.415773166,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.419767958,
+   "cost": 19208.1045394,
+   "receipt_t": 0.419781458,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.420128208,
+   "cost": 19206.3375585,
+   "receipt_t": 0.420137291,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.420485708,
+   "cost": 19206.0793941,
+   "receipt_t": 0.420494583,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.42280275,
+   "cost": 19205.7445187,
+   "receipt_t": 0.422813083,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.423444416,
+   "cost": 19205.6437861,
+   "receipt_t": 0.423453708,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.45936575,
+   "cost": 19205.5911338,
+   "receipt_t": 0.459383458,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.46274,
+   "cost": 19204.3040208,
+   "receipt_t": 0.462753416,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.463401791,
+   "cost": 19202.9256674,
+   "receipt_t": 0.463410333,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.464049083,
+   "cost": 19202.6766772,
+   "receipt_t": 0.464057125,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.464736625,
+   "cost": 19202.5431205,
+   "receipt_t": 0.464744375,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.465386875,
+   "cost": 19202.4376873,
+   "receipt_t": 0.465394291,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.503357041,
+   "cost": 19196.0079277,
+   "receipt_t": 0.503780125,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.503898125,
+   "cost": 19195.874371,
+   "receipt_t": 0.504739416,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.504655041,
+   "cost": 19195.7979,
+   "receipt_t": 0.504751583,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.506031458,
+   "cost": 19192.3079689,
+   "receipt_t": 0.511401083,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.506735041,
+   "cost": 19192.2133455,
+   "receipt_t": 0.511410208,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.510779666,
+   "cost": 19190.3600202,
+   "receipt_t": 0.511416833,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.511446083,
+   "cost": 19190.2322425,
+   "receipt_t": 0.511491541,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.572091041,
+   "cost": 19165.4995272,
+   "receipt_t": 0.57214,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.57281925,
+   "cost": 19165.2361373,
+   "receipt_t": 0.573331375,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.574191916,
+   "cost": 19165.1556094,
+   "receipt_t": 0.575590833,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.574878125,
+   "cost": 19164.8958552,
+   "receipt_t": 0.575601958,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.576929708,
+   "cost": 19164.7116749,
+   "receipt_t": 0.577281208,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 0.577588583,
+   "cost": 19164.5721957,
+   "receipt_t": 0.579075166,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 1.070707208,
+   "cost": 19155.1448226,
+   "receipt_t": 1.070788208,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 1.0711365,
+   "cost": 19147.532648,
+   "receipt_t": 1.072377083,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 1.0715125,
+   "cost": 19146.7535143,
+   "receipt_t": 1.072388125,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 1.071873541,
+   "cost": 19145.4100151,
+   "receipt_t": 1.072395291,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 1.072233041,
+   "cost": 19132.7614939,
+   "receipt_t": 1.072402041,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 1.072573708,
+   "cost": 19132.0288942,
+   "receipt_t": 1.073973416,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 1.072908,
+   "cost": 19131.5824093,
+   "receipt_t": 1.073981208,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 1.073246458,
+   "cost": 19130.9359221,
+   "receipt_t": 1.073987833,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 1.0735865,
+   "cost": 19082.6146999,
+   "receipt_t": 1.073994166,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 1.073921833,
+   "cost": 19082.193499,
+   "receipt_t": 1.074027791,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 1.074272125,
+   "cost": 19081.8354757,
+   "receipt_t": 1.075085708,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 1.07462125,
+   "cost": 19081.5429851,
+   "receipt_t": 1.075095416,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 1.074958625,
+   "cost": 19081.2640547,
+   "receipt_t": 1.075102541,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 1.075281583,
+   "cost": 19081.1061995,
+   "receipt_t": 1.075321416,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 1.075625125,
+   "cost": 19081.0121487,
+   "receipt_t": 1.076615541,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 1.075977,
+   "cost": 19080.9830555,
+   "receipt_t": 1.076624541,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 1.076311291,
+   "cost": 19080.6427734,
+   "receipt_t": 1.076632791,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 1.076627958,
+   "cost": 19080.5655111,
+   "receipt_t": 1.076639041,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 1.078245291,
+   "cost": 19080.4773747,
+   "receipt_t": 1.080136,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 1.206289541,
+   "cost": 19047.3774141,
+   "receipt_t": 1.206314458,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 1.206639041,
+   "cost": 19046.7784612,
+   "receipt_t": 1.209177791,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 1.206967166,
+   "cost": 19046.3319764,
+   "receipt_t": 1.209186291,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 1.207304541,
+   "cost": 19045.9107755,
+   "receipt_t": 1.209192666,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 1.208928125,
+   "cost": 19045.6699818,
+   "receipt_t": 1.209198833,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 1.209252166,
+   "cost": 19045.2729989,
+   "receipt_t": 1.209320041,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 1.209590666,
+   "cost": 19045.2439056,
+   "receipt_t": 1.209940916,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 1.217674958,
+   "cost": 19041.5363085,
+   "receipt_t": 1.2192845,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 1.364682708,
+   "cost": 19026.2166107,
+   "receipt_t": 1.364698333,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 1.450866458,
+   "cost": 19018.1016565,
+   "receipt_t": 1.450880708,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 1.451197875,
+   "cost": 19017.4190073,
+   "receipt_t": 1.452189291,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 1.45150675,
+   "cost": 19016.9978064,
+   "receipt_t": 1.452215666,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 1.451830291,
+   "cost": 19016.7972824,
+   "receipt_t": 1.452222083,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 1.452127166,
+   "cost": 19016.3693375,
+   "receipt_t": 1.452228041,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 1.452442166,
+   "cost": 19016.1507952,
+   "receipt_t": 1.452452,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 1.453369458,
+   "cost": 19016.1448808,
+   "receipt_t": 1.453381625,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.58943,
+   "cost": 19010.3301684,
+   "receipt_t": 2.589742708,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.58974725,
+   "cost": 19010.072004,
+   "receipt_t": 2.589803166,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.591568541,
+   "cost": 19010.0381777,
+   "receipt_t": 2.591914416,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.591899916,
+   "cost": 19009.8583094,
+   "receipt_t": 2.591923333,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.592535958,
+   "cost": 19009.7188302,
+   "receipt_t": 2.593363583,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.632674583,
+   "cost": 19009.6650871,
+   "receipt_t": 2.633422041,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.644835916,
+   "cost": 19006.642921,
+   "receipt_t": 2.645080833,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.646630375,
+   "cost": 18977.0477954,
+   "receipt_t": 2.646649875,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.646975666,
+   "cost": 18976.8292532,
+   "receipt_t": 2.64915875,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.647297708,
+   "cost": 18976.6651259,
+   "receipt_t": 2.6491905,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.650006166,
+   "cost": 18976.1884638,
+   "receipt_t": 2.652026625,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.650698125,
+   "cost": 18976.1481733,
+   "receipt_t": 2.652035291,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.652537916,
+   "cost": 18961.1426036,
+   "receipt_t": 2.653591583,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.653289625,
+   "cost": 18960.7527175,
+   "receipt_t": 2.653649958,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.6540055,
+   "cost": 18960.2666785,
+   "receipt_t": 2.655276416,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.654681375,
+   "cost": 18959.8938009,
+   "receipt_t": 2.655287916,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.655370416,
+   "cost": 18959.8217524,
+   "receipt_t": 2.656871916,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.65605675,
+   "cost": 18959.4189428,
+   "receipt_t": 2.65688425,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.660889875,
+   "cost": 18959.0882483,
+   "receipt_t": 2.662034166,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.66159475,
+   "cost": 18958.8300839,
+   "receipt_t": 2.662042208,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.662175375,
+   "cost": 18958.753613,
+   "receipt_t": 2.663668666,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.662551541,
+   "cost": 18958.7009607,
+   "receipt_t": 2.663676958,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.724054,
+   "cost": 18954.8423169,
+   "receipt_t": 2.725590916,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.724362333,
+   "cost": 18954.4650242,
+   "receipt_t": 2.7256005,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.724663125,
+   "cost": 18951.3560025,
+   "receipt_t": 2.725607333,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.767528583,
+   "cost": 18948.9905236,
+   "receipt_t": 2.768200208,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.767860291,
+   "cost": 18948.8351773,
+   "receipt_t": 2.768209958,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.771082208,
+   "cost": 18943.733698,
+   "receipt_t": 2.771094833,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.771809083,
+   "cost": 18942.7094725,
+   "receipt_t": 2.773033791,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.772506541,
+   "cost": 18942.4513081,
+   "receipt_t": 2.773043166,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.773212541,
+   "cost": 18941.7041194,
+   "receipt_t": 2.77325275,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.773880583,
+   "cost": 18941.6565788,
+   "receipt_t": 2.773889625,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.774703333,
+   "cost": 18941.5170996,
+   "receipt_t": 2.775206333,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.813697416,
+   "cost": 18940.626078,
+   "receipt_t": 2.813945375,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.814385125,
+   "cost": 18939.8091318,
+   "receipt_t": 2.814584416,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.81574425,
+   "cost": 18939.6737403,
+   "receipt_t": 2.816542625,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.816818625,
+   "cost": 18939.5000097,
+   "receipt_t": 2.818250083,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.817545125,
+   "cost": 18939.1271322,
+   "receipt_t": 2.818263458,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 2.818267875,
+   "cost": 18938.8638464,
+   "receipt_t": 2.819281083,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 3.387587416,
+   "cost": 18938.8362443,
+   "receipt_t": 3.387602125,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 3.38828775,
+   "cost": 18935.195823,
+   "receipt_t": 3.38830025,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 3.388990625,
+   "cost": 18929.5393097,
+   "receipt_t": 3.388998625,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 3.389693375,
+   "cost": 18929.0404799,
+   "receipt_t": 3.389705083,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 3.390365583,
+   "cost": 18926.3134243,
+   "receipt_t": 3.390378416,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 3.391079125,
+   "cost": 18917.925183,
+   "receipt_t": 3.391088583,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 3.391736916,
+   "cost": 18906.1451742,
+   "receipt_t": 3.391746041,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 3.392427291,
+   "cost": 18905.6551973,
+   "receipt_t": 3.392436541,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 3.393115291,
+   "cost": 18905.3017659,
+   "receipt_t": 3.39312275,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 3.394514625,
+   "cost": 18905.1622868,
+   "receipt_t": 3.39452325,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 3.395192625,
+   "cost": 18904.8703073,
+   "receipt_t": 3.395200333,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 3.395879083,
+   "cost": 18904.8378593,
+   "receipt_t": 3.395886666,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 3.397238458,
+   "cost": 18903.7278887,
+   "receipt_t": 3.397246041,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 3.434546208,
+   "cost": 18900.948076,
+   "receipt_t": 3.434560458,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 3.43521675,
+   "cost": 18900.9443406,
+   "receipt_t": 3.435225833,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 3.436578708,
+   "cost": 18900.8048614,
+   "receipt_t": 3.43659,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 3.441324041,
+   "cost": 18900.6952401,
+   "receipt_t": 3.441336708,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 3.441681833,
+   "cost": 18900.4352323,
+   "receipt_t": 3.441691583,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 3.502757625,
+   "cost": 18875.4367019,
+   "receipt_t": 3.503135291,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 3.503397791,
+   "cost": 18875.1766941,
+   "receipt_t": 3.503542791,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 3.503760125,
+   "cost": 18874.8070649,
+   "receipt_t": 3.510412375,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 3.504109458,
+   "cost": 18874.5661353,
+   "receipt_t": 3.5104245,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 3.504456458,
+   "cost": 18874.5386166,
+   "receipt_t": 3.510431208,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 4.04401475,
+   "cost": 18759.3351235,
+   "receipt_t": 4.045064958,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 4.044739166,
+   "cost": 18759.2087142,
+   "receipt_t": 4.045128375,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 4.045438416,
+   "cost": 18758.9532779,
+   "receipt_t": 4.046212041,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 4.046149416,
+   "cost": 18758.8110515,
+   "receipt_t": 4.046218875,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 4.054061125,
+   "cost": 18758.7308754,
+   "receipt_t": 4.055152833,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 4.054417291,
+   "cost": 18758.5913963,
+   "receipt_t": 4.055161666,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 4.054729333,
+   "cost": 18758.4714608,
+   "receipt_t": 4.05516825,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 4.055995958,
+   "cost": 18758.3637821,
+   "receipt_t": 4.0562435,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 4.0682365,
+   "cost": 18758.2302684,
+   "receipt_t": 4.069598333,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 4.068928333,
+   "cost": 18757.9748321,
+   "receipt_t": 4.069607875,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 4.069605416,
+   "cost": 18757.4599248,
+   "receipt_t": 4.069614666,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 4.07074325,
+   "cost": 18757.2413825,
+   "receipt_t": 4.071781166,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 4.071440125,
+   "cost": 18757.0004529,
+   "receipt_t": 4.071789541,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 4.072111208,
+   "cost": 18756.8609738,
+   "receipt_t": 4.072317791,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 4.074706583,
+   "cost": 18755.4554022,
+   "receipt_t": 4.076654541,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 4.075062083,
+   "cost": 18750.8147706,
+   "receipt_t": 4.076681,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 4.076049458,
+   "cost": 18750.5583346,
+   "receipt_t": 4.076688,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 4.076375416,
+   "cost": 18750.505316,
+   "receipt_t": 4.0766945,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 4.077021,
+   "cost": 18750.4707683,
+   "receipt_t": 4.077188041,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 4.07735925,
+   "cost": 18750.1216305,
+   "receipt_t": 4.07823725,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 4.077677833,
+   "cost": 18750.0139518,
+   "receipt_t": 4.078246708,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 4.185818458,
+   "cost": 18704.6180851,
+   "receipt_t": 4.18663975,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 4.186144458,
+   "cost": 18704.1031778,
+   "receipt_t": 4.186650791,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 4.186458,
+   "cost": 18703.8622482,
+   "receipt_t": 4.186660208,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 4.186783541,
+   "cost": 18703.6040838,
+   "receipt_t": 4.188033291,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 4.205791333,
+   "cost": 18703.424633,
+   "receipt_t": 4.206709125,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 4.206112708,
+   "cost": 18703.1664686,
+   "receipt_t": 4.206718541,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 4.206430416,
+   "cost": 18703.0587899,
+   "receipt_t": 4.206725416,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 5.643388041,
+   "cost": 18666.0417369,
+   "receipt_t": 5.643425,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 5.644056583,
+   "cost": 18665.7908511,
+   "receipt_t": 5.644678541,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.009798041,
+   "cost": 18649.584807,
+   "receipt_t": 7.009816666,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.010125291,
+   "cost": 18649.3137518,
+   "receipt_t": 7.010134708,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.010443541,
+   "cost": 18648.7291894,
+   "receipt_t": 7.010453541,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.010775208,
+   "cost": 18648.4884559,
+   "receipt_t": 7.010784291,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.011114208,
+   "cost": 18647.9712499,
+   "receipt_t": 7.011122916,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.011438166,
+   "cost": 18647.7527076,
+   "receipt_t": 7.011448333,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.0139695,
+   "cost": 18647.1998139,
+   "receipt_t": 7.013978125,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.01429725,
+   "cost": 18647.1734934,
+   "receipt_t": 7.014305875,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.094219833,
+   "cost": 18646.9614367,
+   "receipt_t": 7.094235208,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.094861708,
+   "cost": 18646.8929842,
+   "receipt_t": 7.09487125,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.138739458,
+   "cost": 18644.8441509,
+   "receipt_t": 7.139808333,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.139454583,
+   "cost": 18644.7364722,
+   "receipt_t": 7.139840833,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.140219875,
+   "cost": 18644.465417,
+   "receipt_t": 7.1431935,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.140899916,
+   "cost": 18644.4390965,
+   "receipt_t": 7.143205125,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.142104583,
+   "cost": 18644.3810837,
+   "receipt_t": 7.143215,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.257535083,
+   "cost": 18643.7330543,
+   "receipt_t": 7.258725791,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.274497041,
+   "cost": 18643.3283775,
+   "receipt_t": 7.274872875,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.274843833,
+   "cost": 18643.2206988,
+   "receipt_t": 7.274933083,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.275166625,
+   "cost": 18642.9496435,
+   "receipt_t": 7.276102791,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.276114958,
+   "cost": 18642.8203885,
+   "receipt_t": 7.279331791,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.276765,
+   "cost": 18642.6817916,
+   "receipt_t": 7.27934125,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.583343458,
+   "cost": 18608.0540413,
+   "receipt_t": 7.583835791,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.584054083,
+   "cost": 18607.4598569,
+   "receipt_t": 7.584847416,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.5847215,
+   "cost": 18601.0230851,
+   "receipt_t": 7.5848575,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.5851615,
+   "cost": 18600.5842375,
+   "receipt_t": 7.585549541,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.585515791,
+   "cost": 18600.2628575,
+   "receipt_t": 7.5855595,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.585836041,
+   "cost": 18599.8760652,
+   "receipt_t": 7.586484583,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.58618525,
+   "cost": 18599.5031876,
+   "receipt_t": 7.5865225,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.586501583,
+   "cost": 18598.9065005,
+   "receipt_t": 7.586529708,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.586831458,
+   "cost": 18598.8979269,
+   "receipt_t": 7.593299791,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.587480083,
+   "cost": 18598.6397625,
+   "receipt_t": 7.593312541,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.588096458,
+   "cost": 18598.3815981,
+   "receipt_t": 7.593320041,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.67511725,
+   "cost": 18598.3156086,
+   "receipt_t": 7.675905916,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.675826375,
+   "cost": 18598.2759864,
+   "receipt_t": 7.675917875,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.679098458,
+   "cost": 18590.825413,
+   "receipt_t": 7.679677625,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.679426958,
+   "cost": 18590.491308,
+   "receipt_t": 7.679687458,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.679900208,
+   "cost": 18590.2727658,
+   "receipt_t": 7.683878916,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.680662,
+   "cost": 18589.7949408,
+   "receipt_t": 7.683889291,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.710152958,
+   "cost": 18567.2795949,
+   "receipt_t": 7.710639916,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.710772083,
+   "cost": 18566.7924625,
+   "receipt_t": 7.714690791,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.711155208,
+   "cost": 18566.5342981,
+   "receipt_t": 7.714700041,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.711535583,
+   "cost": 18566.2761337,
+   "receipt_t": 7.714707041,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.711904,
+   "cost": 18566.0575915,
+   "receipt_t": 7.7147135,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.876140208,
+   "cost": 18551.7062399,
+   "receipt_t": 7.878204833,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.876914625,
+   "cost": 18550.9234979,
+   "receipt_t": 7.878266916,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.877631666,
+   "cost": 18550.1908981,
+   "receipt_t": 7.878274125,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.878375833,
+   "cost": 18549.5958254,
+   "receipt_t": 7.881041791,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.879044375,
+   "cost": 18549.2678277,
+   "receipt_t": 7.881051208,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.879791666,
+   "cost": 18549.0096633,
+   "receipt_t": 7.881058291,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.8804865,
+   "cost": 18548.6130617,
+   "receipt_t": 7.881064708,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.881841791,
+   "cost": 18547.9170413,
+   "receipt_t": 7.88185175,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.920872833,
+   "cost": 18542.7061297,
+   "receipt_t": 7.920965416,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.921580125,
+   "cost": 18542.2259864,
+   "receipt_t": 7.924157333,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.9222755,
+   "cost": 18541.6112416,
+   "receipt_t": 7.924166416,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.9231335,
+   "cost": 18541.370312,
+   "receipt_t": 7.924173375,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.98431225,
+   "cost": 18502.1989855,
+   "receipt_t": 7.98491,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.984669291,
+   "cost": 18501.7601379,
+   "receipt_t": 7.984920666,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 7.985013875,
+   "cost": 18501.0641175,
+   "receipt_t": 7.986350833,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 10.10168954,
+   "cost": 18491.8445947,
+   "receipt_t": 10.10269938,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 10.10238975,
+   "cost": 18491.6324357,
+   "receipt_t": 10.10276179,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 10.10309967,
+   "cost": 18490.6380637,
+   "receipt_t": 10.10330375,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 10.10381446,
+   "cost": 18490.5545999,
+   "receipt_t": 10.10708904,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 10.10453033,
+   "cost": 18490.531701,
+   "receipt_t": 10.10709808,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 10.10520525,
+   "cost": 18490.45523,
+   "receipt_t": 10.10710496,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 10.10583162,
+   "cost": 18486.5841916,
+   "receipt_t": 10.10711121,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 10.10652571,
+   "cost": 18486.2402297,
+   "receipt_t": 10.10711725,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 10.25460638,
+   "cost": 18437.3369026,
+   "receipt_t": 10.25487521,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 10.25585737,
+   "cost": 18437.0017988,
+   "receipt_t": 10.25608646,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 10.30501479,
+   "cost": 18436.8989839,
+   "receipt_t": 10.30502992,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 10.30572267,
+   "cost": 18436.5638801,
+   "receipt_t": 10.30573146,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 10.30641608,
+   "cost": 18436.3057157,
+   "receipt_t": 10.30642992,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 10.30713904,
+   "cost": 18436.2626293,
+   "receipt_t": 10.30715108,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 10.30978933,
+   "cost": 18435.583181,
+   "receipt_t": 10.30980238,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 10.46103592,
+   "cost": 18429.1501106,
+   "receipt_t": 10.46177321,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 10.46136796,
+   "cost": 18428.5050708,
+   "receipt_t": 10.46178413,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 10.46169238,
+   "cost": 18427.9140937,
+   "receipt_t": 10.46179158,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 10.46235754,
+   "cost": 18427.4519571,
+   "receipt_t": 10.46451025,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 10.46312425,
+   "cost": 18426.7337183,
+   "receipt_t": 10.46451971,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 10.46387325,
+   "cost": 18426.4927887,
+   "receipt_t": 10.46452696,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 10.46751971,
+   "cost": 18426.0242607,
+   "receipt_t": 10.46814558,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 10.46822863,
+   "cost": 18425.6703133,
+   "receipt_t": 10.47177383,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 10.46891708,
+   "cost": 18425.4566188,
+   "receipt_t": 10.47178221,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 10.55699808,
+   "cost": 18420.8174218,
+   "receipt_t": 10.55817446,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 10.55769196,
+   "cost": 18420.5837621,
+   "receipt_t": 10.55823925,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 10.55857533,
+   "cost": 18420.3838968,
+   "receipt_t": 10.56066708,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 10.55992,
+   "cost": 18420.1702022,
+   "receipt_t": 10.56067721,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 10.5613825,
+   "cost": 18419.8350984,
+   "receipt_t": 10.5628555,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 11.58478521,
+   "cost": 18413.2959085,
+   "receipt_t": 11.58631196,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 11.58709033,
+   "cost": 18409.7705942,
+   "receipt_t": 11.58803154,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 11.587427,
+   "cost": 18409.7280436,
+   "receipt_t": 11.58804154,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 11.58774283,
+   "cost": 18409.2333309,
+   "receipt_t": 11.58804883,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 11.58840962,
+   "cost": 18409.2278972,
+   "receipt_t": 11.59031529,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 11.58873096,
+   "cost": 18408.9697328,
+   "receipt_t": 11.59032575,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 11.59725558,
+   "cost": 18408.9628525,
+   "receipt_t": 11.59809358,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 11.59858958,
+   "cost": 18408.8007147,
+   "receipt_t": 11.60035367,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 11.59928308,
+   "cost": 18408.6743054,
+   "receipt_t": 11.60038762,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 11.59991788,
+   "cost": 18408.4269321,
+   "receipt_t": 11.60038425,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 11.60058488,
+   "cost": 18407.9647955,
+   "receipt_t": 11.60060763,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 11.60129979,
+   "cost": 18407.6306905,
+   "receipt_t": 11.60236283,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 11.60195271,
+   "cost": 18407.3897609,
+   "receipt_t": 11.60237738,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 11.60320671,
+   "cost": 18407.048608,
+   "receipt_t": 11.60482633,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 11.60356625,
+   "cost": 18406.8386229,
+   "receipt_t": 11.60483758,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 11.60389983,
+   "cost": 18406.5266658,
+   "receipt_t": 11.60484692,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 11.60456775,
+   "cost": 18406.3576652,
+   "receipt_t": 11.60485596,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 11.60489979,
+   "cost": 18406.099206,
+   "receipt_t": 11.60493525,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 12.40834954,
+   "cost": 18387.9175958,
+   "receipt_t": 12.40980817,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 12.40906462,
+   "cost": 18387.3234114,
+   "receipt_t": 12.40986862,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 12.40977304,
+   "cost": 18386.6110801,
+   "receipt_t": 12.40987558,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 12.41042229,
+   "cost": 18386.1163674,
+   "receipt_t": 12.41077379,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 12.41109571,
+   "cost": 18385.4588343,
+   "receipt_t": 12.41289442,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 12.41178075,
+   "cost": 18384.7405955,
+   "receipt_t": 12.41506438,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 12.41245987,
+   "cost": 18384.5220533,
+   "receipt_t": 12.41507183,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 12.41328117,
+   "cost": 18384.0941083,
+   "receipt_t": 12.41507833,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 12.41399942,
+   "cost": 18383.9444135,
+   "receipt_t": 12.41508446,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 12.41535079,
+   "cost": 18383.7584031,
+   "receipt_t": 12.41566704,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 12.41573525,
+   "cost": 18383.7005961,
+   "receipt_t": 12.41647158,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 12.41680483,
+   "cost": 18383.6643968,
+   "receipt_t": 12.41694883,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 12.51061354,
+   "cost": 18383.1707648,
+   "receipt_t": 12.51167558,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 12.66793996,
+   "cost": 18239.1871811,
+   "receipt_t": 12.66796483,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 12.66833279,
+   "cost": 18238.8380433,
+   "receipt_t": 12.66834225,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 12.66905292,
+   "cost": 18238.0138413,
+   "receipt_t": 12.66906208,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 12.67046196,
+   "cost": 18237.9787796,
+   "receipt_t": 12.670472,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 12.67081167,
+   "cost": 18237.970206,
+   "receipt_t": 12.67082079,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 12.76410683,
+   "cost": 18237.9308381,
+   "receipt_t": 12.76412237,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 12.76441187,
+   "cost": 18237.6788703,
+   "receipt_t": 12.76442263,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 12.76785575,
+   "cost": 18237.4055902,
+   "receipt_t": 12.76797546,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 12.76817725,
+   "cost": 18237.1556813,
+   "receipt_t": 12.76819221,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 12.76851679,
+   "cost": 18237.0407041,
+   "receipt_t": 12.76869233,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 12.76976433,
+   "cost": 18236.8733006,
+   "receipt_t": 12.77023517,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 12.77007967,
+   "cost": 18236.6213328,
+   "receipt_t": 12.77024333,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 12.7706335,
+   "cost": 18236.5535162,
+   "receipt_t": 12.77098554,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 12.77132779,
+   "cost": 18236.3981698,
+   "receipt_t": 12.77395187,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 12.7727225,
+   "cost": 18236.3979963,
+   "receipt_t": 12.7739625,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 12.77344363,
+   "cost": 18236.3894227,
+   "receipt_t": 12.77397196,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 13.85166975,
+   "cost": 18214.7997683,
+   "receipt_t": 13.85178171,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 13.85439962,
+   "cost": 18214.7553485,
+   "receipt_t": 13.85464175,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 13.85491646,
+   "cost": 18214.4416998,
+   "receipt_t": 13.85585546,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 13.85529942,
+   "cost": 18214.0779268,
+   "receipt_t": 13.85586354,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 13.85567171,
+   "cost": 18211.0049403,
+   "receipt_t": 13.85587025,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 13.85599571,
+   "cost": 18210.7410236,
+   "receipt_t": 13.85931687,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 13.85797979,
+   "cost": 18208.4899355,
+   "receipt_t": 13.85932696,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 13.85829754,
+   "cost": 18208.2861258,
+   "receipt_t": 13.85933388,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 13.85861346,
+   "cost": 18207.8900545,
+   "receipt_t": 13.85934029,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 13.899473,
+   "cost": 18203.7093471,
+   "receipt_t": 13.90036042,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 13.90306038,
+   "cost": 18203.6291037,
+   "receipt_t": 13.90307208,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 13.90373521,
+   "cost": 18203.4492902,
+   "receipt_t": 13.90811121,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 14.32125433,
+   "cost": 18192.2905391,
+   "receipt_t": 14.32132329,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 14.32195525,
+   "cost": 18191.745573,
+   "receipt_t": 14.32545237,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 14.32269621,
+   "cost": 18191.0332417,
+   "receipt_t": 14.32546288,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 14.32345113,
+   "cost": 18190.5016195,
+   "receipt_t": 14.32546975,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 14.32414746,
+   "cost": 18190.0736745,
+   "receipt_t": 14.32549804,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 14.32486154,
+   "cost": 18189.7245367,
+   "receipt_t": 14.32550433,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 14.32554546,
+   "cost": 18189.3284655,
+   "receipt_t": 14.32654562,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 14.32628054,
+   "cost": 18189.0785565,
+   "receipt_t": 14.32655617,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 14.32697554,
+   "cost": 18188.8146399,
+   "receipt_t": 14.32960671,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 14.32769017,
+   "cost": 18188.6592935,
+   "receipt_t": 14.32961904,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 16.84543246,
+   "cost": 18166.6777963,
+   "receipt_t": 16.84616483,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 16.84615308,
+   "cost": 18166.1461741,
+   "receipt_t": 16.84622796,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 16.84687021,
+   "cost": 18165.7970363,
+   "receipt_t": 16.84806233,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 16.84758887,
+   "cost": 18165.4448224,
+   "receipt_t": 16.84807471,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 16.84826771,
+   "cost": 18165.311362,
+   "receipt_t": 16.84836738,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 16.84896667,
+   "cost": 18164.8834171,
+   "receipt_t": 16.85132279,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 16.849633,
+   "cost": 18164.5253937,
+   "receipt_t": 16.85133204,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 16.85031304,
+   "cost": 18164.4646708,
+   "receipt_t": 16.85133883,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 16.85100383,
+   "cost": 18164.4279467,
+   "receipt_t": 16.85134508,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 16.93791113,
+   "cost": 18163.9386571,
+   "receipt_t": 16.93885138,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 16.93862388,
+   "cost": 18163.6742448,
+   "receipt_t": 16.93886267,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 16.93936408,
+   "cost": 18163.0277576,
+   "receipt_t": 16.94128467,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 16.94003604,
+   "cost": 18162.7390853,
+   "receipt_t": 16.94129462,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 16.94171242,
+   "cost": 18162.608806,
+   "receipt_t": 16.942076,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 16.94209033,
+   "cost": 18162.5744095,
+   "receipt_t": 16.94241112,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 17.24794038,
+   "cost": 18137.8610349,
+   "receipt_t": 17.24796692,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 17.24868925,
+   "cost": 18137.4330899,
+   "receipt_t": 17.24869758,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 17.24990729,
+   "cost": 18137.080876,
+   "receipt_t": 17.24992092,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 17.25055863,
+   "cost": 18136.8530435,
+   "receipt_t": 17.25056692,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 17.25194296,
+   "cost": 18136.625851,
+   "receipt_t": 17.25195338,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 17.25262883,
+   "cost": 18136.5891269,
+   "receipt_t": 17.25263808,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 17.25332867,
+   "cost": 18136.5547303,
+   "receipt_t": 17.25333679,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 17.25734713,
+   "cost": 18136.3270421,
+   "receipt_t": 17.2587965,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 17.2581025,
+   "cost": 18136.3081052,
+   "receipt_t": 17.25880404,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 17.25882825,
+   "cost": 18136.2713811,
+   "receipt_t": 17.25883758,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 17.73312,
+   "cost": 18114.9453411,
+   "receipt_t": 17.73373858,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 17.73344621,
+   "cost": 18114.5362852,
+   "receipt_t": 17.73380342,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 17.73377917,
+   "cost": 18114.1634076,
+   "receipt_t": 17.73381087,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 17.73409192,
+   "cost": 18114.154834,
+   "receipt_t": 17.73473396,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 17.73503587,
+   "cost": 18113.8005872,
+   "receipt_t": 17.73811746,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 17.73534408,
+   "cost": 18113.4891018,
+   "receipt_t": 17.73812775,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 17.73565858,
+   "cost": 18113.0095225,
+   "receipt_t": 17.73813538,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 17.77985337,
+   "cost": 18112.8716074,
+   "receipt_t": 17.77988558,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 17.78015717,
+   "cost": 18112.5579587,
+   "receipt_t": 17.78269908,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 17.78075517,
+   "cost": 18112.4126574,
+   "receipt_t": 17.78270963,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 17.99278292,
+   "cost": 18110.6863787,
+   "receipt_t": 17.99311042,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 17.99312954,
+   "cost": 18110.2773227,
+   "receipt_t": 17.99317375,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 17.99348308,
+   "cost": 18110.0129104,
+   "receipt_t": 17.99475758,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 17.99379858,
+   "cost": 18109.6992618,
+   "receipt_t": 17.99476704,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 17.99414171,
+   "cost": 18109.4353452,
+   "receipt_t": 17.99477375,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 17.99446971,
+   "cost": 18109.3276664,
+   "receipt_t": 17.99477975,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 17.99478713,
+   "cost": 18109.069502,
+   "receipt_t": 17.99596542,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 17.99510342,
+   "cost": 18108.9509752,
+   "receipt_t": 17.99597512,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 17.99604733,
+   "cost": 18108.8789267,
+   "receipt_t": 17.99622904,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 17.996559,
+   "cost": 18108.7909856,
+   "receipt_t": 17.99993733,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 17.998767,
+   "cost": 18108.0849127,
+   "receipt_t": 17.99994767,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 18.00159808,
+   "cost": 18107.8592126,
+   "receipt_t": 18.00160963,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 18.00230592,
+   "cost": 18107.486335,
+   "receipt_t": 18.00288892,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 18.00296187,
+   "cost": 18107.4142865,
+   "receipt_t": 18.0031065,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 21.45877271,
+   "cost": 18090.6927997,
+   "receipt_t": 21.460124,
+   "worker": 6,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 23.64089796,
+   "cost": 18081.6688405,
+   "receipt_t": 23.64271125,
+   "worker": 1,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 23.64122558,
+   "cost": 18080.9167023,
+   "receipt_t": 23.64272246,
+   "worker": 1,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 23.64155846,
+   "cost": 18080.5624089,
+   "receipt_t": 23.64272933,
+   "worker": 1,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 23.64186988,
+   "cost": 18080.2596448,
+   "receipt_t": 23.64273563,
+   "worker": 1,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 23.64219454,
+   "cost": 18079.7449085,
+   "receipt_t": 23.64274175,
+   "worker": 1,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 23.64251642,
+   "cost": 18079.7341116,
+   "receipt_t": 23.64274767,
+   "worker": 1,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 23.64282379,
+   "cost": 18079.6186059,
+   "receipt_t": 23.64714633,
+   "worker": 1,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 23.64313758,
+   "cost": 18079.5659536,
+   "receipt_t": 23.64715679,
+   "worker": 1,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 23.644666,
+   "cost": 18078.8765047,
+   "receipt_t": 23.64719033,
+   "worker": 1,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 23.75116925,
+   "cost": 18048.9491259,
+   "receipt_t": 23.75146625,
+   "worker": 1,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 23.75146904,
+   "cost": 18048.6463618,
+   "receipt_t": 23.75147742,
+   "worker": 1,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 23.75219988,
+   "cost": 18048.4425521,
+   "receipt_t": 23.75450338,
+   "worker": 1,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 23.75292742,
+   "cost": 18048.2554139,
+   "receipt_t": 23.75451137,
+   "worker": 1,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 23.75359554,
+   "cost": 18047.9011205,
+   "receipt_t": 23.75451783,
+   "worker": 1,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 24.94269383,
+   "cost": 18046.449642,
+   "receipt_t": 24.94306313,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 24.94462579,
+   "cost": 18045.5749096,
+   "receipt_t": 24.94702371,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 24.94533833,
+   "cost": 18044.3016073,
+   "receipt_t": 24.94703346,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 24.94605533,
+   "cost": 18044.0682089,
+   "receipt_t": 24.94704079,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 24.94673683,
+   "cost": 18043.6953313,
+   "receipt_t": 24.94704721,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 24.94741571,
+   "cost": 18043.1427054,
+   "receipt_t": 24.94750538,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 24.94810375,
+   "cost": 18042.9483148,
+   "receipt_t": 24.94911808,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 24.94945079,
+   "cost": 18042.9175184,
+   "receipt_t": 24.95034288,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 24.95547975,
+   "cost": 18042.2568172,
+   "receipt_t": 24.95706704,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 24.95584654,
+   "cost": 18042.0977228,
+   "receipt_t": 24.95707583,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 24.98376108,
+   "cost": 18041.6880431,
+   "receipt_t": 24.98393208,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 24.98406846,
+   "cost": 18041.4546447,
+   "receipt_t": 24.98454929,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 24.98437746,
+   "cost": 18041.250835,
+   "receipt_t": 24.98455708,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 24.9849095,
+   "cost": 18041.0954886,
+   "receipt_t": 24.98615129,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 24.98564892,
+   "cost": 18041.0428363,
+   "receipt_t": 24.98615996,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 24.98776792,
+   "cost": 18041.0276359,
+   "receipt_t": 24.98996358,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 24.99114021,
+   "cost": 18040.6358829,
+   "receipt_t": 24.99302192,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 25.955662,
+   "cost": 17916.2601864,
+   "receipt_t": 25.95632104,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 25.95598308,
+   "cost": 17915.8828105,
+   "receipt_t": 25.95638296,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 25.95661425,
+   "cost": 17915.7799925,
+   "receipt_t": 25.9569765,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 25.95692242,
+   "cost": 17915.6246461,
+   "receipt_t": 25.95698592,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 25.95721858,
+   "cost": 17915.5568296,
+   "receipt_t": 25.957433,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 25.98502379,
+   "cost": 17914.8032807,
+   "receipt_t": 25.98560283,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 25.98571917,
+   "cost": 17914.7506284,
+   "receipt_t": 25.98669271,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 26.206083,
+   "cost": 17914.7314369,
+   "receipt_t": 26.20610496,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 26.20644646,
+   "cost": 17914.4732725,
+   "receipt_t": 26.20645596,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 26.20750321,
+   "cost": 17914.0600961,
+   "receipt_t": 26.20751579,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 26.20783158,
+   "cost": 17913.7058027,
+   "receipt_t": 26.20784417,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 26.20816288,
+   "cost": 17913.501993,
+   "receipt_t": 26.208173,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 26.2084935,
+   "cost": 17913.3736608,
+   "receipt_t": 26.20850283,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 27.36381762,
+   "cost": 17904.6290351,
+   "receipt_t": 27.36467654,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 27.36606217,
+   "cost": 17904.5051209,
+   "receipt_t": 27.36637479,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 27.36637617,
+   "cost": 17904.4743245,
+   "receipt_t": 27.36638529,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 27.38667608,
+   "cost": 17904.4129958,
+   "receipt_t": 27.38669167,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 27.38700529,
+   "cost": 17904.2846636,
+   "receipt_t": 27.38701633,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 27.38764533,
+   "cost": 17904.2239406,
+   "receipt_t": 27.3878015,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 27.38826646,
+   "cost": 17903.9595283,
+   "receipt_t": 27.38869317,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 28.13029958,
+   "cost": 17903.9457215,
+   "receipt_t": 28.13100775,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 28.13101187,
+   "cost": 17903.7271792,
+   "receipt_t": 28.13207558,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 28.13235954,
+   "cost": 17903.1979911,
+   "receipt_t": 28.13386246,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 28.13306712,
+   "cost": 17902.8436978,
+   "receipt_t": 28.1338715,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 28.13374658,
+   "cost": 17902.7042186,
+   "receipt_t": 28.13387796,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 28.13446183,
+   "cost": 17902.3828386,
+   "receipt_t": 28.13464979,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 28.201593,
+   "cost": 17902.3301863,
+   "receipt_t": 28.20161558,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 28.99859808,
+   "cost": 17900.458934,
+   "receipt_t": 29.00001029,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 28.99932379,
+   "cost": 17900.1046406,
+   "receipt_t": 29.00007079,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 29.00002863,
+   "cost": 17899.7272647,
+   "receipt_t": 29.00007804,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 29.00071842,
+   "cost": 17899.523455,
+   "receipt_t": 29.00085033,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 29.00138863,
+   "cost": 17899.0769702,
+   "receipt_t": 29.00698671,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 29.00277129,
+   "cost": 17898.8360406,
+   "receipt_t": 29.00699808,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 29.00344429,
+   "cost": 17898.4913447,
+   "receipt_t": 29.0070055,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 29.00413683,
+   "cost": 17898.2274281,
+   "receipt_t": 29.007012,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 29.00545642,
+   "cost": 17898.0720817,
+   "receipt_t": 29.00701833,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 29.00862404,
+   "cost": 17897.944304,
+   "receipt_t": 29.00874504,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 29.23058225,
+   "cost": 17887.0335476,
+   "receipt_t": 29.23060025,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 29.23126088,
+   "cost": 17886.0549239,
+   "receipt_t": 29.231269,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 29.23194467,
+   "cost": 17885.8995775,
+   "receipt_t": 29.23195229,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 29.24031163,
+   "cost": 17885.0553703,
+   "receipt_t": 29.24032383,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 29.24064758,
+   "cost": 17884.4088831,
+   "receipt_t": 29.24065625,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 29.24096571,
+   "cost": 17883.884508,
+   "receipt_t": 29.24097763,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 29.24129358,
+   "cost": 17883.4774277,
+   "receipt_t": 29.24130283,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 29.24161921,
+   "cost": 17883.4096112,
+   "receipt_t": 29.24163071,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 29.24192033,
+   "cost": 17883.1451988,
+   "receipt_t": 29.24192892,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 29.24224296,
+   "cost": 17883.0954371,
+   "receipt_t": 29.24225496,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 29.24255275,
+   "cost": 17882.7411437,
+   "receipt_t": 29.24256175,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 29.24377237,
+   "cost": 17881.1258251,
+   "receipt_t": 29.24378213,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 29.24410571,
+   "cost": 17876.9905645,
+   "receipt_t": 29.24411475,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 29.24441604,
+   "cost": 17876.7496349,
+   "receipt_t": 29.24442538,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 29.244754,
+   "cost": 17873.7475898,
+   "receipt_t": 29.24476558,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 29.24507717,
+   "cost": 17873.3702138,
+   "receipt_t": 29.24508683,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 29.24539442,
+   "cost": 17873.2148675,
+   "receipt_t": 29.24540338,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 29.24632475,
+   "cost": 17872.8701715,
+   "receipt_t": 29.24633429,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 29.37753463,
+   "cost": 17870.9944206,
+   "receipt_t": 29.37755629,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 29.37786008,
+   "cost": 17870.6170446,
+   "receipt_t": 29.37787975,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 29.37878325,
+   "cost": 17870.4761619,
+   "receipt_t": 29.37879254,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 29.37908567,
+   "cost": 17870.2117495,
+   "receipt_t": 29.37909425,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 29.37939517,
+   "cost": 17870.143933,
+   "receipt_t": 29.37940404,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 29.45815325,
+   "cost": 17860.6656983,
+   "receipt_t": 29.45818946,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 29.45895987,
+   "cost": 17860.613046,
+   "receipt_t": 29.45897817,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 33.385265,
+   "cost": 17843.8604178,
+   "receipt_t": 33.38566354,
+   "worker": 6,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 33.38558529,
+   "cost": 17842.9975907,
+   "receipt_t": 33.38572979,
+   "worker": 6,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 33.38588767,
+   "cost": 17842.5625146,
+   "receipt_t": 33.3886405,
+   "worker": 6,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 33.3862175,
+   "cost": 17842.2256958,
+   "receipt_t": 33.38864971,
+   "worker": 6,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 33.38685154,
+   "cost": 17839.3391317,
+   "receipt_t": 33.38865646,
+   "worker": 6,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 33.38717071,
+   "cost": 17839.0747194,
+   "receipt_t": 33.38866258,
+   "worker": 6,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 33.387806,
+   "cost": 17838.6289898,
+   "receipt_t": 33.3886685,
+   "worker": 6,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 33.38811196,
+   "cost": 17838.6192384,
+   "receipt_t": 33.38867454,
+   "worker": 6,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 33.88599446,
+   "cost": 17788.0700607,
+   "receipt_t": 33.88602267,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 33.88634,
+   "cost": 17787.7108894,
+   "receipt_t": 33.88635304,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 33.88669054,
+   "cost": 17787.4464771,
+   "receipt_t": 33.88670154,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 33.88702367,
+   "cost": 17787.0942632,
+   "receipt_t": 33.887035,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 33.88801171,
+   "cost": 17786.8145292,
+   "receipt_t": 33.88802617,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 35.00254783,
+   "cost": 17781.8233795,
+   "receipt_t": 35.00255975,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 35.00287083,
+   "cost": 17781.1768923,
+   "receipt_t": 35.00288029,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 35.00320462,
+   "cost": 17781.1161693,
+   "receipt_t": 35.00321362,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 35.00466083,
+   "cost": 17781.0749675,
+   "receipt_t": 35.00467746,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 35.00536221,
+   "cost": 17780.6594296,
+   "receipt_t": 35.005375,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 35.00608992,
+   "cost": 17780.0446847,
+   "receipt_t": 35.00610875,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 35.00682021,
+   "cost": 17779.3323534,
+   "receipt_t": 35.00682887,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 35.00778754,
+   "cost": 17778.738169,
+   "receipt_t": 35.00779983,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 35.00925354,
+   "cost": 17778.6754344,
+   "receipt_t": 35.00926279,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 35.00991521,
+   "cost": 17778.4737567,
+   "receipt_t": 35.00992892,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 36.20345783,
+   "cost": 17775.6928302,
+   "receipt_t": 36.20347062,
+   "worker": 6,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 36.20414658,
+   "cost": 17775.2463453,
+   "receipt_t": 36.20415488,
+   "worker": 6,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 36.20486746,
+   "cost": 17775.1128849,
+   "receipt_t": 36.20487696,
+   "worker": 6,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 36.20553871,
+   "cost": 17774.8484726,
+   "receipt_t": 36.20554642,
+   "worker": 6,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 36.20686596,
+   "cost": 17774.6321753,
+   "receipt_t": 36.2068735,
+   "worker": 6,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 36.20756967,
+   "cost": 17774.5895521,
+   "receipt_t": 36.20758075,
+   "worker": 6,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 36.20889596,
+   "cost": 17772.3239914,
+   "receipt_t": 36.20890679,
+   "worker": 6,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 36.20955317,
+   "cost": 17772.0964796,
+   "receipt_t": 36.20956129,
+   "worker": 6,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 36.21009987,
+   "cost": 17771.9436745,
+   "receipt_t": 36.21011246,
+   "worker": 6,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 37.02432796,
+   "cost": 17764.7273025,
+   "receipt_t": 37.0251325,
+   "worker": 6,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 37.0246695,
+   "cost": 17764.2002509,
+   "receipt_t": 37.025192,
+   "worker": 6,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 37.02498283,
+   "cost": 17763.7014211,
+   "receipt_t": 37.02519904,
+   "worker": 6,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 37.02532358,
+   "cost": 17763.1485274,
+   "receipt_t": 37.02626475,
+   "worker": 6,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 37.02565804,
+   "cost": 17762.8846108,
+   "receipt_t": 37.026275,
+   "worker": 6,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 37.02595517,
+   "cost": 17761.9749135,
+   "receipt_t": 37.02628275,
+   "worker": 6,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 37.02626225,
+   "cost": 17761.5469685,
+   "receipt_t": 37.02628896,
+   "worker": 6,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 37.02657317,
+   "cost": 17761.1695926,
+   "receipt_t": 37.02773533,
+   "worker": 6,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 37.0269095,
+   "cost": 17760.8152992,
+   "receipt_t": 37.02774442,
+   "worker": 6,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 37.07754821,
+   "cost": 17760.5493405,
+   "receipt_t": 37.07958042,
+   "worker": 6,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 37.07825317,
+   "cost": 17760.3330433,
+   "receipt_t": 37.07959046,
+   "worker": 6,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 37.95845875,
+   "cost": 17739.2669482,
+   "receipt_t": 37.96026558,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 37.95918779,
+   "cost": 17738.6287504,
+   "receipt_t": 37.96032067,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 37.95987279,
+   "cost": 17738.0958068,
+   "receipt_t": 37.96036463,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 37.96057629,
+   "cost": 17737.6678619,
+   "receipt_t": 37.96303246,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 37.961311,
+   "cost": 17737.3135685,
+   "receipt_t": 37.96304025,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 37.9620035,
+   "cost": 17736.9252014,
+   "receipt_t": 37.96304667,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 38.55428088,
+   "cost": 17727.0450988,
+   "receipt_t": 38.55430933,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 38.55499771,
+   "cost": 17726.5437861,
+   "receipt_t": 38.55501383,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 38.55639025,
+   "cost": 17726.1819441,
+   "receipt_t": 38.55639992,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 38.55707096,
+   "cost": 17725.6831143,
+   "receipt_t": 38.55707967,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 38.85802396,
+   "cost": 17713.7287691,
+   "receipt_t": 38.85897421,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 38.858716,
+   "cost": 17713.2043941,
+   "receipt_t": 38.85904004,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 38.85950617,
+   "cost": 17712.696125,
+   "receipt_t": 38.85978496,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 38.860029,
+   "cost": 17712.1631814,
+   "receipt_t": 38.86242204,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 38.86041246,
+   "cost": 17711.808888,
+   "receipt_t": 38.86243225,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 38.86076217,
+   "cost": 17711.6072104,
+   "receipt_t": 38.86244046,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 38.861102,
+   "cost": 17711.1721343,
+   "receipt_t": 38.86244758,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 38.86143571,
+   "cost": 17711.1134497,
+   "receipt_t": 38.86249821,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 38.86305254,
+   "cost": 17711.0407123,
+   "receipt_t": 38.86360992,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 38.86336675,
+   "cost": 17710.9799893,
+   "receipt_t": 38.86362238,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 38.8639925,
+   "cost": 17710.715577,
+   "receipt_t": 38.86492683,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 39.10694687,
+   "cost": 17710.1549313,
+   "receipt_t": 39.10970075,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 39.10763925,
+   "cost": 17707.8360694,
+   "receipt_t": 39.10971425,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 39.10836933,
+   "cost": 17707.1626718,
+   "receipt_t": 39.1097225,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 39.10902079,
+   "cost": 17706.6382967,
+   "receipt_t": 39.10977708,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 39.10971054,
+   "cost": 17706.085403,
+   "receipt_t": 39.10991079,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 39.11052929,
+   "cost": 17705.4389157,
+   "receipt_t": 39.11058763,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 39.1112445,
+   "cost": 17705.3802312,
+   "receipt_t": 39.114397,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 39.11194567,
+   "cost": 17705.0259379,
+   "receipt_t": 39.11440637,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 39.11266225,
+   "cost": 17704.7462039,
+   "receipt_t": 39.1144135,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 39.14161638,
+   "cost": 17704.7210546,
+   "receipt_t": 39.14395175,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 39.14221975,
+   "cost": 17704.4212438,
+   "receipt_t": 39.14396158,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 39.14252804,
+   "cost": 17704.3605208,
+   "receipt_t": 39.14396837,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 39.14551021,
+   "cost": 17704.2686281,
+   "receipt_t": 39.14752567,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 39.14584433,
+   "cost": 17704.0669504,
+   "receipt_t": 39.14753583,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 39.24495567,
+   "cost": 17703.9149959,
+   "receipt_t": 39.24496667,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 39.24529133,
+   "cost": 17703.2885496,
+   "receipt_t": 39.24530071,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 39.24563238,
+   "cost": 17703.0241372,
+   "receipt_t": 39.24564142,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 39.47729983,
+   "cost": 17702.150818,
+   "receipt_t": 39.47740067,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 39.47764554,
+   "cost": 17701.6178744,
+   "receipt_t": 39.47860512,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 39.47797458,
+   "cost": 17701.1827983,
+   "receipt_t": 39.4786135,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 39.47829529,
+   "cost": 17700.7363135,
+   "receipt_t": 39.478621,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 39.47861392,
+   "cost": 17700.3083685,
+   "receipt_t": 39.47862729,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 39.47984421,
+   "cost": 17699.9544052,
+   "receipt_t": 39.4809235,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 39.48016592,
+   "cost": 17699.566038,
+   "receipt_t": 39.48093375,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 39.48047567,
+   "cost": 17699.4325776,
+   "receipt_t": 39.48094088,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 39.48079388,
+   "cost": 17699.1681653,
+   "receipt_t": 39.48094717,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 39.48111996,
+   "cost": 17699.1074423,
+   "receipt_t": 39.48286696,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 40.37478912,
+   "cost": 17667.0718651,
+   "receipt_t": 40.37863696,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 42.27280529,
+   "cost": 17666.4911175,
+   "receipt_t": 42.27348883,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 42.27499721,
+   "cost": 17653.2015213,
+   "receipt_t": 42.2764705,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 42.27565342,
+   "cost": 17649.1034419,
+   "receipt_t": 42.27647754,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 42.27600683,
+   "cost": 17649.0507896,
+   "receipt_t": 42.27648383,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 42.27671317,
+   "cost": 17645.2048701,
+   "receipt_t": 42.27838896,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 42.27742663,
+   "cost": 17645.2026555,
+   "receipt_t": 42.27839813,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 42.51099479,
+   "cost": 17645.1534993,
+   "receipt_t": 42.51354054,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 42.51161046,
+   "cost": 17645.100847,
+   "receipt_t": 42.51355196,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 42.51192575,
+   "cost": 17644.8952903,
+   "receipt_t": 42.51355929,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 46.14867867,
+   "cost": 17640.3758023,
+   "receipt_t": 46.14869221,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 46.152161,
+   "cost": 17638.0654832,
+   "receipt_t": 46.15217729,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 46.15284987,
+   "cost": 17637.0960126,
+   "receipt_t": 46.15285854,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 46.15613875,
+   "cost": 17636.618733,
+   "receipt_t": 46.15614925,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 46.15680558,
+   "cost": 17636.4914988,
+   "receipt_t": 46.156814,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 46.15743475,
+   "cost": 17636.4307758,
+   "receipt_t": 46.15744729,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 46.15781383,
+   "cost": 17636.210916,
+   "receipt_t": 46.15782542,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 46.15816063,
+   "cost": 17636.1522315,
+   "receipt_t": 46.15817546,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 46.26933188,
+   "cost": 17634.136408,
+   "receipt_t": 46.26949738,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 46.27001142,
+   "cost": 17633.6337864,
+   "receipt_t": 46.27108038,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 46.27068404,
+   "cost": 17632.8912187,
+   "receipt_t": 46.2710905,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 46.27134863,
+   "cost": 17632.1694475,
+   "receipt_t": 46.27262717,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 46.27201671,
+   "cost": 17631.6895681,
+   "receipt_t": 46.27263879,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 46.27769929,
+   "cost": 17631.6177964,
+   "receipt_t": 46.27957971,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 46.2780245,
+   "cost": 17631.3979366,
+   "receipt_t": 46.27959208,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 46.27835904,
+   "cost": 17631.1335243,
+   "receipt_t": 46.27959896,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 46.27866721,
+   "cost": 17631.0000639,
+   "receipt_t": 46.27960529,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 46.27897333,
+   "cost": 17630.9413794,
+   "receipt_t": 46.27961179,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 46.27962788,
+   "cost": 17630.8887271,
+   "receipt_t": 46.27988129,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 46.31890117,
+   "cost": 17630.7611642,
+   "receipt_t": 46.32098833,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 46.319228,
+   "cost": 17630.039393,
+   "receipt_t": 46.32100058,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 46.31955646,
+   "cost": 17629.5123415,
+   "receipt_t": 46.32105142,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 46.31987383,
+   "cost": 17629.0097199,
+   "receipt_t": 46.32105792,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 46.32021763,
+   "cost": 17628.6213528,
+   "receipt_t": 46.32106421,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 46.32087842,
+   "cost": 17628.5084072,
+   "receipt_t": 46.32107029,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 46.32119104,
+   "cost": 17628.1200401,
+   "receipt_t": 46.32561337,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 46.32152092,
+   "cost": 17628.0613556,
+   "receipt_t": 46.32562596,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 46.34701612,
+   "cost": 17627.6880554,
+   "receipt_t": 46.34722171,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 46.34734071,
+   "cost": 17627.6293709,
+   "receipt_t": 46.34735225,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 46.3476395,
+   "cost": 17627.5767186,
+   "receipt_t": 46.34819521,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 46.78851113,
+   "cost": 17627.2759128,
+   "receipt_t": 46.79118946,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 46.78926929,
+   "cost": 17627.2172283,
+   "receipt_t": 46.79128854,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 46.790007,
+   "cost": 17626.8288612,
+   "receipt_t": 46.79132929,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 46.79072021,
+   "cost": 17626.7681382,
+   "receipt_t": 46.79133854,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 48.845007,
+   "cost": 17612.1066683,
+   "receipt_t": 48.845031,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 48.84567758,
+   "cost": 17611.452564,
+   "receipt_t": 48.84568842,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 48.84637304,
+   "cost": 17610.8558769,
+   "receipt_t": 48.846382,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 48.84706592,
+   "cost": 17610.3288254,
+   "receipt_t": 48.84707388,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 48.85040308,
+   "cost": 17610.1985491,
+   "receipt_t": 48.85042633,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 48.85106546,
+   "cost": 17610.1051052,
+   "receipt_t": 48.85107692,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 48.85217417,
+   "cost": 17610.0443823,
+   "receipt_t": 48.85218838,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 48.85383479,
+   "cost": 17609.9109219,
+   "receipt_t": 48.85384667,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 49.19493571,
+   "cost": 17600.9290377,
+   "receipt_t": 49.19548563,
+   "worker": 1,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 49.19567529,
+   "cost": 17600.427725,
+   "receipt_t": 49.19636708,
+   "worker": 1,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 49.19637983,
+   "cost": 17599.4970366,
+   "receipt_t": 49.19639888,
+   "worker": 1,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 49.19705238,
+   "cost": 17599.0619605,
+   "receipt_t": 49.1998465,
+   "worker": 1,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 49.19774562,
+   "cost": 17598.9998477,
+   "receipt_t": 49.19985788,
+   "worker": 1,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 49.20051163,
+   "cost": 17598.6982067,
+   "receipt_t": 49.20115408,
+   "worker": 1,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 49.59044467,
+   "cost": 17598.6733006,
+   "receipt_t": 49.5915985,
+   "worker": 1,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 49.59115038,
+   "cost": 17598.4694909,
+   "receipt_t": 49.59165887,
+   "worker": 1,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 49.59182562,
+   "cost": 17598.3141445,
+   "receipt_t": 49.59226029,
+   "worker": 1,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 49.86665842,
+   "cost": 17592.0524504,
+   "receipt_t": 49.8675145,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 49.86737146,
+   "cost": 17591.8575613,
+   "receipt_t": 49.86757688,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 49.86806538,
+   "cost": 17591.7241009,
+   "receipt_t": 49.87009425,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 49.86873304,
+   "cost": 17591.6633779,
+   "receipt_t": 49.87010529,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 49.86941492,
+   "cost": 17591.6289813,
+   "receipt_t": 49.87011329,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 50.02069596,
+   "cost": 17581.4696671,
+   "receipt_t": 50.02149046,
+   "worker": 1,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 50.33106904,
+   "cost": 17578.4339915,
+   "receipt_t": 50.33168454,
+   "worker": 1,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 50.33141838,
+   "cost": 17578.2154492,
+   "receipt_t": 50.331757,
+   "worker": 1,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 50.33174117,
+   "cost": 17578.0755474,
+   "receipt_t": 50.3317645,
+   "worker": 1,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 50.61222175,
+   "cost": 17568.4784276,
+   "receipt_t": 50.61732933,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 50.61257546,
+   "cost": 17567.5559594,
+   "receipt_t": 50.61734171,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 50.61292496,
+   "cost": 17567.2849042,
+   "receipt_t": 50.61734871,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 50.81792892,
+   "cost": 17554.3747728,
+   "receipt_t": 50.82086529,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 50.81862858,
+   "cost": 17553.8734602,
+   "receipt_t": 50.82092621,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 50.81926083,
+   "cost": 17553.3464086,
+   "receipt_t": 50.820933,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 50.81992437,
+   "cost": 17552.9972709,
+   "receipt_t": 50.82093933,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 50.82057604,
+   "cost": 17552.9351581,
+   "receipt_t": 50.82094663,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 50.821373,
+   "cost": 17552.1060717,
+   "receipt_t": 50.82496304,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 50.82268379,
+   "cost": 17551.7177196,
+   "receipt_t": 50.82497517,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 50.82338317,
+   "cost": 17551.5623732,
+   "receipt_t": 50.82498442,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 50.82379321,
+   "cost": 17551.3585635,
+   "receipt_t": 50.82499054,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 50.82413479,
+   "cost": 17550.8666502,
+   "receipt_t": 50.82499633,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 52.73657533,
+   "cost": 17550.715892,
+   "receipt_t": 52.73658537,
+   "worker": 1,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 52.73690588,
+   "cost": 17549.8432761,
+   "receipt_t": 52.73691775,
+   "worker": 1,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 54.51464713,
+   "cost": 17536.3526511,
+   "receipt_t": 54.51502942,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 54.51499367,
+   "cost": 17535.917575,
+   "receipt_t": 54.51510225,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 54.51563929,
+   "cost": 17535.8463154,
+   "receipt_t": 54.51692817,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 54.51594417,
+   "cost": 17535.5819031,
+   "receipt_t": 54.51694346,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 54.51626262,
+   "cost": 17535.4265567,
+   "receipt_t": 54.5169505,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 54.57196271,
+   "cost": 17535.3421759,
+   "receipt_t": 54.5723615,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 54.57264408,
+   "cost": 17534.8178008,
+   "receipt_t": 54.57300267,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 54.57330604,
+   "cost": 17534.3151792,
+   "receipt_t": 54.57339733,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 54.57402083,
+   "cost": 17533.8801031,
+   "receipt_t": 54.57618117,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 54.57471933,
+   "cost": 17533.5444312,
+   "receipt_t": 54.57619267,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 54.57608454,
+   "cost": 17533.4509873,
+   "receipt_t": 54.57619979,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 54.57676979,
+   "cost": 17533.186575,
+   "receipt_t": 54.57771267,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 54.95521058,
+   "cost": 17529.2211006,
+   "receipt_t": 54.95524742,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 54.95553258,
+   "cost": 17528.9877022,
+   "receipt_t": 54.95590875,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 54.95585596,
+   "cost": 17528.8323558,
+   "receipt_t": 54.95597754,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 54.95616258,
+   "cost": 17528.3079807,
+   "receipt_t": 54.95808912,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 55.69631637,
+   "cost": 17527.8157322,
+   "receipt_t": 55.69634888,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 55.69705254,
+   "cost": 17527.6140545,
+   "receipt_t": 55.69706221,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 55.69780396,
+   "cost": 17526.9993096,
+   "receipt_t": 55.69781417,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 55.69848862,
+   "cost": 17526.5642335,
+   "receipt_t": 55.69849813,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 55.69920625,
+   "cost": 17526.5115812,
+   "receipt_t": 55.69922592,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 55.69997242,
+   "cost": 17526.295284,
+   "receipt_t": 55.70000104,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 55.70067013,
+   "cost": 17526.2018401,
+   "receipt_t": 55.70107254,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 55.70137658,
+   "cost": 17525.9374278,
+   "receipt_t": 55.701385,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 55.95959792,
+   "cost": 17518.3928596,
+   "receipt_t": 55.95964154,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 55.96030254,
+   "cost": 17517.7986752,
+   "receipt_t": 55.96031221,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 55.96100558,
+   "cost": 17515.8278523,
+   "receipt_t": 55.96198729,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 55.96168871,
+   "cost": 17515.4787145,
+   "receipt_t": 55.96199917,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 55.96236808,
+   "cost": 17515.2076593,
+   "receipt_t": 55.96289633,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 55.96310425,
+   "cost": 17514.9432469,
+   "receipt_t": 55.96340046,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 56.68413596,
+   "cost": 17514.3929838,
+   "receipt_t": 56.68435275,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 56.68447525,
+   "cost": 17513.5638973,
+   "receipt_t": 56.68504875,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 56.68480567,
+   "cost": 17513.37815,
+   "receipt_t": 56.68507912,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 56.68577329,
+   "cost": 17513.1137377,
+   "receipt_t": 56.68586708,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 57.75754467,
+   "cost": 17500.4005254,
+   "receipt_t": 57.75873558,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 57.75829363,
+   "cost": 17496.9472154,
+   "receipt_t": 57.75879792,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 57.75900471,
+   "cost": 17495.2756321,
+   "receipt_t": 57.76068683,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 57.92974121,
+   "cost": 17471.7056803,
+   "receipt_t": 57.92976808,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 57.93044975,
+   "cost": 17470.8765939,
+   "receipt_t": 57.93091492,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 57.93112783,
+   "cost": 17470.0122723,
+   "receipt_t": 57.93267417,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 58.03238358,
+   "cost": 17469.8735156,
+   "receipt_t": 58.03323742,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 58.03311004,
+   "cost": 17469.5332335,
+   "receipt_t": 58.03330058,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 58.03379042,
+   "cost": 17469.4387471,
+   "receipt_t": 58.03436646,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 58.03446446,
+   "cost": 17469.2834007,
+   "receipt_t": 58.03448938,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 58.03645817,
+   "cost": 17469.1242924,
+   "receipt_t": 58.03710296,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 58.03846496,
+   "cost": 17469.0308485,
+   "receipt_t": 58.04006767,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 58.20427454,
+   "cost": 17468.6602432,
+   "receipt_t": 58.20429458,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 58.20458012,
+   "cost": 17468.2251671,
+   "receipt_t": 58.20477146,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 58.20512946,
+   "cost": 17468.0213574,
+   "receipt_t": 58.2082365,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 58.20580162,
+   "cost": 17467.9058517,
+   "receipt_t": 58.208248,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 58.394996,
+   "cost": 17466.9134301,
+   "receipt_t": 58.39591675,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 58.39533612,
+   "cost": 17466.7580837,
+   "receipt_t": 58.39598888,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 58.395663,
+   "cost": 17466.4058698,
+   "receipt_t": 58.39599638,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 59.09709233,
+   "cost": 17462.5290023,
+   "receipt_t": 59.09834712,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 59.09777158,
+   "cost": 17458.413766,
+   "receipt_t": 59.098357,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 59.09844425,
+   "cost": 17456.0375516,
+   "receipt_t": 59.10151854,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 59.09958008,
+   "cost": 17455.741868,
+   "receipt_t": 59.10152908,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 59.10025808,
+   "cost": 17453.9038622,
+   "receipt_t": 59.10153683,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 59.23553054,
+   "cost": 17453.030522,
+   "receipt_t": 59.23555192,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 59.23585946,
+   "cost": 17452.709142,
+   "receipt_t": 59.23753504,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 59.23617121,
+   "cost": 17452.4380867,
+   "receipt_t": 59.23754421,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 59.23647829,
+   "cost": 17452.322581,
+   "receipt_t": 59.23755092,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 59.23679079,
+   "cost": 17452.0581687,
+   "receipt_t": 59.237557,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 59.23709179,
+   "cost": 17451.8724214,
+   "receipt_t": 59.23756304,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 59.23740738,
+   "cost": 17451.7789775,
+   "receipt_t": 59.23756888,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 62.79320779,
+   "cost": 17451.5268701,
+   "receipt_t": 62.79322754,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 62.79386954,
+   "cost": 17451.1725768,
+   "receipt_t": 62.79388108,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 62.82504208,
+   "cost": 17449.151223,
+   "receipt_t": 62.82506575,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 62.82537717,
+   "cost": 17449.1168265,
+   "receipt_t": 62.82539192,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 62.82569533,
+   "cost": 17448.7765443,
+   "receipt_t": 62.82570754,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 62.82603463,
+   "cost": 17448.6211979,
+   "receipt_t": 62.82604754,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 62.82695925,
+   "cost": 17448.3567856,
+   "receipt_t": 62.82697446,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 62.8272905,
+   "cost": 17448.3326558,
+   "receipt_t": 62.82730229,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 63.24436054,
+   "cost": 17446.9877052,
+   "receipt_t": 63.24510096,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 63.24471108,
+   "cost": 17442.7289762,
+   "receipt_t": 63.24517137,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 63.24503533,
+   "cost": 17441.7225394,
+   "receipt_t": 63.24517904,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 63.24535633,
+   "cost": 17441.2874633,
+   "receipt_t": 63.24765829,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 63.24567888,
+   "cost": 17440.9331699,
+   "receipt_t": 63.24766646,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 63.24663204,
+   "cost": 17440.7482342,
+   "receipt_t": 63.24767275,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 63.2469525,
+   "cost": 17440.5928878,
+   "receipt_t": 63.24767887,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 63.25043908,
+   "cost": 17440.5494144,
+   "receipt_t": 63.25076008,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 63.25122883,
+   "cost": 17440.4339087,
+   "receipt_t": 63.25123971,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 63.25277421,
+   "cost": 17439.5750213,
+   "receipt_t": 63.25278933,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 63.63512996,
+   "cost": 17429.3442678,
+   "receipt_t": 63.63515896,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 65.03084438,
+   "cost": 17428.618468,
+   "receipt_t": 65.03350392,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 65.03116521,
+   "cost": 17428.0914165,
+   "receipt_t": 65.03356217,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 65.03147579,
+   "cost": 17426.9733546,
+   "receipt_t": 65.03356912,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 65.0317835,
+   "cost": 17426.5382785,
+   "receipt_t": 65.03357546,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 65.0321095,
+   "cost": 17426.1979964,
+   "receipt_t": 65.03358154,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 65.03241742,
+   "cost": 17425.9335841,
+   "receipt_t": 65.03361704,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 65.03271846,
+   "cost": 17425.6625289,
+   "receipt_t": 65.03364371,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 65.03303421,
+   "cost": 17425.4587192,
+   "receipt_t": 65.03365038,
+   "worker": 2,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 66.59813813,
+   "cost": 17422.9096749,
+   "receipt_t": 66.59827533,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 66.59847842,
+   "cost": 17422.4745988,
+   "receipt_t": 66.59855267,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 66.59880167,
+   "cost": 17422.0746048,
+   "receipt_t": 66.59922121,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 66.599145,
+   "cost": 17421.7343227,
+   "receipt_t": 66.60110533,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 66.82100854,
+   "cost": 17410.3088077,
+   "receipt_t": 66.82122092,
+   "worker": 6,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 66.82235088,
+   "cost": 17409.5722231,
+   "receipt_t": 66.82293908,
+   "worker": 6,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 67.06911554,
+   "cost": 17409.2590156,
+   "receipt_t": 67.06914129,
+   "worker": 6,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 67.0698055,
+   "cost": 17408.8590216,
+   "receipt_t": 67.06981379,
+   "worker": 6,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 67.07051592,
+   "cost": 17408.4239455,
+   "receipt_t": 67.07052367,
+   "worker": 6,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 67.07114812,
+   "cost": 17408.0836633,
+   "receipt_t": 67.07115771,
+   "worker": 6,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 67.071783,
+   "cost": 17407.9283169,
+   "receipt_t": 67.07179188,
+   "worker": 6,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 67.07245579,
+   "cost": 17407.8128112,
+   "receipt_t": 67.07246408,
+   "worker": 6,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 67.0742435,
+   "cost": 17407.8076556,
+   "receipt_t": 67.07425504,
+   "worker": 6,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 67.07496287,
+   "cost": 17407.4585179,
+   "receipt_t": 67.07497175,
+   "worker": 6,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 69.16882821,
+   "cost": 17406.7050637,
+   "receipt_t": 69.16885696,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 69.373842,
+   "cost": 17406.7017448,
+   "receipt_t": 69.37484546,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 69.37458475,
+   "cost": 17406.352607,
+   "receipt_t": 69.37485867,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 69.37529275,
+   "cost": 17406.1972606,
+   "receipt_t": 69.37561088,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 69.37663829,
+   "cost": 17406.162864,
+   "receipt_t": 69.377875,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 69.37731433,
+   "cost": 17405.9590543,
+   "receipt_t": 69.37788679,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 70.57392279,
+   "cost": 17405.7256134,
+   "receipt_t": 70.575958,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 70.76086017,
+   "cost": 17405.1776616,
+   "receipt_t": 70.761011,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 70.76155713,
+   "cost": 17405.0621559,
+   "receipt_t": 70.76257812,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 70.76431983,
+   "cost": 17404.7977435,
+   "receipt_t": 70.76442283,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 71.51068313,
+   "cost": 17403.0021617,
+   "receipt_t": 71.51073375,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 71.51100187,
+   "cost": 17402.6618796,
+   "receipt_t": 71.51150658,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 71.51132021,
+   "cost": 17402.5463739,
+   "receipt_t": 71.51151721,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 71.51161654,
+   "cost": 17402.1463799,
+   "receipt_t": 71.51335587,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 71.61098808,
+   "cost": 17402.1118521,
+   "receipt_t": 71.6117385,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 71.61192154,
+   "cost": 17402.0615395,
+   "receipt_t": 71.61369488,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 71.61222671,
+   "cost": 17401.6264634,
+   "receipt_t": 71.61370575,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 71.61254696,
+   "cost": 17401.362051,
+   "receipt_t": 71.61371388,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 71.61287108,
+   "cost": 17401.2686072,
+   "receipt_t": 71.61372042,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 71.61318467,
+   "cost": 17401.2342106,
+   "receipt_t": 71.61372667,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 73.78245038,
+   "cost": 17401.1804335,
+   "receipt_t": 73.78311904,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 73.78276358,
+   "cost": 17401.0250871,
+   "receipt_t": 73.78313354,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 73.78400733,
+   "cost": 17401.0030252,
+   "receipt_t": 73.78445508,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 73.78471496,
+   "cost": 17400.9095814,
+   "receipt_t": 73.78502288,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 73.82203354,
+   "cost": 17400.8903385,
+   "receipt_t": 73.82212308,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 73.82242863,
+   "cost": 17400.5360452,
+   "receipt_t": 73.82449029,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 74.46398567,
+   "cost": 17400.3495275,
+   "receipt_t": 74.46399825,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 74.46464017,
+   "cost": 17400.0851151,
+   "receipt_t": 74.46464975,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 74.49442433,
+   "cost": 17385.3507517,
+   "receipt_t": 74.49445979,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 74.49520204,
+   "cost": 17384.344315,
+   "receipt_t": 74.49521329,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 74.49591779,
+   "cost": 17383.8172634,
+   "receipt_t": 74.49592754,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 74.49662729,
+   "cost": 17382.988177,
+   "receipt_t": 74.49663617,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 74.49805708,
+   "cost": 17382.6686066,
+   "receipt_t": 74.49806529,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 74.49941046,
+   "cost": 17382.5531009,
+   "receipt_t": 74.49942212,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 77.05863163,
+   "cost": 17381.1566096,
+   "receipt_t": 77.05870129,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 77.05936621,
+   "cost": 17380.8023162,
+   "receipt_t": 77.06101379,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 78.39635162,
+   "cost": 17379.0585832,
+   "receipt_t": 78.39641971,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 78.39704829,
+   "cost": 17378.5315317,
+   "receipt_t": 78.39716604,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 78.39773921,
+   "cost": 17377.0092408,
+   "receipt_t": 78.3997645,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 78.39848604,
+   "cost": 17376.6549475,
+   "receipt_t": 78.39977671,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 78.39921971,
+   "cost": 17376.5964391,
+   "receipt_t": 78.39978421,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 78.39989267,
+   "cost": 17376.1871508,
+   "receipt_t": 78.40172712,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 78.40333792,
+   "cost": 17375.8096425,
+   "receipt_t": 78.40401329,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 78.40402521,
+   "cost": 17375.4693604,
+   "receipt_t": 78.40628325,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 78.4104305,
+   "cost": 17375.314656,
+   "receipt_t": 78.410728,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 78.41076467,
+   "cost": 17374.973322,
+   "receipt_t": 78.41173233,
+   "worker": 3,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 79.89173467,
+   "cost": 17374.9518234,
+   "receipt_t": 79.89258575,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 79.89204021,
+   "cost": 17374.9243532,
+   "receipt_t": 79.89268492,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 79.89235313,
+   "cost": 17374.922614,
+   "receipt_t": 79.89269367,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 87.78070896,
+   "cost": 17374.8820097,
+   "receipt_t": 87.78272896,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 87.78104254,
+   "cost": 17374.5417276,
+   "receipt_t": 87.78279475,
+   "worker": 9,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 102.519719,
+   "cost": 17370.6254071,
+   "receipt_t": 102.5206554,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 102.5204136,
+   "cost": 17369.6310351,
+   "receipt_t": 102.5207203,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 102.5208353,
+   "cost": 17369.0368508,
+   "receipt_t": 102.5227535,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 102.5211779,
+   "cost": 17368.0000927,
+   "receipt_t": 102.5228035,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 103.6982104,
+   "cost": 17366.2009975,
+   "receipt_t": 103.6989147,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 103.6985427,
+   "cost": 17365.5468932,
+   "receipt_t": 103.698931,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 103.6988662,
+   "cost": 17365.0198417,
+   "receipt_t": 103.6989393,
+   "worker": 5,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 103.8933608,
+   "cost": 17365.0001915,
+   "receipt_t": 103.8944071,
+   "worker": 7,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 107.9532718,
+   "cost": 17364.9028407,
+   "receipt_t": 107.953795,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 107.9539883,
+   "cost": 17364.6384284,
+   "receipt_t": 107.9578808,
+   "worker": 0,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 170.7604227,
+   "cost": 17363.1490047,
+   "receipt_t": 170.7655198,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 170.7607644,
+   "cost": 17362.8076708,
+   "receipt_t": 170.7655844,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 170.7611038,
+   "cost": 17362.7802005,
+   "receipt_t": 170.7655917,
+   "worker": 8,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 172.9821388,
+   "cost": 17362.7288017,
+   "receipt_t": 172.9822802,
+   "worker": 1,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 177.5911515,
+   "cost": 17362.3993141,
+   "receipt_t": 177.5933136,
+   "worker": 4,
+   "event": "improvement"
+  },
+  {
+   "discovery_t": 178.5011258,
+   "cost": 17362.3796639,
+   "receipt_t": 178.5027961,
+   "worker": 6,
+   "event": "improvement"
+  }
+ ]
+}

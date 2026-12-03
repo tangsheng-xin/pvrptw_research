@@ -1,0 +1,737 @@
+{
+ "schema_version": "a1-ledger/2",
+ "experiment_id": "a1_exp_fixed_budget",
+ "design_sha256": "6a83efcfda671bbe465fb525a46d19fa6bcee28b840d5800bc8eb689531a8695",
+ "start_wall": 1796222862.9864068,
+ "budget_s": 7200,
+ "deadline_wall": 1796230062.9864068,
+ "interruption_policy": "interruption wall time counts against the budget; runs found 'running' on resume are marked 'interrupted' and not retried",
+ "stop_policy": "blocks in design order; a block starts only if its estimate fits before deadline - reserve_s; otherwise the remaining blocks are skipped",
+ "sessions": [
+  {
+   "start_wall": 1796222862.9864068,
+   "end_wall": 1796225367.151325,
+   "environment_load": [
+    52.06005859375,
+    70.8798828125,
+    66.869140625
+   ]
+  }
+ ],
+ "banks": {
+  "pr04_b1": {
+   "status": "done",
+   "path": "data/a1_exp_fixed_budget/a1_exp_fixed_budget__banks/a1_exp_fixed_budget__bank_pr04_b1.bank",
+   "start_wall": 1796222863.019468,
+   "elapsed_s": 0.8424045419960748,
+   "generation_time_s": 0.827166,
+   "stderr": ""
+  },
+  "pr04_b2": {
+   "status": "done",
+   "path": "data/a1_exp_fixed_budget/a1_exp_fixed_budget__banks/a1_exp_fixed_budget__bank_pr04_b2.bank",
+   "start_wall": 1796222863.8621702,
+   "elapsed_s": 0.8451055830082623,
+   "generation_time_s": 0.829398,
+   "stderr": ""
+  },
+  "pr04_b3": {
+   "status": "done",
+   "path": "data/a1_exp_fixed_budget/a1_exp_fixed_budget__banks/a1_exp_fixed_budget__bank_pr04_b3.bank",
+   "start_wall": 1796222864.7076359,
+   "elapsed_s": 0.8439349999971455,
+   "generation_time_s": 0.828059,
+   "stderr": ""
+  },
+  "pr14_b1": {
+   "status": "done",
+   "path": "data/a1_exp_fixed_budget/a1_exp_fixed_budget__banks/a1_exp_fixed_budget__bank_pr14_b1.bank",
+   "start_wall": 1796222865.55191,
+   "elapsed_s": 0.8583917919895612,
+   "generation_time_s": 0.841641,
+   "stderr": ""
+  },
+  "pr14_b2": {
+   "status": "done",
+   "path": "data/a1_exp_fixed_budget/a1_exp_fixed_budget__banks/a1_exp_fixed_budget__bank_pr14_b2.bank",
+   "start_wall": 1796222866.410662,
+   "elapsed_s": 0.8557027079950785,
+   "generation_time_s": 0.838605,
+   "stderr": ""
+  },
+  "pr14_b3": {
+   "status": "done",
+   "path": "data/a1_exp_fixed_budget/a1_exp_fixed_budget__banks/a1_exp_fixed_budget__bank_pr14_b3.bank",
+   "start_wall": 1796222867.2668958,
+   "elapsed_s": 0.8535912910010666,
+   "generation_time_s": 0.836018,
+   "stderr": ""
+  }
+ },
+ "runs": {
+  "pr04_r1_D_W10_T96": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796222868.121253,
+   "end_wall": 1796222964.209087,
+   "elapsed_s": 96.08784520799236,
+   "load_avg_start": [
+    48.13134765625,
+    69.7529296875,
+    66.49462890625
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr04.txt --config configs/shared/a1_solver_base.json --set method=D --set workers=10 --set seed=1 --set bank_seed=1 --set time_limit=96 --set out_dir=data/a1_exp_fixed_budget/a1_exp_fixed_budget__raw/pr04_r1_D_W10_T96 --set run_id=pr04_r1_D_W10_T96 --set campaign_id=a1_exp_fixed_budget --set deadline_unix=1796230062.986 --set bank_file=data/a1_exp_fixed_budget/a1_exp_fixed_budget__banks/a1_exp_fixed_budget__bank_pr04_b1.bank --set reference_value=7755.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 7850.7475337427395,
+   "block_id": "pr04_r1"
+  },
+  "pr04_r1_A_W20_T48": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796222964.211349,
+   "end_wall": 1796223012.318271,
+   "elapsed_s": 48.10700570800691,
+   "load_avg_start": [
+    99.4111328125,
+    81.7099609375,
+    71.4892578125
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr04.txt --config configs/shared/a1_solver_base.json --set method=A --set workers=20 --set seed=1 --set bank_seed=1 --set time_limit=48 --set out_dir=data/a1_exp_fixed_budget/a1_exp_fixed_budget__raw/pr04_r1_A_W20_T48 --set run_id=pr04_r1_A_W20_T48 --set campaign_id=a1_exp_fixed_budget --set deadline_unix=1796230062.986 --set bank_file=data/a1_exp_fixed_budget/a1_exp_fixed_budget__banks/a1_exp_fixed_budget__bank_pr04_b1.bank --set reference_value=7755.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 8206.963410505325,
+   "block_id": "pr04_r1"
+  },
+  "pr04_r1_A_W10_T96": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796223012.321462,
+   "end_wall": 1796223108.396655,
+   "elapsed_s": 96.07523599998967,
+   "load_avg_start": [
+    115.98291015625,
+    88.21142578125,
+    74.43017578125
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr04.txt --config configs/shared/a1_solver_base.json --set method=A --set workers=10 --set seed=1 --set bank_seed=1 --set time_limit=96 --set out_dir=data/a1_exp_fixed_budget/a1_exp_fixed_budget__raw/pr04_r1_A_W10_T96 --set run_id=pr04_r1_A_W10_T96 --set campaign_id=a1_exp_fixed_budget --set deadline_unix=1796230062.986 --set bank_file=data/a1_exp_fixed_budget/a1_exp_fixed_budget__banks/a1_exp_fixed_budget__bank_pr04_b1.bank --set reference_value=7755.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 8206.250707444935,
+   "block_id": "pr04_r1"
+  },
+  "pr04_r1_D_W15_T64": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796223108.3994188,
+   "end_wall": 1796223172.462913,
+   "elapsed_s": 64.06350245900103,
+   "load_avg_start": [
+    80.97216796875,
+    84.2041015625,
+    74.3564453125
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr04.txt --config configs/shared/a1_solver_base.json --set method=D --set workers=15 --set seed=1 --set bank_seed=1 --set time_limit=64 --set out_dir=data/a1_exp_fixed_budget/a1_exp_fixed_budget__raw/pr04_r1_D_W15_T64 --set run_id=pr04_r1_D_W15_T64 --set campaign_id=a1_exp_fixed_budget --set deadline_unix=1796230062.986 --set bank_file=data/a1_exp_fixed_budget/a1_exp_fixed_budget__banks/a1_exp_fixed_budget__bank_pr04_b1.bank --set reference_value=7755.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 7880.703071864278,
+   "block_id": "pr04_r1"
+  },
+  "pr04_r1_D_W20_T48": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796223172.465399,
+   "end_wall": 1796223220.504433,
+   "elapsed_s": 48.0390404159989,
+   "load_avg_start": [
+    54.03759765625,
+    75.62890625,
+    71.85498046875
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr04.txt --config configs/shared/a1_solver_base.json --set method=D --set workers=20 --set seed=1 --set bank_seed=1 --set time_limit=48 --set out_dir=data/a1_exp_fixed_budget/a1_exp_fixed_budget__raw/pr04_r1_D_W20_T48 --set run_id=pr04_r1_D_W20_T48 --set campaign_id=a1_exp_fixed_budget --set deadline_unix=1796230062.986 --set bank_file=data/a1_exp_fixed_budget/a1_exp_fixed_budget__banks/a1_exp_fixed_budget__bank_pr04_b1.bank --set reference_value=7755.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 7877.314370724332,
+   "block_id": "pr04_r1"
+  },
+  "pr04_r1_A_W15_T64": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796223220.506857,
+   "end_wall": 1796223284.568192,
+   "elapsed_s": 64.06134229199961,
+   "load_avg_start": [
+    44.11328125,
+    69.6806640625,
+    69.8720703125
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr04.txt --config configs/shared/a1_solver_base.json --set method=A --set workers=15 --set seed=1 --set bank_seed=1 --set time_limit=64 --set out_dir=data/a1_exp_fixed_budget/a1_exp_fixed_budget__raw/pr04_r1_A_W15_T64 --set run_id=pr04_r1_A_W15_T64 --set campaign_id=a1_exp_fixed_budget --set deadline_unix=1796230062.986 --set bank_file=data/a1_exp_fixed_budget/a1_exp_fixed_budget__banks/a1_exp_fixed_budget__bank_pr04_b1.bank --set reference_value=7755.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 8206.250707444935,
+   "block_id": "pr04_r1"
+  },
+  "pr14_r1_D_W20_T48": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796223284.57099,
+   "end_wall": 1796223332.708332,
+   "elapsed_s": 48.13734812500479,
+   "load_avg_start": [
+    35.77978515625,
+    62.65185546875,
+    67.2275390625
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr14.txt --config configs/shared/a1_solver_base.json --set method=D --set workers=20 --set seed=1 --set bank_seed=1 --set time_limit=48 --set out_dir=data/a1_exp_fixed_budget/a1_exp_fixed_budget__raw/pr14_r1_D_W20_T48 --set run_id=pr14_r1_D_W20_T48 --set campaign_id=a1_exp_fixed_budget --set deadline_unix=1796230062.986 --set bank_file=data/a1_exp_fixed_budget/a1_exp_fixed_budget__banks/a1_exp_fixed_budget__bank_pr14_b1.bank --set reference_value=6347.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 6462.163168078335,
+   "block_id": "pr14_r1"
+  },
+  "pr14_r1_A_W20_T48": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796223332.711821,
+   "end_wall": 1796223380.808419,
+   "elapsed_s": 48.09660391700163,
+   "load_avg_start": [
+    36.93896484375,
+    58.82080078125,
+    65.54638671875
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr14.txt --config configs/shared/a1_solver_base.json --set method=A --set workers=20 --set seed=1 --set bank_seed=1 --set time_limit=48 --set out_dir=data/a1_exp_fixed_budget/a1_exp_fixed_budget__raw/pr14_r1_A_W20_T48 --set run_id=pr14_r1_A_W20_T48 --set campaign_id=a1_exp_fixed_budget --set deadline_unix=1796230062.986 --set bank_file=data/a1_exp_fixed_budget/a1_exp_fixed_budget__banks/a1_exp_fixed_budget__bank_pr14_b1.bank --set reference_value=6347.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 6698.182510758738,
+   "block_id": "pr14_r1"
+  },
+  "pr14_r1_D_W10_T96": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796223380.811359,
+   "end_wall": 1796223476.921189,
+   "elapsed_s": 96.10984191700118,
+   "load_avg_start": [
+    38.35009765625,
+    55.91064453125,
+    64.08837890625
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr14.txt --config configs/shared/a1_solver_base.json --set method=D --set workers=10 --set seed=1 --set bank_seed=1 --set time_limit=96 --set out_dir=data/a1_exp_fixed_budget/a1_exp_fixed_budget__raw/pr14_r1_D_W10_T96 --set run_id=pr14_r1_D_W10_T96 --set campaign_id=a1_exp_fixed_budget --set deadline_unix=1796230062.986 --set bank_file=data/a1_exp_fixed_budget/a1_exp_fixed_budget__banks/a1_exp_fixed_budget__bank_pr14_b1.bank --set reference_value=6347.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 6420.913841526972,
+   "block_id": "pr14_r1"
+  },
+  "pr14_r1_D_W15_T64": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796223476.924352,
+   "end_wall": 1796223541.006916,
+   "elapsed_s": 64.08073166699614,
+   "load_avg_start": [
+    78.9736328125,
+    63.84033203125,
+    66.2119140625
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr14.txt --config configs/shared/a1_solver_base.json --set method=D --set workers=15 --set seed=1 --set bank_seed=1 --set time_limit=64 --set out_dir=data/a1_exp_fixed_budget/a1_exp_fixed_budget__raw/pr14_r1_D_W15_T64 --set run_id=pr14_r1_D_W15_T64 --set campaign_id=a1_exp_fixed_budget --set deadline_unix=1796230062.986 --set bank_file=data/a1_exp_fixed_budget/a1_exp_fixed_budget__banks/a1_exp_fixed_budget__bank_pr14_b1.bank --set reference_value=6347.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 6439.188282629131,
+   "block_id": "pr14_r1"
+  },
+  "pr14_r1_A_W10_T96": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796223541.009661,
+   "end_wall": 1796223637.0546272,
+   "elapsed_s": 96.02076779099298,
+   "load_avg_start": [
+    59.77783203125,
+    60.701171875,
+    64.8310546875
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr14.txt --config configs/shared/a1_solver_base.json --set method=A --set workers=10 --set seed=1 --set bank_seed=1 --set time_limit=96 --set out_dir=data/a1_exp_fixed_budget/a1_exp_fixed_budget__raw/pr14_r1_A_W10_T96 --set run_id=pr14_r1_A_W10_T96 --set campaign_id=a1_exp_fixed_budget --set deadline_unix=1796230062.986 --set bank_file=data/a1_exp_fixed_budget/a1_exp_fixed_budget__banks/a1_exp_fixed_budget__bank_pr14_b1.bank --set reference_value=6347.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 6694.123814142955,
+   "block_id": "pr14_r1"
+  },
+  "pr14_r1_A_W15_T64": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796223637.057375,
+   "end_wall": 1796223701.128968,
+   "elapsed_s": 64.07139445800567,
+   "load_avg_start": [
+    89.0126953125,
+    70.2626953125,
+    68.08349609375
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr14.txt --config configs/shared/a1_solver_base.json --set method=A --set workers=15 --set seed=1 --set bank_seed=1 --set time_limit=64 --set out_dir=data/a1_exp_fixed_budget/a1_exp_fixed_budget__raw/pr14_r1_A_W15_T64 --set run_id=pr14_r1_A_W15_T64 --set campaign_id=a1_exp_fixed_budget --set deadline_unix=1796230062.986 --set bank_file=data/a1_exp_fixed_budget/a1_exp_fixed_budget__banks/a1_exp_fixed_budget__bank_pr14_b1.bank --set reference_value=6347.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 6694.123814142955,
+   "block_id": "pr14_r1"
+  },
+  "pr04_r2_A_W15_T64": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796223701.131999,
+   "end_wall": 1796223765.207294,
+   "elapsed_s": 64.0751432919933,
+   "load_avg_start": [
+    57.6025390625,
+    65.3515625,
+    66.44189453125
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr04.txt --config configs/shared/a1_solver_base.json --set method=A --set workers=15 --set seed=2 --set bank_seed=2 --set time_limit=64 --set out_dir=data/a1_exp_fixed_budget/a1_exp_fixed_budget__raw/pr04_r2_A_W15_T64 --set run_id=pr04_r2_A_W15_T64 --set campaign_id=a1_exp_fixed_budget --set deadline_unix=1796230062.986 --set bank_file=data/a1_exp_fixed_budget/a1_exp_fixed_budget__banks/a1_exp_fixed_budget__bank_pr04_b2.bank --set reference_value=7755.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 8244.78662723239,
+   "block_id": "pr04_r2"
+  },
+  "pr04_r2_D_W20_T48": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796223765.2103648,
+   "end_wall": 1796223813.2706618,
+   "elapsed_s": 48.06018312499509,
+   "load_avg_start": [
+    43.5400390625,
+    59.77783203125,
+    64.2734375
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr04.txt --config configs/shared/a1_solver_base.json --set method=D --set workers=20 --set seed=2 --set bank_seed=2 --set time_limit=48 --set out_dir=data/a1_exp_fixed_budget/a1_exp_fixed_budget__raw/pr04_r2_D_W20_T48 --set run_id=pr04_r2_D_W20_T48 --set campaign_id=a1_exp_fixed_budget --set deadline_unix=1796230062.986 --set bank_file=data/a1_exp_fixed_budget/a1_exp_fixed_budget__banks/a1_exp_fixed_budget__bank_pr04_b2.bank --set reference_value=7755.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 7907.64230630452,
+   "block_id": "pr04_r2"
+  },
+  "pr04_r2_D_W15_T64": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796223813.2730088,
+   "end_wall": 1796223877.310843,
+   "elapsed_s": 64.03768212499563,
+   "load_avg_start": [
+    54.2021484375,
+    59.94580078125,
+    64.0634765625
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr04.txt --config configs/shared/a1_solver_base.json --set method=D --set workers=15 --set seed=2 --set bank_seed=2 --set time_limit=64 --set out_dir=data/a1_exp_fixed_budget/a1_exp_fixed_budget__raw/pr04_r2_D_W15_T64 --set run_id=pr04_r2_D_W15_T64 --set campaign_id=a1_exp_fixed_budget --set deadline_unix=1796230062.986 --set bank_file=data/a1_exp_fixed_budget/a1_exp_fixed_budget__banks/a1_exp_fixed_budget__bank_pr04_b2.bank --set reference_value=7755.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 7880.944223698569,
+   "block_id": "pr04_r2"
+  },
+  "pr04_r2_D_W10_T96": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796223877.313104,
+   "end_wall": 1796223973.359787,
+   "elapsed_s": 96.04645683299168,
+   "load_avg_start": [
+    50.08349609375,
+    57.4384765625,
+    62.80615234375
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr04.txt --config configs/shared/a1_solver_base.json --set method=D --set workers=10 --set seed=2 --set bank_seed=2 --set time_limit=96 --set out_dir=data/a1_exp_fixed_budget/a1_exp_fixed_budget__raw/pr04_r2_D_W10_T96 --set run_id=pr04_r2_D_W10_T96 --set campaign_id=a1_exp_fixed_budget --set deadline_unix=1796230062.986 --set bank_file=data/a1_exp_fixed_budget/a1_exp_fixed_budget__banks/a1_exp_fixed_budget__bank_pr04_b2.bank --set reference_value=7755.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 7881.879680151401,
+   "block_id": "pr04_r2"
+  },
+  "pr04_r2_A_W10_T96": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796223973.3622222,
+   "end_wall": 1796224069.4752152,
+   "elapsed_s": 96.11276666699268,
+   "load_avg_start": [
+    107.37109375,
+    73.99365234375,
+    68.59033203125
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr04.txt --config configs/shared/a1_solver_base.json --set method=A --set workers=10 --set seed=2 --set bank_seed=2 --set time_limit=96 --set out_dir=data/a1_exp_fixed_budget/a1_exp_fixed_budget__raw/pr04_r2_A_W10_T96 --set run_id=pr04_r2_A_W10_T96 --set campaign_id=a1_exp_fixed_budget --set deadline_unix=1796230062.986 --set bank_file=data/a1_exp_fixed_budget/a1_exp_fixed_budget__banks/a1_exp_fixed_budget__bank_pr04_b2.bank --set reference_value=7755.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 8256.623178151041,
+   "block_id": "pr04_r2"
+  },
+  "pr04_r2_A_W20_T48": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796224069.479179,
+   "end_wall": 1796224117.551845,
+   "elapsed_s": 48.07255320799595,
+   "load_avg_start": [
+    126.189453125,
+    89.4609375,
+    75.1357421875
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr04.txt --config configs/shared/a1_solver_base.json --set method=A --set workers=20 --set seed=2 --set bank_seed=2 --set time_limit=48 --set out_dir=data/a1_exp_fixed_budget/a1_exp_fixed_budget__raw/pr04_r2_A_W20_T48 --set run_id=pr04_r2_A_W20_T48 --set campaign_id=a1_exp_fixed_budget --set deadline_unix=1796230062.986 --set bank_file=data/a1_exp_fixed_budget/a1_exp_fixed_budget__banks/a1_exp_fixed_budget__bank_pr04_b2.bank --set reference_value=7755.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 8253.925593086218,
+   "block_id": "pr04_r2"
+  },
+  "pr14_r2_A_W10_T96": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796224117.5546088,
+   "end_wall": 1796224213.642284,
+   "elapsed_s": 96.08744816700346,
+   "load_avg_start": [
+    96.72705078125,
+    87.1201171875,
+    75.08544921875
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr14.txt --config configs/shared/a1_solver_base.json --set method=A --set workers=10 --set seed=2 --set bank_seed=2 --set time_limit=96 --set out_dir=data/a1_exp_fixed_budget/a1_exp_fixed_budget__raw/pr14_r2_A_W10_T96 --set run_id=pr14_r2_A_W10_T96 --set campaign_id=a1_exp_fixed_budget --set deadline_unix=1796230062.986 --set bank_file=data/a1_exp_fixed_budget/a1_exp_fixed_budget__banks/a1_exp_fixed_budget__bank_pr14_b2.bank --set reference_value=6347.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 6650.705637984973,
+   "block_id": "pr14_r2"
+  },
+  "pr14_r2_D_W15_T64": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796224213.645741,
+   "end_wall": 1796224277.762306,
+   "elapsed_s": 64.11641433299519,
+   "load_avg_start": [
+    104.59130859375,
+    92.025390625,
+    78.22216796875
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr14.txt --config configs/shared/a1_solver_base.json --set method=D --set workers=15 --set seed=2 --set bank_seed=2 --set time_limit=64 --set out_dir=data/a1_exp_fixed_budget/a1_exp_fixed_budget__raw/pr14_r2_D_W15_T64 --set run_id=pr14_r2_D_W15_T64 --set campaign_id=a1_exp_fixed_budget --set deadline_unix=1796230062.986 --set bank_file=data/a1_exp_fixed_budget/a1_exp_fixed_budget__banks/a1_exp_fixed_budget__bank_pr14_b2.bank --set reference_value=6347.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 6408.057456314376,
+   "block_id": "pr14_r2"
+  },
+  "pr14_r2_D_W10_T96": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796224277.7663062,
+   "end_wall": 1796224373.8170629,
+   "elapsed_s": 96.05053020799824,
+   "load_avg_start": [
+    62.439453125,
+    82.26806640625,
+    75.58056640625
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr14.txt --config configs/shared/a1_solver_base.json --set method=D --set workers=10 --set seed=2 --set bank_seed=2 --set time_limit=96 --set out_dir=data/a1_exp_fixed_budget/a1_exp_fixed_budget__raw/pr14_r2_D_W10_T96 --set run_id=pr14_r2_D_W10_T96 --set campaign_id=a1_exp_fixed_budget --set deadline_unix=1796230062.986 --set bank_file=data/a1_exp_fixed_budget/a1_exp_fixed_budget__banks/a1_exp_fixed_budget__bank_pr14_b2.bank --set reference_value=6347.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 6434.547878064606,
+   "block_id": "pr14_r2"
+  },
+  "pr14_r2_D_W20_T48": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796224373.8199208,
+   "end_wall": 1796224421.947944,
+   "elapsed_s": 48.127909333998105,
+   "load_avg_start": [
+    102.431640625,
+    89.5478515625,
+    79.0322265625
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr14.txt --config configs/shared/a1_solver_base.json --set method=D --set workers=20 --set seed=2 --set bank_seed=2 --set time_limit=48 --set out_dir=data/a1_exp_fixed_budget/a1_exp_fixed_budget__raw/pr14_r2_D_W20_T48 --set run_id=pr14_r2_D_W20_T48 --set campaign_id=a1_exp_fixed_budget --set deadline_unix=1796230062.986 --set bank_file=data/a1_exp_fixed_budget/a1_exp_fixed_budget__banks/a1_exp_fixed_budget__bank_pr14_b2.bank --set reference_value=6347.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 6468.70156053227,
+   "block_id": "pr14_r2"
+  },
+  "pr14_r2_A_W15_T64": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796224421.95166,
+   "end_wall": 1796224486.000512,
+   "elapsed_s": 64.048700542,
+   "load_avg_start": [
+    80.2578125,
+    85.64599609375,
+    78.14697265625
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr14.txt --config configs/shared/a1_solver_base.json --set method=A --set workers=15 --set seed=2 --set bank_seed=2 --set time_limit=64 --set out_dir=data/a1_exp_fixed_budget/a1_exp_fixed_budget__raw/pr14_r2_A_W15_T64 --set run_id=pr14_r2_A_W15_T64 --set campaign_id=a1_exp_fixed_budget --set deadline_unix=1796230062.986 --set bank_file=data/a1_exp_fixed_budget/a1_exp_fixed_budget__banks/a1_exp_fixed_budget__bank_pr14_b2.bank --set reference_value=6347.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 6650.705637984973,
+   "block_id": "pr14_r2"
+  },
+  "pr14_r2_A_W20_T48": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796224486.004287,
+   "end_wall": 1796224534.086803,
+   "elapsed_s": 48.082402250001905,
+   "load_avg_start": [
+    56.923828125,
+    77.677734375,
+    75.69677734375
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr14.txt --config configs/shared/a1_solver_base.json --set method=A --set workers=20 --set seed=2 --set bank_seed=2 --set time_limit=48 --set out_dir=data/a1_exp_fixed_budget/a1_exp_fixed_budget__raw/pr14_r2_A_W20_T48 --set run_id=pr14_r2_A_W20_T48 --set campaign_id=a1_exp_fixed_budget --set deadline_unix=1796230062.986 --set bank_file=data/a1_exp_fixed_budget/a1_exp_fixed_budget__banks/a1_exp_fixed_budget__bank_pr14_b2.bank --set reference_value=6347.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 6652.722709214925,
+   "block_id": "pr14_r2"
+  },
+  "pr04_r3_D_W15_T64": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796224534.089843,
+   "end_wall": 1796224598.19083,
+   "elapsed_s": 64.10083570900315,
+   "load_avg_start": [
+    49.60595703125,
+    72.65625,
+    73.958984375
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr04.txt --config configs/shared/a1_solver_base.json --set method=D --set workers=15 --set seed=3 --set bank_seed=3 --set time_limit=64 --set out_dir=data/a1_exp_fixed_budget/a1_exp_fixed_budget__raw/pr04_r3_D_W15_T64 --set run_id=pr04_r3_D_W15_T64 --set campaign_id=a1_exp_fixed_budget --set deadline_unix=1796230062.986 --set bank_file=data/a1_exp_fixed_budget/a1_exp_fixed_budget__banks/a1_exp_fixed_budget__bank_pr04_b3.bank --set reference_value=7755.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 7882.027393866572,
+   "block_id": "pr04_r3"
+  },
+  "pr04_r3_A_W15_T64": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796224598.194389,
+   "end_wall": 1796224662.26913,
+   "elapsed_s": 64.07459029200254,
+   "load_avg_start": [
+    48.2734375,
+    68.0126953125,
+    72.1298828125
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr04.txt --config configs/shared/a1_solver_base.json --set method=A --set workers=15 --set seed=3 --set bank_seed=3 --set time_limit=64 --set out_dir=data/a1_exp_fixed_budget/a1_exp_fixed_budget__raw/pr04_r3_A_W15_T64 --set run_id=pr04_r3_A_W15_T64 --set campaign_id=a1_exp_fixed_budget --set deadline_unix=1796230062.986 --set bank_file=data/a1_exp_fixed_budget/a1_exp_fixed_budget__banks/a1_exp_fixed_budget__bank_pr04_b3.bank --set reference_value=7755.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 8220.004677510677,
+   "block_id": "pr04_r3"
+  },
+  "pr04_r3_A_W20_T48": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796224662.272346,
+   "end_wall": 1796224710.298121,
+   "elapsed_s": 48.025662083004136,
+   "load_avg_start": [
+    39.1982421875,
+    61.82177734375,
+    69.53125
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr04.txt --config configs/shared/a1_solver_base.json --set method=A --set workers=20 --set seed=3 --set bank_seed=3 --set time_limit=48 --set out_dir=data/a1_exp_fixed_budget/a1_exp_fixed_budget__raw/pr04_r3_A_W20_T48 --set run_id=pr04_r3_A_W20_T48 --set campaign_id=a1_exp_fixed_budget --set deadline_unix=1796230062.986 --set bank_file=data/a1_exp_fixed_budget/a1_exp_fixed_budget__banks/a1_exp_fixed_budget__bank_pr04_b3.bank --set reference_value=7755.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 8267.753360830575,
+   "block_id": "pr04_r3"
+  },
+  "pr04_r3_A_W10_T96": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796224710.3009028,
+   "end_wall": 1796224806.381293,
+   "elapsed_s": 96.08016412500001,
+   "load_avg_start": [
+    38.54052734375,
+    58.1240234375,
+    67.71875
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr04.txt --config configs/shared/a1_solver_base.json --set method=A --set workers=10 --set seed=3 --set bank_seed=3 --set time_limit=96 --set out_dir=data/a1_exp_fixed_budget/a1_exp_fixed_budget__raw/pr04_r3_A_W10_T96 --set run_id=pr04_r3_A_W10_T96 --set campaign_id=a1_exp_fixed_budget --set deadline_unix=1796230062.986 --set bank_file=data/a1_exp_fixed_budget/a1_exp_fixed_budget__banks/a1_exp_fixed_budget__bank_pr04_b3.bank --set reference_value=7755.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 8219.936922691368,
+   "block_id": "pr04_r3"
+  },
+  "pr04_r3_D_W20_T48": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796224806.384738,
+   "end_wall": 1796224854.422476,
+   "elapsed_s": 48.03762391599594,
+   "load_avg_start": [
+    61.712890625,
+    60.36669921875,
+    67.560546875
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr04.txt --config configs/shared/a1_solver_base.json --set method=D --set workers=20 --set seed=3 --set bank_seed=3 --set time_limit=48 --set out_dir=data/a1_exp_fixed_budget/a1_exp_fixed_budget__raw/pr04_r3_D_W20_T48 --set run_id=pr04_r3_D_W20_T48 --set campaign_id=a1_exp_fixed_budget --set deadline_unix=1796230062.986 --set bank_file=data/a1_exp_fixed_budget/a1_exp_fixed_budget__banks/a1_exp_fixed_budget__bank_pr04_b3.bank --set reference_value=7755.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 7891.496457383261,
+   "block_id": "pr04_r3"
+  },
+  "pr04_r3_D_W10_T96": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796224854.425357,
+   "end_wall": 1796224950.505377,
+   "elapsed_s": 96.07979383401107,
+   "load_avg_start": [
+    50.96923828125,
+    57.72705078125,
+    66.17626953125
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr04.txt --config configs/shared/a1_solver_base.json --set method=D --set workers=10 --set seed=3 --set bank_seed=3 --set time_limit=96 --set out_dir=data/a1_exp_fixed_budget/a1_exp_fixed_budget__raw/pr04_r3_D_W10_T96 --set run_id=pr04_r3_D_W10_T96 --set campaign_id=a1_exp_fixed_budget --set deadline_unix=1796230062.986 --set bank_file=data/a1_exp_fixed_budget/a1_exp_fixed_budget__banks/a1_exp_fixed_budget__bank_pr04_b3.bank --set reference_value=7755.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 7946.146201575448,
+   "block_id": "pr04_r3"
+  },
+  "pr14_r3_D_W20_T48": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796224950.508628,
+   "end_wall": 1796224998.6401632,
+   "elapsed_s": 48.131421333004255,
+   "load_avg_start": [
+    94.91162109375,
+    70.03125,
+    69.98974609375
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr14.txt --config configs/shared/a1_solver_base.json --set method=D --set workers=20 --set seed=3 --set bank_seed=3 --set time_limit=48 --set out_dir=data/a1_exp_fixed_budget/a1_exp_fixed_budget__raw/pr14_r3_D_W20_T48 --set run_id=pr14_r3_D_W20_T48 --set campaign_id=a1_exp_fixed_budget --set deadline_unix=1796230062.986 --set bank_file=data/a1_exp_fixed_budget/a1_exp_fixed_budget__banks/a1_exp_fixed_budget__bank_pr14_b3.bank --set reference_value=6347.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 6450.828252535829,
+   "block_id": "pr14_r3"
+  },
+  "pr14_r3_A_W15_T64": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796224998.644804,
+   "end_wall": 1796225062.741624,
+   "elapsed_s": 64.09666887500498,
+   "load_avg_start": [
+    65.16845703125,
+    66.24609375,
+    68.6201171875
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr14.txt --config configs/shared/a1_solver_base.json --set method=A --set workers=15 --set seed=3 --set bank_seed=3 --set time_limit=64 --set out_dir=data/a1_exp_fixed_budget/a1_exp_fixed_budget__raw/pr14_r3_A_W15_T64 --set run_id=pr14_r3_A_W15_T64 --set campaign_id=a1_exp_fixed_budget --set deadline_unix=1796230062.986 --set bank_file=data/a1_exp_fixed_budget/a1_exp_fixed_budget__banks/a1_exp_fixed_budget__bank_pr14_b3.bank --set reference_value=6347.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 6740.2175520567125,
+   "block_id": "pr14_r3"
+  },
+  "pr14_r3_A_W20_T48": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796225062.745286,
+   "end_wall": 1796225110.8562088,
+   "elapsed_s": 48.11081033300434,
+   "load_avg_start": [
+    47.865234375,
+    61.10107421875,
+    66.5361328125
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr14.txt --config configs/shared/a1_solver_base.json --set method=A --set workers=20 --set seed=3 --set bank_seed=3 --set time_limit=48 --set out_dir=data/a1_exp_fixed_budget/a1_exp_fixed_budget__raw/pr14_r3_A_W20_T48 --set run_id=pr14_r3_A_W20_T48 --set campaign_id=a1_exp_fixed_budget --set deadline_unix=1796230062.986 --set bank_file=data/a1_exp_fixed_budget/a1_exp_fixed_budget__banks/a1_exp_fixed_budget__bank_pr14_b3.bank --set reference_value=6347.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 6746.132660061484,
+   "block_id": "pr14_r3"
+  },
+  "pr14_r3_A_W10_T96": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796225110.859898,
+   "end_wall": 1796225206.9838212,
+   "elapsed_s": 96.12369637499796,
+   "load_avg_start": [
+    53.35546875,
+    60.490234375,
+    65.99658203125
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr14.txt --config configs/shared/a1_solver_base.json --set method=A --set workers=10 --set seed=3 --set bank_seed=3 --set time_limit=96 --set out_dir=data/a1_exp_fixed_budget/a1_exp_fixed_budget__raw/pr14_r3_A_W10_T96 --set run_id=pr14_r3_A_W10_T96 --set campaign_id=a1_exp_fixed_budget --set deadline_unix=1796230062.986 --set bank_file=data/a1_exp_fixed_budget/a1_exp_fixed_budget__banks/a1_exp_fixed_budget__bank_pr14_b3.bank --set reference_value=6347.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 6671.548383459438,
+   "block_id": "pr14_r3"
+  },
+  "pr14_r3_D_W10_T96": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796225206.9883342,
+   "end_wall": 1796225303.018316,
+   "elapsed_s": 96.02975508400414,
+   "load_avg_start": [
+    95.4794921875,
+    71.40283203125,
+    69.5205078125
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr14.txt --config configs/shared/a1_solver_base.json --set method=D --set workers=10 --set seed=3 --set bank_seed=3 --set time_limit=96 --set out_dir=data/a1_exp_fixed_budget/a1_exp_fixed_budget__raw/pr14_r3_D_W10_T96 --set run_id=pr14_r3_D_W10_T96 --set campaign_id=a1_exp_fixed_budget --set deadline_unix=1796230062.986 --set bank_file=data/a1_exp_fixed_budget/a1_exp_fixed_budget__banks/a1_exp_fixed_budget__bank_pr14_b3.bank --set reference_value=6347.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 6462.897253014104,
+   "block_id": "pr14_r3"
+  },
+  "pr14_r3_D_W15_T64": {
+   "status": "done",
+   "exit_code": 0,
+   "start_wall": 1796225303.021473,
+   "end_wall": 1796225367.147897,
+   "elapsed_s": 64.12627362500643,
+   "load_avg_start": [
+    135.455078125,
+    89.97216796875,
+    76.8095703125
+   ],
+   "command": "./build/pvsolve solve --instance ../benchmarks/instances/cordeau2001_pvrptw/pr14.txt --config configs/shared/a1_solver_base.json --set method=D --set workers=15 --set seed=3 --set bank_seed=3 --set time_limit=64 --set out_dir=data/a1_exp_fixed_budget/a1_exp_fixed_budget__raw/pr14_r3_D_W15_T64 --set run_id=pr14_r3_D_W15_T64 --set campaign_id=a1_exp_fixed_budget --set deadline_unix=1796230062.986 --set bank_file=data/a1_exp_fixed_budget/a1_exp_fixed_budget__banks/a1_exp_fixed_budget__bank_pr14_b3.bank --set reference_value=6347.77 --set reference_category=best_known_feasible_published",
+   "solver_status": "completed",
+   "termination": "time_limit",
+   "validated_feasible": true,
+   "validated_cost": 6410.778447531236,
+   "block_id": "pr14_r3"
+  }
+ },
+ "environment": {
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "python": "3.15.2",
+  "cpu_brand": "Apple M5",
+  "physical_cpu": "10",
+  "logical_cpu": "10",
+  "perf_cores": "4",
+  "eff_cores": "6",
+  "memsize_bytes": "25769803776",
+  "os_version": "27.2.1",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+  "solver_env": "{\"compiler\":\"Apple LLVM 21.0.0 (clang-2100.4.1.1)\",\"cplusplus\":\"201703\",\"build_flags\":\"-std=c++17 -O3 -DNDEBUG\",\"source_revision\":\"src-sha256:2adc92496c88a69f\",\"online_cpus\":10,\"host\":\"MacBook-Pro.local\"}"
+ },
+ "elapsed_s": 2504.164920091629,
+ "end_wall": 1796225367.151326
+}

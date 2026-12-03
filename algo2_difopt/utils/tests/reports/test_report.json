@@ -1,0 +1,28 @@
+{
+ "schema_version": "a2-test-report/1",
+ "ok": true,
+ "files": [
+  "utils/tests/test_stage1.py",
+  "utils/tests/test_smoke.py",
+  "utils/tests/test_stage2_dryrun.py"
+ ],
+ "seconds": 23.606795832994976,
+ "finished_wall": 1796239945.716542,
+ "junit": "utils/tests/reports/junit.xml",
+ "stage1_report": "utils/tests/reports/stage1_report.json",
+ "environment": {
+  "python": "3.15.2",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "torch": "2.15.0",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "device": "cpu",
+  "mps_available": true,
+  "cuda_available": false,
+  "mps_fallback_env": "unset (fallback disabled -> unsupported ops raise)",
+  "torch_threads": 4,
+  "cpu": "Apple M5",
+  "memsize": "25769803776"
+ }
+}

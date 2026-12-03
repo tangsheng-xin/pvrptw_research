@@ -1,0 +1,11 @@
+{
+ "schema_version": "pvrptw-validation/1",
+ "feasible": true,
+ "objective_recomputed": 17666.383867401248,
+ "objective_reported": 17666.3838674,
+ "objective_matches": true,
+ "routes_used": 87,
+ "n_errors": 0,
+ "errors": [],
+ "tolerance": 1e-06
+}
