@@ -28,7 +28,7 @@ def ensure_import_path():
 
 
 def config_path(experiment_id):
-    if os.path.sep in experiment_id or experiment_id.endswith(".json"):
+    if "/" in experiment_id or "\\" in experiment_id or experiment_id.endswith(".json"):
         return os.path.abspath(experiment_id)
     return os.path.join(CONFIG_DIR, experiment_id + ".json")
 

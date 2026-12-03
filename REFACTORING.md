@@ -61,3 +61,16 @@
 
 Everything else (instances, methods, replicates, pairing, solver parameters) is unchanged. Algorithm 2: Stages 2
 and 3 are configured but not run; only Stage 1 (validation) is executed.
+
+## Update 2026-12-03 (Algorithm 2 Stage 3, Windows, dataset)
+
+* Stage 3 is now executable from the local computer: `algo2_difopt/run_all.py` (stage `a2_stage3`) rents one GPU
+  through the AutoDL developer API (`utils/gpu_platform.py`), uploads and runs `experiments/stage3.py` over SSH
+  (`utils/remote_host.py`, `utils/remote/`), downloads `data/a2_stage3/` before powering the instance off
+  (`experiments/stage3_remote.py`). `experiments/stage3_plan.py` (dry run only) was replaced; the dry run is
+  `run_all.py --only a2_stage3 --dry-run`. The developer token lives in `algo2_difopt/.env` (template
+  `.env.example`, ignored by git). Tests: `utils/tests/test_stage3_workflow.py` (mock AutoDL API, no account).
+* Windows compatibility of Algorithm 2: UTF-8 for every text file, OS-independent source revision (LF), CPU info
+  per platform, UTF-8 console output, venv paths in the docs; `.gitattributes` keeps LF line endings (instance
+  checksums and remote shell scripts stay identical) and CSV bytes unchanged.
+* The 20 benchmark instances are now in the repository (`benchmarks/instances/`); `benchmarks/sources/` is not.
