@@ -1,7 +1,0 @@
-instance,method,init_family,n,success_rate,mean_cost,sd_cost,min_cost,max_cost,mean_gap_pct,mean_solver_latency_s,sd_solver_latency_s
-pr11,difopt_frozen,random_diffuse,1,0.0,,,,,,1.88574533299834,
-pr11,difopt_frozen,random_concentrated,1,0.0,,,,,,1.8846472920049564,
-pr11,difopt_frozen,geographic,1,1.0,2488.8717719451643,,2488.8717719451643,2488.8717719451643,9.283747187419392,1.8832865420044982,
-pr11,difopt_frozen,capacity_balanced,1,0.0,,,,,,1.8821202920007636,
-pr11,baseline_random_construction,n/a,1,0.0,,,,,,1.8839669170047273,
-pr11,baseline_multistart,n/a,1,1.0,2632.9415647608853,,2632.9415647608853,2632.9415647608853,15.60970057436794,1.8839669170047273,

@@ -1,0 +1,37 @@
+{
+ "experiment_id": "a2_stage3",
+ "kind": "plan",
+ "title": "Stage 3: instances with >= 100 customers on a rented GPU (AutoDL)",
+ "question": "Does the frozen Stage-2 configuration scale to >= 100 customers on one rented GPU?",
+ "_comment": "NOT RUN. Only a dry-run plan can be produced (no network access, nothing billable). Real execution needs an AutoDL account, a token in AUTODL_TOKEN, verified API fields and an explicit spending authorisation (see utils/gpu_platform.py).",
+ "solver_base": "shared/a2_solver_base.json",
+ "solver_overrides": {},
+ "device": "cuda",
+ "stage_deadline_h": 6.0,
+ "instances": [
+  "pr03",
+  "pr13",
+  "pr08",
+  "pr04"
+ ],
+ "frozen_config_from": "a2_stage2",
+ "seeds": [
+  1,
+  2,
+  3
+ ],
+ "init_families": [
+  "random_diffuse",
+  "random_concentrated",
+  "geographic",
+  "capacity_balanced"
+ ],
+ "allocation_min": {
+  "setup_pilot": 30,
+  "experiments": 270,
+  "recovery": 30,
+  "export_shutdown": 30
+ },
+ "assumed_price_cny_per_hour": null,
+ "max_rental_hours": 6.5
+}

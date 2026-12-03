@@ -1,2 +1,0 @@
-{"dry_run": true, "method": "POST", "url": "https://api.autodl.com/api/v1/dev/instance/pro/list", "payload": {}, "headers": {"Authorization": "<AUTODL_TOKEN from environment>", "Content-Type": "application/json"}}
-{"refused": "explicit spending authorisation from the user is required before provisioning"}

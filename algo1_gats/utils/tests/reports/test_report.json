@@ -1,0 +1,58 @@
+{
+ "schema_version": "a1-test-report/1",
+ "ok": true,
+ "quick": false,
+ "finished_wall": 1796217704.924116,
+ "results": [
+  {
+   "test": "instance_table",
+   "ok": true,
+   "seconds": 0.026126458004000597,
+   "output_tail": [
+    "instance table OK: 20 instances"
+   ]
+  },
+  {
+   "test": "unit_tests_cpp",
+   "ok": true,
+   "seconds": 0.9604658750031376,
+   "output_tail": [
+    "TS deltas: 0 mismatches / 900 applied moves",
+    "crossover: 0 duplicate violations, 0 fake inherited arcs over 40 children; VP 2607 -> 0 after reconciliation",
+    "48 checks, 0 failures"
+   ]
+  },
+  {
+   "test": "exact_tiny",
+   "ok": true,
+   "seconds": 24.407802916000946,
+   "error": null
+  },
+  {
+   "test": "robustness",
+   "ok": true,
+   "seconds": 34.890594999989844,
+   "error": null
+  },
+  {
+   "test": "pipeline",
+   "ok": true,
+   "seconds": 45.678190624996205,
+   "error": null
+  }
+ ],
+ "environment": {
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "python": "3.15.2",
+  "cpu_brand": "Apple M5",
+  "physical_cpu": "10",
+  "logical_cpu": "10",
+  "perf_cores": "4",
+  "eff_cores": "6",
+  "memsize_bytes": "25769803776",
+  "os_version": "27.2.1",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+  "solver_env": "{\"compiler\":\"Apple LLVM 21.0.0 (clang-2100.4.1.1)\",\"cplusplus\":\"201703\",\"build_flags\":\"-std=c++17 -O3 -DNDEBUG\",\"source_revision\":\"src-sha256:2adc92496c88a69f\",\"online_cpus\":10,\"host\":\"MacBook-Pro.local\"}"
+ }
+}
