@@ -2,7 +2,7 @@
 
 Verification only: event logs of the tiny exact runs go to a temporary directory; the numerical verification
 record is written to utils/tests/reports/stage1_report.json (never to data/).
-Run: python -m pytest -q utils/tests/  (from algo2_difopt/, with the project venv interpreter)
+Run: ../.venv/bin/python -m pytest -q utils/tests/      (from algo2_difopt/)
 """
 import itertools
 import json
@@ -32,8 +32,7 @@ RESULTS = {}
 def record(k, v):
     RESULTS[k] = v
     os.makedirs(paths.TEST_REPORT_DIR, exist_ok=True)
-    with open(REPORT, "w", encoding="utf-8") as fh:
-        json.dump(RESULTS, fh, indent=1, default=str)
+    json.dump(RESULTS, open(REPORT, "w"), indent=1, default=str)
 
 
 VARIANTS = dict(

@@ -2,7 +2,7 @@
 combinations) on the development instance, held-out robustness over all initialisation families, isolation
 timing, discrete baselines with comparable budgets, and export of all results to data/<id>/<id>__*.
 Every parameter value comes from the configuration file (configs/a2_stage2.json); this module only contains the
-workflow. Stage 3 (rented GPU) is experiments/stage3.py, orchestrated by experiments/stage3_remote.py.
+workflow. Stage 3 (rented GPU) is planned by experiments/stage3_plan.py.
 """
 from __future__ import annotations
 
@@ -350,11 +350,10 @@ def run(cfg, fresh=False):
     os.makedirs(out, exist_ok=True)
     sf = paths.data_file(exp, "start_wall", "txt")
     if os.path.exists(sf):
-        with open(sf, encoding="utf-8") as fh:
-            start = float(fh.read())
+        start = float(open(sf).read())
     else:
         start = time.time()
-        with open(sf, "w", encoding="utf-8") as fh:
+        with open(sf, "w") as fh:
             fh.write(repr(start))
     dev0 = cfg["dev_instances"][0]
     inst = load_instances([dev0])[dev0]

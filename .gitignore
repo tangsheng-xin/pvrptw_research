@@ -1,5 +1,5 @@
-# The 20 benchmark instances (benchmarks/instances/) ARE versioned. The raw downloads are not distributed: they
-# contain third-party PDFs and archives that are not needed to run anything (see benchmarks/README.md).
+# Benchmark instances and downloaded sources are not distributed (see benchmarks/README.md for sources + checksums).
+benchmarks/instances/
 benchmarks/sources/
 
 # Local environments and package caches
@@ -20,7 +20,3 @@ algo1_gats/build_cmake/
 # Raw per-run event logs of Algorithm 1 are large and kept locally only; every other result file is included
 # (summaries, per-run rows, trajectories, incumbents, best solutions, run summaries, validations, ledgers).
 algo1_gats/data/**/events.jsonl
-
-# local secrets of Algorithm 2 (AutoDL developer token); template: algo2_difopt/.env.example
-algo2_difopt/.env
-.env

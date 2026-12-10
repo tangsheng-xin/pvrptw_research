@@ -1,83 +1,37 @@
 # Algorithm 2 — Batched differentiable optimisation of visiting patterns and daily routes (PVRPTW, PyTorch)
 
-Status: Stage 1 (algorithm validation) has been run. Stages 2 and 3 are configured and runnable but not run yet
-(to be run by a collaborator). Stage 2 runs on the local computer (Windows, macOS or Linux; CPU / CUDA / MPS).
-Stage 3 is started on the local computer as well: `run_all.py` rents one GPU through the AutoDL developer API,
-runs the experiment there, downloads the results into `data/a2_stage3/` and then powers the instance off.
+Current round: **only Stage 1 (algorithm validation) is executed**; Stages 2 and 3 are fully configured and
+runnable but not run (`run_all.py --only a2_stage2` / `a2_stage3` when wanted).
 
 ## Layout
 
 ```
 algo2_difopt/
-  run_all.py            regenerates everything: validate (Stage 1) -> a2_stage2 (local) -> a2_stage3 (rented GPU)
-  .env.example          template of the local secrets file .env (AutoDL developer token; .env is never committed)
+  run_all.py            regenerates everything: validate (Stage 1) -> a2_stage2 -> a2_stage3 (dry-run plan)
   requirements.txt
   algorithms/           ONLY algorithm code and dataset preprocessing
     core/               model (losses, projection), optimizer (batched projected Adam, init families), decode/repair,
                         validate (exact evaluation), scheduler (asynchronous batching of trials)
     preprocessing/      instance.py: Cordeau reader -> tensors, synthetic planted instances
   experiments/          workflow only: config.py (load configs), stage2.py (pilot, tuning, held-out, baselines,
-                        export), stage3.py (Stage 3 on the GPU machine), stage3_remote.py (local orchestration:
-                        create instance, upload, run, download, power off), records.py, run_experiment.py (entry)
+                        export), stage3_plan.py (dry run), records.py (result rows), run_experiment.py (entry)
   configs/              a2_stage2.json, a2_stage3.json, shared/a2_solver_base.json          -> configs/README.md
   data/                 experimental results <id>/<id>__* (empty until Stage 2/3 are run)  -> data/README.md
-  utils/                paths, io (event log, JSON/CSV), env, dotenv (.env reader), gpu_platform (AutoDL API client),
-                        remote_host (SSH/SFTP), keep_awake, remote/ (scripts run on the GPU machine),
-                        tests/ (verification only; never writes to data/)
+  utils/                paths, io (event log, JSON/CSV), env, gpu_platform (AutoDL client, dry run by default),
+                        tests/ (Stage-1 validation; never writes to data/)
 ```
 
 ## Install / run
 
-Python 3.10 or newer (PyTorch >= 2.9). Windows (PowerShell or cmd):
-
-```bat
-cd pvrptw_research
-py -3.11 -m venv .venv
-.venv\Scripts\python -m pip install -r algo2_difopt\requirements.txt
-cd algo2_difopt
-..\.venv\Scripts\python run_all.py
-```
-
-The default `pip install torch` on Windows is the CPU build; for a local NVIDIA GPU install the CUDA build first
-(see pytorch.org, e.g. `--index-url https://download.pytorch.org/whl/cu128`). macOS / Linux: replace
-`.venv\Scripts\python` by `.venv/bin/python`.
-
 ```bash
-python run_all.py                              # Stage 1 -> Stage 2 (<= 4 h, local) -> Stage 3 (rented GPU, <= 6.5 h)
-python run_all.py --only validate              # Stage 1: algorithm validation (pytest; writes no data)
-python utils/tests/run_tests.py --stage2-dryrun  # + dry run of the Stage-2 workflow (temp dir)
-python run_all.py --only a2_stage2             # Stage 2 only
-python run_all.py --only a2_stage3 --dry-run   # Stage 3: print the planned API calls (no network)
-python run_all.py --only a2_stage3             # Stage 3 only (needs the Stage-2 result and .env)
-python run_all.py --only a2_stage3 --recover   # after an interruption: download data + power off the instance
+cd pvrptw_research
+python3 -m venv .venv && .venv/bin/pip install -r algo2_difopt/requirements.txt
+cd algo2_difopt
+../.venv/bin/python run_all.py --only validate            # Stage 1: algorithm validation (pytest)
+../.venv/bin/python utils/tests/run_tests.py --stage2-dryrun   # + dry run of the Stage-2 workflow (temp dir)
+../.venv/bin/python run_all.py --only a2_stage2           # Stage 2 (<= 4 h, CPU/MPS)   [not run now]
+../.venv/bin/python run_all.py --only a2_stage3           # Stage 3 dry-run plan (no cloud calls)
 ```
-
-## Stage 3 on a rented GPU (AutoDL)
-
-1. Token: on the first run `run_all.py` creates `algo2_difopt/.env` from `.env.example`. Fill in
-   `AUTODL_TOKEN=` (AutoDL console -> 账号 -> 设置 -> 开发者Token; the Pro API needs a verified account) and set
-   `AUTODL_AUTHORISE_SPENDING=yes`. `.env` is ignored by git; never commit or share it.
-2. Check `configs/a2_stage3.json -> platform` (GPU `gpu_spec_uuid`, `image_uuid`, `cuda_v_from`, `max_rental_hours`,
-   values marked VERIFY) against the AutoDL console.
-3. `python run_all.py --only a2_stage3` (or the full pipeline). The workflow (`experiments/stage3_remote.py`):
-   creates one pay-as-you-go instance -> waits for `running` -> SSH (paramiko, password from the API) -> uploads
-   code, instances and the Stage-2 frozen configuration -> creates a Python env and installs PyTorch
-   (`utils/remote/setup_env.sh`), checks the GPU -> runs `experiments/stage3.py` as a detached job -> polls it ->
-   **downloads `data/a2_stage3/` and the remote logs (SHA-256 verified) before power off** (the AutoDL docs do
-   not say whether files can be downloaded from a powered-off instance) -> `power_off` -> waits until the status
-   reports off. Download and power off also run after errors or Ctrl+C.
-4. Spending limits: the run is capped at `max_rental_hours` after creation (the experiment is stopped at
-   cap - `download_reserve_min`); an on-instance watchdog (`utils/remote/watchdog.py`) powers the instance off
-   at the cap if the local computer is gone (it uses an uploaded copy of the token, readable only by root and
-   deleted before power off; disable with `remote_watchdog: false`). The local computer is kept awake meanwhile.
-   A powered-off Pro instance keeps its disk (small daily storage fee) and is released by AutoDL after 60 days;
-   `release_after_download: true` releases it right after a verified download.
-5. If the run is interrupted (crash, lost network): `python run_all.py --only a2_stage3 --recover` downloads
-   the data of the recorded instance and powers it off (`--power-on` if it is already off and its data are still
-   needed). A new Stage-3 run refuses to start while a recorded instance is not confirmed off.
-
-Not verifiable without an account (2026-12-03): AutoDL status names other than `running` (off is expected to be
-`shutdown`), price units, network/mirror speed on the instance; the workflow logs these instead of assuming them.
 
 Stage-1 reports: `utils/tests/reports/stage1_report.json` (numerical verification record), `junit.xml`,
 `test_report.json`.

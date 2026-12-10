@@ -16,7 +16,7 @@ from utils.io import Events  # noqa: E402
 
 
 def test_smoke_cpu():
-    with tempfile.TemporaryDirectory(prefix="a2_smoke_", ignore_cleanup_errors=True) as out:
+    with tempfile.TemporaryDirectory(prefix="a2_smoke_") as out:
         inst = synthetic_planted(3, n=8, D=3, M=2)
         ev = Events(os.path.join(out, "events.jsonl"))
         sch = Scheduler({"synth": inst}, torch.device("cpu"), ev, stage_deadline=time.monotonic() + 120, reserve_s=10, cpu_workers=2,

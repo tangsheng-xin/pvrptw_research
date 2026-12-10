@@ -4,11 +4,10 @@
  "files": [
   "utils/tests/test_stage1.py",
   "utils/tests/test_smoke.py",
-  "utils/tests/test_stage3_workflow.py",
   "utils/tests/test_stage2_dryrun.py"
  ],
- "seconds": 19.945236500003375,
- "finished_wall": 1796292039.652009,
+ "seconds": 23.606795832994976,
+ "finished_wall": 1796239945.716542,
  "junit": "utils/tests/reports/junit.xml",
  "stage1_report": "utils/tests/reports/stage1_report.json",
  "environment": {
@@ -23,7 +22,6 @@
   "cuda_available": false,
   "mps_fallback_env": "unset (fallback disabled -> unsupported ops raise)",
   "torch_threads": 4,
-  "cpu_count": 10,
   "cpu": "Apple M5",
   "memsize": "25769803776"
  }

@@ -31,7 +31,7 @@ class Events:
 
     def __init__(self, path, t0=None):
         os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
-        self.f = open(path, "a", buffering=1, encoding="utf-8", newline="\n")
+        self.f = open(path, "a", buffering=1)
         self.t0 = t0 if t0 is not None else time.monotonic()
         self.lock = threading.Lock()
         self.closed = False
@@ -55,20 +55,20 @@ class Events:
 def atomic_json(path, obj):
     os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
     tmp = path + ".tmp"
-    with open(tmp, "w", encoding="utf-8", newline="\n") as f:
+    with open(tmp, "w") as f:
         json.dump(_clean(obj), f, indent=1)
     os.replace(tmp, path)
 
 
 def read_json(path):
-    with open(path, encoding="utf-8-sig") as f:
+    with open(path) as f:
         return json.load(f)
 
 
 def write_jsonl(path, records):
     os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
     tmp = path + ".tmp"
-    with open(tmp, "w", encoding="utf-8", newline="\n") as f:
+    with open(tmp, "w") as f:
         for r in records:
             f.write(json.dumps(_clean(r), separators=(",", ":")) + "\n")
     os.replace(tmp, path)
@@ -91,7 +91,7 @@ def sha256_file(path):
 def write_csv(path, rows, fields):
     os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
     tmp = path + ".tmp"
-    with open(tmp, "w", newline="", encoding="utf-8") as f:
+    with open(tmp, "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore")
         w.writeheader()
         for r in rows:

@@ -2,5 +2,4 @@ torch>=2.9
 numpy>=2.0
 scipy>=1.13
 pytest>=8
-paramiko>=3.4   # Stage 3 only: SSH/SFTP to the rented GPU (pure Python; works on Windows without ssh/scp)
 # optional on NVIDIA: nvidia-ml-py (pynvml) for utilisation telemetry
