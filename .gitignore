@@ -1,6 +1,11 @@
-# The 20 benchmark instances (benchmarks/instances/) ARE versioned. The raw downloads are not distributed: they
-# contain third-party PDFs and archives that are not needed to run anything (see benchmarks/README.md).
-benchmarks/sources/
+# Datasets are not distributed with this repository (see data/DATASETS.md for sources and checksums).
+data/instances/
+data/cordeau_download/
+data/vidal_zip/
+data/refs_download/
+data/refs_download2/
+data/extracted/
+data/raw/
 
 # Local environments and package caches
 .venv/
@@ -9,18 +14,15 @@ __pycache__/
 *.pyc
 .pytest_cache/
 
-# Build outputs (rebuild with `make all` in algo1_gats/)
+# Build outputs and scratch work (rebuild with `make` in algo1_gats/)
 algo1_gats/build/
 algo1_gats/build_cmake/
+algo1_gats/scratch/
 
 # OS / temporary files
 .DS_Store
 *.tmp
 
-# Raw per-run event logs of Algorithm 1 are large and kept locally only; every other result file is included
-# (summaries, per-run rows, trajectories, incumbents, best solutions, run summaries, validations, ledgers).
-algo1_gats/data/**/events.jsonl
-
-# local secrets of Algorithm 2 (AutoDL developer token); template: algo2_difopt/.env.example
-algo2_difopt/.env
-.env
+# Raw per-run event logs of Algorithm 1 (~550 MB uncompressed) are kept locally only.
+# Every run's summary, best solution, validation, config and status files are included.
+algo1_gats/**/events.jsonl

@@ -1,0 +1,106 @@
+{
+ "schema_version": "a2-tuning/1",
+ "baseline_config": {
+  "lr": 0.05,
+  "beta1": 0.9,
+  "beta2": 0.999,
+  "adam_eps": 1e-08,
+  "lam_link": 10.0,
+  "lam_cap": 10.0,
+  "lam_prefix": 10.0,
+  "lam_time": 10.0,
+  "lam_window": 10.0,
+  "lam_ret": 10.0,
+  "lam_dur": 10.0,
+  "lam_pdisc_max": 2.0,
+  "lam_rdisc_max": 2.0,
+  "disc_warmup_frac": 0.3,
+  "tau0": 1.0,
+  "tau_min": 0.05,
+  "eps0": 0.05,
+  "eps_min": 0.005,
+  "feas_scale": 1.0,
+  "link_mult": 1.0,
+  "disc_mult": 1.0,
+  "eps_mult": 1.0,
+  "tau_mult": 1.0,
+  "lr_mult": 1.0,
+  "steps": 60,
+  "decode_every": 30,
+  "_label": "baseline"
+ },
+ "individual": [
+  {
+   "label": "baseline",
+   "success": 0,
+   "mean_best": null,
+   "seeds": [
+    {
+     "seed": 1,
+     "best": null,
+     "status": "completed"
+    }
+   ]
+  },
+  {
+   "label": "lr_mult=2",
+   "success": 0,
+   "mean_best": null,
+   "seeds": [
+    {
+     "seed": 1,
+     "best": null,
+     "status": "completed"
+    }
+   ]
+  },
+  {
+   "label": "link_mult=4",
+   "success": 0,
+   "mean_best": null,
+   "seeds": [
+    {
+     "seed": 1,
+     "best": null,
+     "status": "completed"
+    }
+   ]
+  }
+ ],
+ "combinations": [],
+ "selected": {
+  "label": "baseline",
+  "overrides": {},
+  "config": {
+   "lr": 0.05,
+   "beta1": 0.9,
+   "beta2": 0.999,
+   "adam_eps": 1e-08,
+   "lam_link": 10.0,
+   "lam_cap": 10.0,
+   "lam_prefix": 10.0,
+   "lam_time": 10.0,
+   "lam_window": 10.0,
+   "lam_ret": 10.0,
+   "lam_dur": 10.0,
+   "lam_pdisc_max": 2.0,
+   "lam_rdisc_max": 2.0,
+   "disc_warmup_frac": 0.3,
+   "tau0": 1.0,
+   "tau_min": 0.05,
+   "eps0": 0.05,
+   "eps_min": 0.005,
+   "feas_scale": 1.0,
+   "link_mult": 1.0,
+   "disc_mult": 1.0,
+   "eps_mult": 1.0,
+   "tau_mult": 1.0,
+   "lr_mult": 1.0,
+   "steps": 60,
+   "decode_every": 30,
+   "_label": "frozen"
+  },
+  "rule": "(success count desc, mean best cost asc) over tuning seeds"
+ },
+ "config_changes": []
+}

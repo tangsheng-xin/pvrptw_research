@@ -1,0 +1,29 @@
+PVRPTW-BANK 1
+sha256 9378380fd3ec9c89ea0102272ddceb1bb4733b1098eb747e49844ac13129d57a
+seed 1
+gen_time 0.009234416008
+count 4
+sol 0 novelty+tw_insertion
+0 6 2 3
+1 4 1
+1 2 3 5
+2 2 3
+end
+sol 1 compatibility+sweep
+0 3 2
+1 6 2 3 5
+1 4 1
+2 3 2
+end
+sol 2 balanced+sweep
+0 6 2 3
+1 2 3 5
+2 4 1
+2 3 2
+end
+sol 3 random+sweep
+0 2 3
+1 4 1
+1 6 2 3 5
+2 2 3
+end

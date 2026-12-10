@@ -1,0 +1,18 @@
+{
+ "schema_version": "pvrptw-campaign-summary/1",
+ "campaign_id": "prod_A1_20261201",
+ "production_start_wall": 1796055328.300718,
+ "production_end_wall": 1796069137.199528,
+ "production_elapsed_s": 13808.89880990982,
+ "budget_s": 21600,
+ "within_budget": true,
+ "run_status_counts": {
+  "done": 122
+ },
+ "sessions": [
+  {
+   "start_wall": 1796055328.300718,
+   "end_wall": 1796069137.1995258
+  }
+ ]
+}

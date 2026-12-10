@@ -1,0 +1,14 @@
+[
+ {
+  "attempt": 1,
+  "dir": "runs/stage2_attempt1_aborted",
+  "aborted_wall": 1796069228,
+  "reason": "decode+repair produced 0 feasible solutions in 80 decodes (4-7 customers left unplaced; decoded position order heavily time-infeasible). Aborted to strengthen the bounded repair (route re-ordering by time windows, hardest-first reinsertion, depth-1 ejection). Stage clock NOT reset (same STAGE_START_WALL)."
+ },
+ {
+  "attempt": 2,
+  "dir": "runs/stage2",
+  "started_wall": 1796069311.123067,
+  "code_change": "decode.repair: route re-ordering by windows, violation-minimising relocation descent, tightest-first reinsertion, depth-1 ejection; scheduler.decode_job: up to 3 repair attempts. Same changes apply to the discrete baselines (shared repair). Stage-1 tests re-run: 16/16 pass."
+ }
+]
