@@ -1,0 +1,8 @@
+{
+ "stage": 2,
+ "stage_start_wall": 1796069155.293306,
+ "elapsed_s": 1615.70898103714,
+ "deadline_s": 14400.0,
+ "final": true,
+ "within_limit": true
+}

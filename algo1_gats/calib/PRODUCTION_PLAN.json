@@ -1,0 +1,41 @@
+{
+ "schema_version": "a1-production-plan/1",
+ "written_wall": 1796055311.872345,
+ "manifest": "configs/production_manifest.json",
+ "manifest_sha256": "e201073e8f54f2021030bdd8356249e4f3c2b4a8382eb972704cd4525d0cbbaa",
+ "binary": "build/pvsolve_prod",
+ "binary_sha256": "18f2037c60bc616cd1117f751f10d76e14bc062e85ecb747982f2be17a3005f3",
+ "source_revision": "src-sha256:e1dbfdb02bed60e1",
+ "estimate": {
+  "blocks": 38,
+  "runs": 122,
+  "est_runs_s": 14386.0,
+  "est_banks_s": 100,
+  "est_total_s": 14486.0,
+  "est_total_h": 4.023888888888889,
+  "budget_s": 21600,
+  "reserve_s": 600,
+  "planned_limit_s": 19800
+ },
+ "budget": {
+  "global_limit_s": 21600,
+  "planned_campaign_s": 14486.0,
+  "planned_limit_s": 19800,
+  "reserve_before_deadline_s": 600,
+  "unused_budget_s": 7114.0
+ },
+ "hardware_limits": {
+  "cpu": "Apple M5, 10 cores (4 performance + 6 efficiency), no SMT",
+  "memory_gb": 24,
+  "max_workers": 10,
+  "scaling_pilot": "aggregate TS it/s on pr09: W1 5521, W2 10731, W4 19128, W8 26917, W10 29993 (5.4x); coordinator CPU <0.1 s per 20 s run",
+  "w10_label": "supported: full occupancy of 10 heterogeneous cores (not oversubscribed); diminishing returns documented"
+ },
+ "calibration": {
+  "ts_engine": "calib/ts_engine2 (tenure_factor 15 selected)",
+  "methods": "calib/methods/pilot_results.txt (B noimp=1000, C/D task_iters=1500)",
+  "hardware": "calib/hw",
+  "robustness": "tests_out/robustness/robustness_results.json"
+ },
+ "concurrent_activity_declaration": "During production the operator only edits Algorithm-2 source files and runs NO CPU-heavy jobs; any exception is recorded in the final report."
+}

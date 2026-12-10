@@ -1,0 +1,1470 @@
+{
+ "campaign_id": "prod_A1_20261201",
+ "budget_s": 21600,
+ "planned_s": 19800,
+ "reserve_s": 600,
+ "est_overhead_s": 5,
+ "est_bank_s": 5,
+ "watchdog_margin_s": 30,
+ "binary": "build/pvsolve_prod",
+ "base_config": "configs/base.json",
+ "common_sets": {},
+ "instances": {
+  "pr02": {
+   "path": "../data/instances/cordeau2001_pvrptw/pr02.txt",
+   "reference_value": 5026.57,
+   "reference_category": "best_known_feasible_published"
+  },
+  "pr04": {
+   "path": "../data/instances/cordeau2001_pvrptw/pr04.txt",
+   "reference_value": 7755.77,
+   "reference_category": "best_known_feasible_published"
+  },
+  "pr10": {
+   "path": "../data/instances/cordeau2001_pvrptw/pr10.txt",
+   "reference_value": 16920.96,
+   "reference_category": "best_known_feasible_published"
+  },
+  "pr14": {
+   "path": "../data/instances/cordeau2001_pvrptw/pr14.txt",
+   "reference_value": 6347.77,
+   "reference_category": "best_known_feasible_published"
+  },
+  "pr16": {
+   "path": "../data/instances/cordeau2001_pvrptw/pr16.txt",
+   "reference_value": 8582.72,
+   "reference_category": "best_known_feasible_published"
+  }
+ },
+ "banks": [
+  {
+   "instance": "pr02",
+   "bank_seed": 1
+  },
+  {
+   "instance": "pr02",
+   "bank_seed": 2
+  },
+  {
+   "instance": "pr02",
+   "bank_seed": 3
+  },
+  {
+   "instance": "pr02",
+   "bank_seed": 4
+  },
+  {
+   "instance": "pr04",
+   "bank_seed": 1
+  },
+  {
+   "instance": "pr04",
+   "bank_seed": 2
+  },
+  {
+   "instance": "pr04",
+   "bank_seed": 3
+  },
+  {
+   "instance": "pr04",
+   "bank_seed": 4
+  },
+  {
+   "instance": "pr10",
+   "bank_seed": 1
+  },
+  {
+   "instance": "pr10",
+   "bank_seed": 2
+  },
+  {
+   "instance": "pr10",
+   "bank_seed": 3
+  },
+  {
+   "instance": "pr10",
+   "bank_seed": 4
+  },
+  {
+   "instance": "pr14",
+   "bank_seed": 1
+  },
+  {
+   "instance": "pr14",
+   "bank_seed": 2
+  },
+  {
+   "instance": "pr14",
+   "bank_seed": 3
+  },
+  {
+   "instance": "pr14",
+   "bank_seed": 4
+  },
+  {
+   "instance": "pr16",
+   "bank_seed": 1
+  },
+  {
+   "instance": "pr16",
+   "bank_seed": 2
+  },
+  {
+   "instance": "pr16",
+   "bank_seed": 3
+  },
+  {
+   "instance": "pr16",
+   "bank_seed": 4
+  }
+ ],
+ "blocks": [
+  {
+   "block_id": "main_pr02_r1",
+   "kind": "main_fixed_wall",
+   "runs": [
+    {
+     "run_id": "main_pr02_r1_D_W10",
+     "instance": "pr02",
+     "method": "D",
+     "workers": 10,
+     "seed": 1,
+     "bank_seed": 1,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr02_r1_C_W10",
+     "instance": "pr02",
+     "method": "C",
+     "workers": 10,
+     "seed": 1,
+     "bank_seed": 1,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr02_r1_A_W10",
+     "instance": "pr02",
+     "method": "A",
+     "workers": 10,
+     "seed": 1,
+     "bank_seed": 1,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr02_r1_B_W10",
+     "instance": "pr02",
+     "method": "B",
+     "workers": 10,
+     "seed": 1,
+     "bank_seed": 1,
+     "time_limit": 120.0
+    }
+   ]
+  },
+  {
+   "block_id": "main_pr04_r1",
+   "kind": "main_fixed_wall",
+   "runs": [
+    {
+     "run_id": "main_pr04_r1_D_W10",
+     "instance": "pr04",
+     "method": "D",
+     "workers": 10,
+     "seed": 1,
+     "bank_seed": 1,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr04_r1_C_W10",
+     "instance": "pr04",
+     "method": "C",
+     "workers": 10,
+     "seed": 1,
+     "bank_seed": 1,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr04_r1_A_W10",
+     "instance": "pr04",
+     "method": "A",
+     "workers": 10,
+     "seed": 1,
+     "bank_seed": 1,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr04_r1_B_W10",
+     "instance": "pr04",
+     "method": "B",
+     "workers": 10,
+     "seed": 1,
+     "bank_seed": 1,
+     "time_limit": 120.0
+    }
+   ]
+  },
+  {
+   "block_id": "main_pr10_r1",
+   "kind": "main_fixed_wall",
+   "runs": [
+    {
+     "run_id": "main_pr10_r1_B_W10",
+     "instance": "pr10",
+     "method": "B",
+     "workers": 10,
+     "seed": 1,
+     "bank_seed": 1,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr10_r1_C_W10",
+     "instance": "pr10",
+     "method": "C",
+     "workers": 10,
+     "seed": 1,
+     "bank_seed": 1,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr10_r1_D_W10",
+     "instance": "pr10",
+     "method": "D",
+     "workers": 10,
+     "seed": 1,
+     "bank_seed": 1,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr10_r1_A_W10",
+     "instance": "pr10",
+     "method": "A",
+     "workers": 10,
+     "seed": 1,
+     "bank_seed": 1,
+     "time_limit": 120.0
+    }
+   ]
+  },
+  {
+   "block_id": "main_pr14_r1",
+   "kind": "main_fixed_wall",
+   "runs": [
+    {
+     "run_id": "main_pr14_r1_C_W10",
+     "instance": "pr14",
+     "method": "C",
+     "workers": 10,
+     "seed": 1,
+     "bank_seed": 1,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr14_r1_A_W10",
+     "instance": "pr14",
+     "method": "A",
+     "workers": 10,
+     "seed": 1,
+     "bank_seed": 1,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr14_r1_D_W10",
+     "instance": "pr14",
+     "method": "D",
+     "workers": 10,
+     "seed": 1,
+     "bank_seed": 1,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr14_r1_B_W10",
+     "instance": "pr14",
+     "method": "B",
+     "workers": 10,
+     "seed": 1,
+     "bank_seed": 1,
+     "time_limit": 120.0
+    }
+   ]
+  },
+  {
+   "block_id": "main_pr16_r1",
+   "kind": "main_fixed_wall",
+   "runs": [
+    {
+     "run_id": "main_pr16_r1_B_W10",
+     "instance": "pr16",
+     "method": "B",
+     "workers": 10,
+     "seed": 1,
+     "bank_seed": 1,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr16_r1_C_W10",
+     "instance": "pr16",
+     "method": "C",
+     "workers": 10,
+     "seed": 1,
+     "bank_seed": 1,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr16_r1_A_W10",
+     "instance": "pr16",
+     "method": "A",
+     "workers": 10,
+     "seed": 1,
+     "bank_seed": 1,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr16_r1_D_W10",
+     "instance": "pr16",
+     "method": "D",
+     "workers": 10,
+     "seed": 1,
+     "bank_seed": 1,
+     "time_limit": 120.0
+    }
+   ]
+  },
+  {
+   "block_id": "main_pr02_r2",
+   "kind": "main_fixed_wall",
+   "runs": [
+    {
+     "run_id": "main_pr02_r2_D_W10",
+     "instance": "pr02",
+     "method": "D",
+     "workers": 10,
+     "seed": 2,
+     "bank_seed": 2,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr02_r2_B_W10",
+     "instance": "pr02",
+     "method": "B",
+     "workers": 10,
+     "seed": 2,
+     "bank_seed": 2,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr02_r2_A_W10",
+     "instance": "pr02",
+     "method": "A",
+     "workers": 10,
+     "seed": 2,
+     "bank_seed": 2,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr02_r2_C_W10",
+     "instance": "pr02",
+     "method": "C",
+     "workers": 10,
+     "seed": 2,
+     "bank_seed": 2,
+     "time_limit": 120.0
+    }
+   ]
+  },
+  {
+   "block_id": "main_pr04_r2",
+   "kind": "main_fixed_wall",
+   "runs": [
+    {
+     "run_id": "main_pr04_r2_A_W10",
+     "instance": "pr04",
+     "method": "A",
+     "workers": 10,
+     "seed": 2,
+     "bank_seed": 2,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr04_r2_D_W10",
+     "instance": "pr04",
+     "method": "D",
+     "workers": 10,
+     "seed": 2,
+     "bank_seed": 2,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr04_r2_B_W10",
+     "instance": "pr04",
+     "method": "B",
+     "workers": 10,
+     "seed": 2,
+     "bank_seed": 2,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr04_r2_C_W10",
+     "instance": "pr04",
+     "method": "C",
+     "workers": 10,
+     "seed": 2,
+     "bank_seed": 2,
+     "time_limit": 120.0
+    }
+   ]
+  },
+  {
+   "block_id": "main_pr10_r2",
+   "kind": "main_fixed_wall",
+   "runs": [
+    {
+     "run_id": "main_pr10_r2_D_W10",
+     "instance": "pr10",
+     "method": "D",
+     "workers": 10,
+     "seed": 2,
+     "bank_seed": 2,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr10_r2_B_W10",
+     "instance": "pr10",
+     "method": "B",
+     "workers": 10,
+     "seed": 2,
+     "bank_seed": 2,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr10_r2_C_W10",
+     "instance": "pr10",
+     "method": "C",
+     "workers": 10,
+     "seed": 2,
+     "bank_seed": 2,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr10_r2_A_W10",
+     "instance": "pr10",
+     "method": "A",
+     "workers": 10,
+     "seed": 2,
+     "bank_seed": 2,
+     "time_limit": 120.0
+    }
+   ]
+  },
+  {
+   "block_id": "main_pr14_r2",
+   "kind": "main_fixed_wall",
+   "runs": [
+    {
+     "run_id": "main_pr14_r2_C_W10",
+     "instance": "pr14",
+     "method": "C",
+     "workers": 10,
+     "seed": 2,
+     "bank_seed": 2,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr14_r2_B_W10",
+     "instance": "pr14",
+     "method": "B",
+     "workers": 10,
+     "seed": 2,
+     "bank_seed": 2,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr14_r2_A_W10",
+     "instance": "pr14",
+     "method": "A",
+     "workers": 10,
+     "seed": 2,
+     "bank_seed": 2,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr14_r2_D_W10",
+     "instance": "pr14",
+     "method": "D",
+     "workers": 10,
+     "seed": 2,
+     "bank_seed": 2,
+     "time_limit": 120.0
+    }
+   ]
+  },
+  {
+   "block_id": "main_pr16_r2",
+   "kind": "main_fixed_wall",
+   "runs": [
+    {
+     "run_id": "main_pr16_r2_D_W10",
+     "instance": "pr16",
+     "method": "D",
+     "workers": 10,
+     "seed": 2,
+     "bank_seed": 2,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr16_r2_B_W10",
+     "instance": "pr16",
+     "method": "B",
+     "workers": 10,
+     "seed": 2,
+     "bank_seed": 2,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr16_r2_A_W10",
+     "instance": "pr16",
+     "method": "A",
+     "workers": 10,
+     "seed": 2,
+     "bank_seed": 2,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr16_r2_C_W10",
+     "instance": "pr16",
+     "method": "C",
+     "workers": 10,
+     "seed": 2,
+     "bank_seed": 2,
+     "time_limit": 120.0
+    }
+   ]
+  },
+  {
+   "block_id": "main_pr02_r3",
+   "kind": "main_fixed_wall",
+   "runs": [
+    {
+     "run_id": "main_pr02_r3_D_W10",
+     "instance": "pr02",
+     "method": "D",
+     "workers": 10,
+     "seed": 3,
+     "bank_seed": 3,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr02_r3_C_W10",
+     "instance": "pr02",
+     "method": "C",
+     "workers": 10,
+     "seed": 3,
+     "bank_seed": 3,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr02_r3_B_W10",
+     "instance": "pr02",
+     "method": "B",
+     "workers": 10,
+     "seed": 3,
+     "bank_seed": 3,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr02_r3_A_W10",
+     "instance": "pr02",
+     "method": "A",
+     "workers": 10,
+     "seed": 3,
+     "bank_seed": 3,
+     "time_limit": 120.0
+    }
+   ]
+  },
+  {
+   "block_id": "main_pr04_r3",
+   "kind": "main_fixed_wall",
+   "runs": [
+    {
+     "run_id": "main_pr04_r3_A_W10",
+     "instance": "pr04",
+     "method": "A",
+     "workers": 10,
+     "seed": 3,
+     "bank_seed": 3,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr04_r3_C_W10",
+     "instance": "pr04",
+     "method": "C",
+     "workers": 10,
+     "seed": 3,
+     "bank_seed": 3,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr04_r3_D_W10",
+     "instance": "pr04",
+     "method": "D",
+     "workers": 10,
+     "seed": 3,
+     "bank_seed": 3,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr04_r3_B_W10",
+     "instance": "pr04",
+     "method": "B",
+     "workers": 10,
+     "seed": 3,
+     "bank_seed": 3,
+     "time_limit": 120.0
+    }
+   ]
+  },
+  {
+   "block_id": "main_pr10_r3",
+   "kind": "main_fixed_wall",
+   "runs": [
+    {
+     "run_id": "main_pr10_r3_C_W10",
+     "instance": "pr10",
+     "method": "C",
+     "workers": 10,
+     "seed": 3,
+     "bank_seed": 3,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr10_r3_B_W10",
+     "instance": "pr10",
+     "method": "B",
+     "workers": 10,
+     "seed": 3,
+     "bank_seed": 3,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr10_r3_D_W10",
+     "instance": "pr10",
+     "method": "D",
+     "workers": 10,
+     "seed": 3,
+     "bank_seed": 3,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr10_r3_A_W10",
+     "instance": "pr10",
+     "method": "A",
+     "workers": 10,
+     "seed": 3,
+     "bank_seed": 3,
+     "time_limit": 120.0
+    }
+   ]
+  },
+  {
+   "block_id": "main_pr14_r3",
+   "kind": "main_fixed_wall",
+   "runs": [
+    {
+     "run_id": "main_pr14_r3_A_W10",
+     "instance": "pr14",
+     "method": "A",
+     "workers": 10,
+     "seed": 3,
+     "bank_seed": 3,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr14_r3_B_W10",
+     "instance": "pr14",
+     "method": "B",
+     "workers": 10,
+     "seed": 3,
+     "bank_seed": 3,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr14_r3_D_W10",
+     "instance": "pr14",
+     "method": "D",
+     "workers": 10,
+     "seed": 3,
+     "bank_seed": 3,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr14_r3_C_W10",
+     "instance": "pr14",
+     "method": "C",
+     "workers": 10,
+     "seed": 3,
+     "bank_seed": 3,
+     "time_limit": 120.0
+    }
+   ]
+  },
+  {
+   "block_id": "main_pr16_r3",
+   "kind": "main_fixed_wall",
+   "runs": [
+    {
+     "run_id": "main_pr16_r3_D_W10",
+     "instance": "pr16",
+     "method": "D",
+     "workers": 10,
+     "seed": 3,
+     "bank_seed": 3,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr16_r3_C_W10",
+     "instance": "pr16",
+     "method": "C",
+     "workers": 10,
+     "seed": 3,
+     "bank_seed": 3,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr16_r3_A_W10",
+     "instance": "pr16",
+     "method": "A",
+     "workers": 10,
+     "seed": 3,
+     "bank_seed": 3,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr16_r3_B_W10",
+     "instance": "pr16",
+     "method": "B",
+     "workers": 10,
+     "seed": 3,
+     "bank_seed": 3,
+     "time_limit": 120.0
+    }
+   ]
+  },
+  {
+   "block_id": "main_pr02_r4",
+   "kind": "main_fixed_wall",
+   "runs": [
+    {
+     "run_id": "main_pr02_r4_A_W10",
+     "instance": "pr02",
+     "method": "A",
+     "workers": 10,
+     "seed": 4,
+     "bank_seed": 4,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr02_r4_B_W10",
+     "instance": "pr02",
+     "method": "B",
+     "workers": 10,
+     "seed": 4,
+     "bank_seed": 4,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr02_r4_D_W10",
+     "instance": "pr02",
+     "method": "D",
+     "workers": 10,
+     "seed": 4,
+     "bank_seed": 4,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr02_r4_C_W10",
+     "instance": "pr02",
+     "method": "C",
+     "workers": 10,
+     "seed": 4,
+     "bank_seed": 4,
+     "time_limit": 120.0
+    }
+   ]
+  },
+  {
+   "block_id": "main_pr04_r4",
+   "kind": "main_fixed_wall",
+   "runs": [
+    {
+     "run_id": "main_pr04_r4_B_W10",
+     "instance": "pr04",
+     "method": "B",
+     "workers": 10,
+     "seed": 4,
+     "bank_seed": 4,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr04_r4_C_W10",
+     "instance": "pr04",
+     "method": "C",
+     "workers": 10,
+     "seed": 4,
+     "bank_seed": 4,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr04_r4_A_W10",
+     "instance": "pr04",
+     "method": "A",
+     "workers": 10,
+     "seed": 4,
+     "bank_seed": 4,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr04_r4_D_W10",
+     "instance": "pr04",
+     "method": "D",
+     "workers": 10,
+     "seed": 4,
+     "bank_seed": 4,
+     "time_limit": 120.0
+    }
+   ]
+  },
+  {
+   "block_id": "main_pr10_r4",
+   "kind": "main_fixed_wall",
+   "runs": [
+    {
+     "run_id": "main_pr10_r4_D_W10",
+     "instance": "pr10",
+     "method": "D",
+     "workers": 10,
+     "seed": 4,
+     "bank_seed": 4,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr10_r4_A_W10",
+     "instance": "pr10",
+     "method": "A",
+     "workers": 10,
+     "seed": 4,
+     "bank_seed": 4,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr10_r4_B_W10",
+     "instance": "pr10",
+     "method": "B",
+     "workers": 10,
+     "seed": 4,
+     "bank_seed": 4,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr10_r4_C_W10",
+     "instance": "pr10",
+     "method": "C",
+     "workers": 10,
+     "seed": 4,
+     "bank_seed": 4,
+     "time_limit": 120.0
+    }
+   ]
+  },
+  {
+   "block_id": "main_pr14_r4",
+   "kind": "main_fixed_wall",
+   "runs": [
+    {
+     "run_id": "main_pr14_r4_C_W10",
+     "instance": "pr14",
+     "method": "C",
+     "workers": 10,
+     "seed": 4,
+     "bank_seed": 4,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr14_r4_A_W10",
+     "instance": "pr14",
+     "method": "A",
+     "workers": 10,
+     "seed": 4,
+     "bank_seed": 4,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr14_r4_D_W10",
+     "instance": "pr14",
+     "method": "D",
+     "workers": 10,
+     "seed": 4,
+     "bank_seed": 4,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr14_r4_B_W10",
+     "instance": "pr14",
+     "method": "B",
+     "workers": 10,
+     "seed": 4,
+     "bank_seed": 4,
+     "time_limit": 120.0
+    }
+   ]
+  },
+  {
+   "block_id": "main_pr16_r4",
+   "kind": "main_fixed_wall",
+   "runs": [
+    {
+     "run_id": "main_pr16_r4_D_W10",
+     "instance": "pr16",
+     "method": "D",
+     "workers": 10,
+     "seed": 4,
+     "bank_seed": 4,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr16_r4_B_W10",
+     "instance": "pr16",
+     "method": "B",
+     "workers": 10,
+     "seed": 4,
+     "bank_seed": 4,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr16_r4_C_W10",
+     "instance": "pr16",
+     "method": "C",
+     "workers": 10,
+     "seed": 4,
+     "bank_seed": 4,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "main_pr16_r4_A_W10",
+     "instance": "pr16",
+     "method": "A",
+     "workers": 10,
+     "seed": 4,
+     "bank_seed": 4,
+     "time_limit": 120.0
+    }
+   ]
+  },
+  {
+   "block_id": "scale_pr04_r1",
+   "kind": "scaling_fixed_wall",
+   "runs": [
+    {
+     "run_id": "scale_pr04_r1_D_W1",
+     "instance": "pr04",
+     "method": "D",
+     "workers": 1,
+     "seed": 1,
+     "bank_seed": 1,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "scale_pr04_r1_A_W1",
+     "instance": "pr04",
+     "method": "A",
+     "workers": 1,
+     "seed": 1,
+     "bank_seed": 1,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "scale_pr04_r1_D_W4",
+     "instance": "pr04",
+     "method": "D",
+     "workers": 4,
+     "seed": 1,
+     "bank_seed": 1,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "scale_pr04_r1_A_W4",
+     "instance": "pr04",
+     "method": "A",
+     "workers": 4,
+     "seed": 1,
+     "bank_seed": 1,
+     "time_limit": 120.0
+    }
+   ]
+  },
+  {
+   "block_id": "scale_pr14_r1",
+   "kind": "scaling_fixed_wall",
+   "runs": [
+    {
+     "run_id": "scale_pr14_r1_A_W1",
+     "instance": "pr14",
+     "method": "A",
+     "workers": 1,
+     "seed": 1,
+     "bank_seed": 1,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "scale_pr14_r1_A_W4",
+     "instance": "pr14",
+     "method": "A",
+     "workers": 4,
+     "seed": 1,
+     "bank_seed": 1,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "scale_pr14_r1_D_W4",
+     "instance": "pr14",
+     "method": "D",
+     "workers": 4,
+     "seed": 1,
+     "bank_seed": 1,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "scale_pr14_r1_D_W1",
+     "instance": "pr14",
+     "method": "D",
+     "workers": 1,
+     "seed": 1,
+     "bank_seed": 1,
+     "time_limit": 120.0
+    }
+   ]
+  },
+  {
+   "block_id": "scale_pr04_r2",
+   "kind": "scaling_fixed_wall",
+   "runs": [
+    {
+     "run_id": "scale_pr04_r2_D_W1",
+     "instance": "pr04",
+     "method": "D",
+     "workers": 1,
+     "seed": 2,
+     "bank_seed": 2,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "scale_pr04_r2_D_W4",
+     "instance": "pr04",
+     "method": "D",
+     "workers": 4,
+     "seed": 2,
+     "bank_seed": 2,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "scale_pr04_r2_A_W4",
+     "instance": "pr04",
+     "method": "A",
+     "workers": 4,
+     "seed": 2,
+     "bank_seed": 2,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "scale_pr04_r2_A_W1",
+     "instance": "pr04",
+     "method": "A",
+     "workers": 1,
+     "seed": 2,
+     "bank_seed": 2,
+     "time_limit": 120.0
+    }
+   ]
+  },
+  {
+   "block_id": "scale_pr14_r2",
+   "kind": "scaling_fixed_wall",
+   "runs": [
+    {
+     "run_id": "scale_pr14_r2_A_W1",
+     "instance": "pr14",
+     "method": "A",
+     "workers": 1,
+     "seed": 2,
+     "bank_seed": 2,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "scale_pr14_r2_A_W4",
+     "instance": "pr14",
+     "method": "A",
+     "workers": 4,
+     "seed": 2,
+     "bank_seed": 2,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "scale_pr14_r2_D_W4",
+     "instance": "pr14",
+     "method": "D",
+     "workers": 4,
+     "seed": 2,
+     "bank_seed": 2,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "scale_pr14_r2_D_W1",
+     "instance": "pr14",
+     "method": "D",
+     "workers": 1,
+     "seed": 2,
+     "bank_seed": 2,
+     "time_limit": 120.0
+    }
+   ]
+  },
+  {
+   "block_id": "scale_pr04_r3",
+   "kind": "scaling_fixed_wall",
+   "runs": [
+    {
+     "run_id": "scale_pr04_r3_A_W1",
+     "instance": "pr04",
+     "method": "A",
+     "workers": 1,
+     "seed": 3,
+     "bank_seed": 3,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "scale_pr04_r3_D_W4",
+     "instance": "pr04",
+     "method": "D",
+     "workers": 4,
+     "seed": 3,
+     "bank_seed": 3,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "scale_pr04_r3_D_W1",
+     "instance": "pr04",
+     "method": "D",
+     "workers": 1,
+     "seed": 3,
+     "bank_seed": 3,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "scale_pr04_r3_A_W4",
+     "instance": "pr04",
+     "method": "A",
+     "workers": 4,
+     "seed": 3,
+     "bank_seed": 3,
+     "time_limit": 120.0
+    }
+   ]
+  },
+  {
+   "block_id": "scale_pr14_r3",
+   "kind": "scaling_fixed_wall",
+   "runs": [
+    {
+     "run_id": "scale_pr14_r3_D_W1",
+     "instance": "pr14",
+     "method": "D",
+     "workers": 1,
+     "seed": 3,
+     "bank_seed": 3,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "scale_pr14_r3_A_W1",
+     "instance": "pr14",
+     "method": "A",
+     "workers": 1,
+     "seed": 3,
+     "bank_seed": 3,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "scale_pr14_r3_D_W4",
+     "instance": "pr14",
+     "method": "D",
+     "workers": 4,
+     "seed": 3,
+     "bank_seed": 3,
+     "time_limit": 120.0
+    },
+    {
+     "run_id": "scale_pr14_r3_A_W4",
+     "instance": "pr14",
+     "method": "A",
+     "workers": 4,
+     "seed": 3,
+     "bank_seed": 3,
+     "time_limit": 120.0
+    }
+   ]
+  },
+  {
+   "block_id": "cpu_pr04_r1",
+   "kind": "fixed_cpu_budget",
+   "runs": [
+    {
+     "run_id": "cpu_pr04_r1_D_W10_T48",
+     "instance": "pr04",
+     "method": "D",
+     "workers": 10,
+     "seed": 1,
+     "bank_seed": 1,
+     "time_limit": 48.0
+    },
+    {
+     "run_id": "cpu_pr04_r1_A_W10_T48",
+     "instance": "pr04",
+     "method": "A",
+     "workers": 10,
+     "seed": 1,
+     "bank_seed": 1,
+     "time_limit": 48.0
+    }
+   ]
+  },
+  {
+   "block_id": "cpu_pr14_r1",
+   "kind": "fixed_cpu_budget",
+   "runs": [
+    {
+     "run_id": "cpu_pr14_r1_D_W10_T48",
+     "instance": "pr14",
+     "method": "D",
+     "workers": 10,
+     "seed": 1,
+     "bank_seed": 1,
+     "time_limit": 48.0
+    },
+    {
+     "run_id": "cpu_pr14_r1_A_W10_T48",
+     "instance": "pr14",
+     "method": "A",
+     "workers": 10,
+     "seed": 1,
+     "bank_seed": 1,
+     "time_limit": 48.0
+    }
+   ]
+  },
+  {
+   "block_id": "cpu_pr04_r2",
+   "kind": "fixed_cpu_budget",
+   "runs": [
+    {
+     "run_id": "cpu_pr04_r2_D_W10_T48",
+     "instance": "pr04",
+     "method": "D",
+     "workers": 10,
+     "seed": 2,
+     "bank_seed": 2,
+     "time_limit": 48.0
+    },
+    {
+     "run_id": "cpu_pr04_r2_A_W10_T48",
+     "instance": "pr04",
+     "method": "A",
+     "workers": 10,
+     "seed": 2,
+     "bank_seed": 2,
+     "time_limit": 48.0
+    }
+   ]
+  },
+  {
+   "block_id": "cpu_pr14_r2",
+   "kind": "fixed_cpu_budget",
+   "runs": [
+    {
+     "run_id": "cpu_pr14_r2_A_W10_T48",
+     "instance": "pr14",
+     "method": "A",
+     "workers": 10,
+     "seed": 2,
+     "bank_seed": 2,
+     "time_limit": 48.0
+    },
+    {
+     "run_id": "cpu_pr14_r2_D_W10_T48",
+     "instance": "pr14",
+     "method": "D",
+     "workers": 10,
+     "seed": 2,
+     "bank_seed": 2,
+     "time_limit": 48.0
+    }
+   ]
+  },
+  {
+   "block_id": "cpu_pr04_r3",
+   "kind": "fixed_cpu_budget",
+   "runs": [
+    {
+     "run_id": "cpu_pr04_r3_D_W10_T48",
+     "instance": "pr04",
+     "method": "D",
+     "workers": 10,
+     "seed": 3,
+     "bank_seed": 3,
+     "time_limit": 48.0
+    },
+    {
+     "run_id": "cpu_pr04_r3_A_W10_T48",
+     "instance": "pr04",
+     "method": "A",
+     "workers": 10,
+     "seed": 3,
+     "bank_seed": 3,
+     "time_limit": 48.0
+    }
+   ]
+  },
+  {
+   "block_id": "cpu_pr14_r3",
+   "kind": "fixed_cpu_budget",
+   "runs": [
+    {
+     "run_id": "cpu_pr14_r3_D_W10_T48",
+     "instance": "pr14",
+     "method": "D",
+     "workers": 10,
+     "seed": 3,
+     "bank_seed": 3,
+     "time_limit": 48.0
+    },
+    {
+     "run_id": "cpu_pr14_r3_A_W10_T48",
+     "instance": "pr14",
+     "method": "A",
+     "workers": 10,
+     "seed": 3,
+     "bank_seed": 3,
+     "time_limit": 48.0
+    }
+   ]
+  },
+  {
+   "block_id": "abl_pr04_r1",
+   "kind": "ablation_xinit",
+   "runs": [
+    {
+     "run_id": "abl_pr04_r1_E_W10",
+     "instance": "pr04",
+     "method": "E",
+     "workers": 10,
+     "seed": 1,
+     "bank_seed": 1,
+     "time_limit": 120.0
+    }
+   ]
+  },
+  {
+   "block_id": "abl_pr14_r1",
+   "kind": "ablation_xinit",
+   "runs": [
+    {
+     "run_id": "abl_pr14_r1_E_W10",
+     "instance": "pr14",
+     "method": "E",
+     "workers": 10,
+     "seed": 1,
+     "bank_seed": 1,
+     "time_limit": 120.0
+    }
+   ]
+  },
+  {
+   "block_id": "abl_pr04_r2",
+   "kind": "ablation_xinit",
+   "runs": [
+    {
+     "run_id": "abl_pr04_r2_E_W10",
+     "instance": "pr04",
+     "method": "E",
+     "workers": 10,
+     "seed": 2,
+     "bank_seed": 2,
+     "time_limit": 120.0
+    }
+   ]
+  },
+  {
+   "block_id": "abl_pr14_r2",
+   "kind": "ablation_xinit",
+   "runs": [
+    {
+     "run_id": "abl_pr14_r2_E_W10",
+     "instance": "pr14",
+     "method": "E",
+     "workers": 10,
+     "seed": 2,
+     "bank_seed": 2,
+     "time_limit": 120.0
+    }
+   ]
+  },
+  {
+   "block_id": "abl_pr04_r3",
+   "kind": "ablation_xinit",
+   "runs": [
+    {
+     "run_id": "abl_pr04_r3_E_W10",
+     "instance": "pr04",
+     "method": "E",
+     "workers": 10,
+     "seed": 3,
+     "bank_seed": 3,
+     "time_limit": 120.0
+    }
+   ]
+  },
+  {
+   "block_id": "abl_pr14_r3",
+   "kind": "ablation_xinit",
+   "runs": [
+    {
+     "run_id": "abl_pr14_r3_E_W10",
+     "instance": "pr14",
+     "method": "E",
+     "workers": 10,
+     "seed": 3,
+     "bank_seed": 3,
+     "time_limit": 120.0
+    }
+   ]
+  }
+ ],
+ "design": {
+  "final_instances": [
+   "pr02",
+   "pr04",
+   "pr10",
+   "pr14",
+   "pr16"
+  ],
+  "tuning_instances_excluded": [
+   "pr03",
+   "pr09",
+   "pr13",
+   "pr08(dev)"
+  ],
+  "main": "W=10, T=120.0s, methods A-D, 4 paired replicates (shared bank+seed per block)",
+  "scaling": "W in (1,4) + W=10 from main, methods A,D, instances ['pr04', 'pr14'], 3 reps",
+  "fixed_cpu": "aggregate worker CPU ~ 4x120.0s: W=4,T=120.0s (scaling runs) vs W=10,T=48.0s",
+  "ablation": "E = crossover at initialisation only, then independent TS",
+  "order": "blocks: main (replicate-major), scaling, cpu-budget, ablation; run order randomized within block (seed 20261201)",
+  "stop_policy": "block-level: start a block only if its whole estimate fits before deadline - reserve"
+ }
+}

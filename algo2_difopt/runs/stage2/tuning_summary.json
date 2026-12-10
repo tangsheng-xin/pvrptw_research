@@ -1,0 +1,356 @@
+{
+ "schema_version": "a2-tuning/1",
+ "baseline_config": {
+  "lr": 0.05,
+  "beta1": 0.9,
+  "beta2": 0.999,
+  "adam_eps": 1e-08,
+  "lam_link": 10.0,
+  "lam_cap": 10.0,
+  "lam_prefix": 10.0,
+  "lam_time": 10.0,
+  "lam_window": 10.0,
+  "lam_ret": 10.0,
+  "lam_dur": 10.0,
+  "lam_pdisc_max": 2.0,
+  "lam_rdisc_max": 2.0,
+  "disc_warmup_frac": 0.3,
+  "tau0": 1.0,
+  "tau_min": 0.05,
+  "eps0": 0.05,
+  "eps_min": 0.005,
+  "feas_scale": 1.0,
+  "link_mult": 1.0,
+  "disc_mult": 1.0,
+  "eps_mult": 1.0,
+  "tau_mult": 1.0,
+  "lr_mult": 1.0,
+  "steps": 3000,
+  "decode_every": 250,
+  "_label": "baseline"
+ },
+ "individual": [
+  {
+   "label": "baseline",
+   "success": 3,
+   "mean_best": 3565.3943892257853,
+   "seeds": [
+    {
+     "seed": 1,
+     "best": 3422.205734671568,
+     "status": "completed"
+    },
+    {
+     "seed": 2,
+     "best": 3581.658705027505,
+     "status": "completed"
+    },
+    {
+     "seed": 3,
+     "best": 3692.3187279782833,
+     "status": "completed"
+    }
+   ]
+  },
+  {
+   "label": "link_mult=0.25",
+   "success": 1,
+   "mean_best": 3471.1896182751243,
+   "seeds": [
+    {
+     "seed": 1,
+     "best": null,
+     "status": "completed"
+    },
+    {
+     "seed": 2,
+     "best": null,
+     "status": "completed"
+    },
+    {
+     "seed": 3,
+     "best": 3471.1896182751243,
+     "status": "completed"
+    }
+   ]
+  },
+  {
+   "label": "link_mult=4",
+   "success": 1,
+   "mean_best": 3413.034556632493,
+   "seeds": [
+    {
+     "seed": 1,
+     "best": null,
+     "status": "completed"
+    },
+    {
+     "seed": 2,
+     "best": null,
+     "status": "completed"
+    },
+    {
+     "seed": 3,
+     "best": 3413.034556632493,
+     "status": "completed"
+    }
+   ]
+  },
+  {
+   "label": "lr_mult=0.5",
+   "success": 2,
+   "mean_best": 3486.348412904642,
+   "seeds": [
+    {
+     "seed": 1,
+     "best": 3549.223445745299,
+     "status": "completed"
+    },
+    {
+     "seed": 2,
+     "best": null,
+     "status": "completed"
+    },
+    {
+     "seed": 3,
+     "best": 3423.473380063984,
+     "status": "completed"
+    }
+   ]
+  },
+  {
+   "label": "lr_mult=2",
+   "success": 0,
+   "mean_best": null,
+   "seeds": [
+    {
+     "seed": 1,
+     "best": null,
+     "status": "completed"
+    },
+    {
+     "seed": 2,
+     "best": null,
+     "status": "completed"
+    },
+    {
+     "seed": 3,
+     "best": null,
+     "status": "completed"
+    }
+   ]
+  },
+  {
+   "label": "tau_mult=0.25",
+   "success": 0,
+   "mean_best": null,
+   "seeds": [
+    {
+     "seed": 1,
+     "best": null,
+     "status": "completed"
+    },
+    {
+     "seed": 2,
+     "best": null,
+     "status": "completed"
+    },
+    {
+     "seed": 3,
+     "best": null,
+     "status": "completed"
+    }
+   ]
+  },
+  {
+   "label": "tau_mult=4",
+   "success": 1,
+   "mean_best": 3527.545630291738,
+   "seeds": [
+    {
+     "seed": 1,
+     "best": null,
+     "status": "completed"
+    },
+    {
+     "seed": 2,
+     "best": null,
+     "status": "completed"
+    },
+    {
+     "seed": 3,
+     "best": 3527.545630291738,
+     "status": "completed"
+    }
+   ]
+  },
+  {
+   "label": "eps_mult=0.25",
+   "success": 1,
+   "mean_best": 3660.2460021693864,
+   "seeds": [
+    {
+     "seed": 1,
+     "best": 3660.2460021693864,
+     "status": "completed"
+    },
+    {
+     "seed": 2,
+     "best": null,
+     "status": "completed"
+    },
+    {
+     "seed": 3,
+     "best": null,
+     "status": "completed"
+    }
+   ]
+  },
+  {
+   "label": "eps_mult=4",
+   "success": 2,
+   "mean_best": 3573.1872351391785,
+   "seeds": [
+    {
+     "seed": 1,
+     "best": 3593.840743897696,
+     "status": "completed"
+    },
+    {
+     "seed": 2,
+     "best": 3552.5337263806605,
+     "status": "completed"
+    },
+    {
+     "seed": 3,
+     "best": null,
+     "status": "completed"
+    }
+   ]
+  },
+  {
+   "label": "disc_mult=0.25",
+   "success": 3,
+   "mean_best": 3778.15469253688,
+   "seeds": [
+    {
+     "seed": 1,
+     "best": 4003.2016778811444,
+     "status": "completed"
+    },
+    {
+     "seed": 2,
+     "best": 3549.9213058924734,
+     "status": "completed"
+    },
+    {
+     "seed": 3,
+     "best": 3781.3410938370216,
+     "status": "completed"
+    }
+   ]
+  },
+  {
+   "label": "disc_mult=4",
+   "success": 2,
+   "mean_best": 3853.865292005007,
+   "seeds": [
+    {
+     "seed": 1,
+     "best": 3631.3200156591297,
+     "status": "completed"
+    },
+    {
+     "seed": 2,
+     "best": null,
+     "status": "completed"
+    },
+    {
+     "seed": 3,
+     "best": 4076.410568350884,
+     "status": "completed"
+    }
+   ]
+  },
+  {
+   "label": "feas_scale=0.25",
+   "success": 1,
+   "mean_best": 3507.3476587460655,
+   "seeds": [
+    {
+     "seed": 1,
+     "best": null,
+     "status": "completed"
+    },
+    {
+     "seed": 2,
+     "best": 3507.3476587460655,
+     "status": "completed"
+    },
+    {
+     "seed": 3,
+     "best": null,
+     "status": "completed"
+    }
+   ]
+  },
+  {
+   "label": "feas_scale=4",
+   "success": 0,
+   "mean_best": null,
+   "seeds": [
+    {
+     "seed": 1,
+     "best": null,
+     "status": "completed"
+    },
+    {
+     "seed": 2,
+     "best": null,
+     "status": "completed"
+    },
+    {
+     "seed": 3,
+     "best": null,
+     "status": "completed"
+    }
+   ]
+  }
+ ],
+ "combinations": [],
+ "selected": {
+  "label": "baseline",
+  "overrides": {},
+  "config": {
+   "lr": 0.05,
+   "beta1": 0.9,
+   "beta2": 0.999,
+   "adam_eps": 1e-08,
+   "lam_link": 10.0,
+   "lam_cap": 10.0,
+   "lam_prefix": 10.0,
+   "lam_time": 10.0,
+   "lam_window": 10.0,
+   "lam_ret": 10.0,
+   "lam_dur": 10.0,
+   "lam_pdisc_max": 2.0,
+   "lam_rdisc_max": 2.0,
+   "disc_warmup_frac": 0.3,
+   "tau0": 1.0,
+   "tau_min": 0.05,
+   "eps0": 0.05,
+   "eps_min": 0.005,
+   "feas_scale": 1.0,
+   "link_mult": 1.0,
+   "disc_mult": 1.0,
+   "eps_mult": 1.0,
+   "tau_mult": 1.0,
+   "lr_mult": 1.0,
+   "steps": 3000,
+   "decode_every": 250,
+   "_label": "frozen"
+  },
+  "rule": "(success count desc, mean best cost asc) over tuning seeds"
+ },
+ "config_changes": []
+}
