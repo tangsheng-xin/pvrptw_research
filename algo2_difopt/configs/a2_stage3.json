@@ -1,8 +1,8 @@
 {
  "experiment_id": "a2_stage3",
  "kind": "gpu_experiment",
- "title": "Stage 3: the instances of Algorithm 1's main experiment on a rented GPU (AutoDL)",
- "question": "Does the configuration frozen in Stage 2 scale to the published instances of Algorithm 1's main experiment (96-288 customers) on one rented GPU, so that both algorithms can be compared on the same instances?",
+ "title": "Stage 3: instances with >= 100 customers on a rented GPU (AutoDL)",
+ "question": "Does the configuration frozen in Stage 2 scale to published instances with >= 100 customers on one rented GPU?",
  "_comment": "Run from the local computer by run_all.py (stage a2_stage3): rents one pay-as-you-go GPU through the AutoDL developer API, runs experiments/stage3.py there, downloads data/a2_stage3/ BEFORE powering the instance off, then powers it off. Needs AUTODL_TOKEN and AUTODL_AUTHORISE_SPENDING=yes in algo2_difopt/.env (template .env.example) and the frozen configuration of a2_stage2. Values marked VERIFY under 'platform' come from the AutoDL docs read on 2026-12-03 and should be checked on the console before the first run.",
  "solver_base": "shared/a2_solver_base.json",
  "solver_overrides": {},
@@ -10,13 +10,12 @@
  "device": "cuda",
  "stage_deadline_h": 4.5,
  "instances": [
-  "pr02",
-  "pr04",
-  "pr10",
-  "pr14",
-  "pr16"
+  "pr03",
+  "pr13",
+  "pr08",
+  "pr04"
  ],
- "_instances_note": "identical to algo1_gats/configs/a1_exp_main.json -> instances (checked by utils/tests/test_stage3_workflow.py), so that Algorithm 2 is evaluated on the same instances and reference values as Algorithm 1. Instances run in this order; trials of one instance share the GPU; instances later in the list are skipped (logged) if the stage deadline is reached.",
+ "_instances_note": "instances run in this order; trials of one instance share the GPU. Instances later in the list are skipped (logged) if the stage deadline is reached.",
  "seeds": [
   1,
   2,

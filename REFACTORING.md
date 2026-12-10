@@ -74,6 +74,3 @@ and 3 are configured but not run; only Stage 1 (validation) is executed.
   per platform, UTF-8 console output, venv paths in the docs; `.gitattributes` keeps LF line endings (instance
   checksums and remote shell scripts stay identical) and CSV bytes unchanged.
 * The 20 benchmark instances are now in the repository (`benchmarks/instances/`); `benchmarks/sources/` is not.
-* Stage 3 of Algorithm 2 now uses the instances of Algorithm 1's main experiment (pr02, pr04, pr10, pr14, pr16;
-  before: pr03, pr13, pr08, pr04), so both algorithms are compared on the same instances; a test keeps the two
-  lists equal.
